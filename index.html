@@ -159,7 +159,7 @@
       <div class="product-body">
         <div class="product-name-row">
           <div class="product-name">指さしタイ</div>
-          <div class="product-badge">買い切り ¥2,000</div>
+          <div class="product-badge" id="yubisashiPrice">買い切り 期間限定 ¥500（12/31まで）</div>
         </div>
         <div class="product-desc">タイ語が話せなくても、画面を見せるだけで伝わる旅行会話帳</div>
       </div>
@@ -205,6 +205,22 @@
     <div class="footer-copyright">© 2026 TakaTobi. All Rights Reserved.</div>
   </div>
 </footer>
+
+<script>
+  // 指さしタイの値段の表示（LP の yubisashi.takatobi.jp/lp.html と同じ日時で切り替える）
+  // ・日本時間 2026-12-31 23:59:59 までは、HTML のとおり「買い切り 期間限定 ¥500（12/31まで）」
+  // ・日本時間 2027-01-01 0:00 からは「買い切り ¥1,000」
+  // ・判定は UTC の時刻なので、スマホのタイムゾーン設定には左右されない
+  // ・URL に ?preview=2027 を付けると、今でも 1/1 以降の表示を確認できる
+  (function(){
+    var CAMPAIGN_END_UTC = '2026-12-31T15:00:00Z'; // = 日本時間 2027-01-01 00:00
+    var preview = false;
+    try{ preview = new URLSearchParams(window.location.search).get('preview') === '2027'; }catch(e){}
+    if(Date.now() < Date.parse(CAMPAIGN_END_UTC) && !preview) return;
+    var el = document.getElementById('yubisashiPrice');
+    if(el) el.textContent = '買い切り ¥1,000';
+  })();
+</script>
 
 </body>
 </html>
