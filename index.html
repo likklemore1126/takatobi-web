@@ -20,6 +20,7 @@ img{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;-webkit-use
 .e-hero-bg,.e-hero-mob{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 .e-pill{position:absolute;display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px 6px;font-size:11px;line-height:1.4;color:#F5EBDD;background:rgba(14,20,36,0.72);padding:4px 10px;border-radius:999px;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:500}
 .e-app{transition:transform 0.2s}a.e-app:hover{transform:translateY(-3px);color:#F5EBDD}
+.e-book{transition:transform 0.2s}a.e-book:hover{transform:translateY(-3px);color:#F5EBDD}
 @media (max-width: 640px){
  .e-hero-wrap{display:none !important}
  .e-hero-sec{display:grid !important;grid-template-columns:100%;grid-template-rows:auto auto 1fr;min-height:0 !important}
@@ -62,6 +63,12 @@ img{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;-webkit-use
  .e-g2 > div > div:nth-child(3){font-size:9.5px !important;line-height:1.45 !important;letter-spacing:-0.02em}
  #apps{margin-top:28px !important;padding:44px 20px 48px !important}
  #photos{padding:40px 20px 36px !important}
+ #books{padding:40px 20px 0 !important}
+ .e-book{gap:16px !important;padding:18px 16px !important;border-radius:14px !important;align-items:flex-start !important}
+ .e-bookimg{width:96px !important}
+ .e-bookh3{font-size:17px !important;margin:8px 0 4px !important}
+ .e-booksub{font-size:11px !important;margin-bottom:8px !important}
+ .e-bookdesc{font-size:12px !important;line-height:1.75 !important;margin-bottom:12px !important}
  #about{padding:12px 20px 44px !important}
 }
 
@@ -94,7 +101,7 @@ img{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;-webkit-use
         <button type="button" id="menuBtn" aria-label="メニュー" aria-expanded="false" aria-controls="siteMenu" style="width: 48px; height: 48px; border-radius: 50%; border: 1px solid #D9B26A; background: rgba(14,20,36,0.55); color: #D9B26A; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;">
           <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path id="menuIcon" d="M4 7h16M4 12h16M4 17h16"></path></svg>
         </button>
-        <nav id="siteMenu" aria-label="メニュー" style="display: none; position: absolute; top: 58px; right: 0; width: 260px; background: #151D33; border: 1px solid rgba(217,178,106,0.5); border-radius: 16px; overflow: hidden; box-shadow: 0 16px 40px rgba(0,0,0,0.45); z-index: 20;"><a href="#apps" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">アプリ</a><a href="#photos" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">タイの写真</a><a href="#about" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">TakaTobiとは</a><a href="https://kankoutaishi.hatenablog.com/" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">旅ブログ「勝手に観光大使w」</a><a href="https://www.instagram.com/likklemore_taka/" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">Instagram</a><a href="https://www.threads.com/@takatobi_thailand" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none;">Threads</a></nav>
+        <nav id="siteMenu" aria-label="メニュー" style="display: none; position: absolute; top: 58px; right: 0; width: 260px; background: #151D33; border: 1px solid rgba(217,178,106,0.5); border-radius: 16px; overflow: hidden; box-shadow: 0 16px 40px rgba(0,0,0,0.45); z-index: 20;"><a href="#apps" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">アプリ</a><a href="#books" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">Kindle本</a><a href="#photos" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">タイの写真</a><a href="#about" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">TakaTobiとは</a><a href="https://kankoutaishi.hatenablog.com/" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">旅ブログ「勝手に観光大使w」</a><a href="https://www.instagram.com/likklemore_taka/" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">Instagram</a><a href="https://www.threads.com/@takatobi_thailand" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none;">Threads</a></nav>
       </div>
     </header>
 
@@ -169,6 +176,21 @@ img{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;-webkit-use
         </div>
       </div>
     </div>
+  </section>
+
+  <section id="books" class="e-books" style="max-width: 820px; margin: 0 auto; padding: 56px 24px 8px;">
+    <p style="margin: 0 0 12px; font-size: 13px; letter-spacing: 0.4em; color: #D9B26A;">TAKATOBI BOOKS</p>
+    <h2 class="e-h2" style="margin: 0 0 24px; font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 36px; line-height: 1.4;">出発前に<span class="e-pcp">、</span><span class="e-brm">読んでおきたい一冊</span></h2>
+    <a class="e-book" href="https://www.amazon.co.jp/dp/B0HTY36RSB" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 28px; padding: 28px 32px; background: #151D33; border: 1px solid #D9B26A; border-radius: 18px; text-decoration: none; color: #F5EBDD;">
+      <img class="e-bookimg" src="images/book-junbicho.jpg" alt="『初タイ旅行で困らないための準備帳』の表紙" width="400" height="640" loading="lazy" style="flex: 0 0 auto; width: 140px; height: auto; border-radius: 4px; box-shadow: 0 10px 24px rgba(0,0,0,0.45); display: block;">
+      <div style="min-width: 0;">
+        <span class="e-badge" style="display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 10px; border-radius: 999px; background: #D9B26A; color: #0E1424;">Kindleで発売中</span>
+        <h3 class="e-bookh3" style="margin: 12px 0 6px; word-break: keep-all; font-family: 'Shippori Mincho', serif; font-weight: 800; font-size: 22px; line-height: 1.45;">初タイ旅行で<wbr>困らないための<wbr>準備帳</h3>
+        <p class="e-booksub" style="margin: 0 0 12px; font-size: 13px; line-height: 1.7; color: #D9B26A;">タイ国政府観光庁認定のタイランド・スペシャリストが教える</p>
+        <p class="e-bookdesc" style="margin: 0 0 18px; font-size: 14px; line-height: 1.9; color: #CFC6B8;">出発前の準備から、空港から街までの行き方、お金のことまで。初めてのタイ旅行で迷いやすいところを、タイで暮らす目線でまとめました。</p>
+        <span class="e-appbtn" style="display: inline-flex; align-items: center; justify-content: center; padding: 10px 20px; border-radius: 999px; font-size: 13px; white-space: nowrap; background: #D9B26A; color: #0E1424; font-weight: 700;">Amazonで見る</span>
+      </div>
+    </a>
   </section>
 
   <section id="photos" style="max-width: 820px; margin: 0 auto; padding: 56px 24px 48px;">
