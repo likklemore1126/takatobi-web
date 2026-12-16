@@ -1,0 +1,401 @@
+[
+ {
+  "id": "SRC-CM-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Chiang Mai Province",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/chiang%20mai/101",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-CM-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Chiang Mai attraction search results (Thai)",
+  "url": "https://thai.tourismthailand.org/Search-result/attraction?destination_id=101",
+  "checked": "2026-12-15"
+ },
+ {
+  "id": "SRC-CM-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Phra That Doi Suthep",
+  "url": "https://www.tourismthailand.org/Attraction/wat-phra-that-doi-suthep",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-CM-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "4 Most Visited Tourist Attractions near Chiang Mai Moat",
+  "url": "https://www.tourismthailand.org/Promotions/78/4-most-visited-tourist-attractions-in-near-chiang-mai-moat-2",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-CM-05",
+  "publisher": "Chiang Mai Provincial Government",
+  "title": "Information: Geography and History",
+  "url": "https://www.chiangmai.go.th/english/index.php/welcome/information",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-CM-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "How to Get There / Chiang Mai destination page",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/chiang%20mai/101",
+  "checked": "2026-12-15"
+ },
+ {
+  "id": "SRC-CM-07",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "5 Must Do in Chiang Mai",
+  "url": "https://thai.tourismthailand.org/Articles/5-must-do-in-chiang-mai",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-CM-08",
+  "publisher": "U.S. Centers for Disease Control and Prevention (CDC)",
+  "title": "CDC Yellow Book: Thailand – Environmental hazards / Air quality",
+  "url": "https://www.cdc.gov/yellow-book/hcp/asia/thailand.html",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-CM-09",
+  "publisher": "Chiang Mai Provincial Government",
+  "title": "Tourism: Attractions",
+  "url": "https://www.chiangmai.go.th/english/index.php/welcome/tourism",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-CM-10",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Chiang Mai Province",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/chiang%20mai/101",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-CM-11",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Chedi Luang Varavihara",
+  "url": "https://www.tourismthailand.org/Attraction/wat-chedi-luang-varavihara",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-CM-12",
+  "publisher": "タイ国政府観光庁（日本語公式サイト）",
+  "title": "ワット・チェディ・ルアン",
+  "url": "https://www.thailandtravel.or.jp/wat-chedi-luang/",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-77-01",
+  "publisher": "National Statistical Office, Thailand",
+  "title": "Statistical Yearbook Thailand 2026 – Provincial Regions and Province Numbers",
+  "url": "https://www.nso.go.th/nsoweb/storage/contents_detail/2026/20260609143604_16415.pdf",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-51-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Lamphun Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Lamphun/105",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-52-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Lampang Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Lampang/104",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-54-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phrae Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Phrae/113",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-56-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phayao Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Yala/109",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-55-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Nan Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Nan/108",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-57-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Chiang Rai Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/chiang-rai/102",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-58-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Mae Hong Son Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Mae-Hong-Son/106",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-60-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Nakhon Sawan Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Nakhon%20Sawan/107",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-65-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phitsanulok Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Phitsanulok/112",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-66-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phichit Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Phichit/111",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-64-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Sukhothai Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Sukhothai/114",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-67-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phetchabun Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Phetchabun/110",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-63-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Tak Province – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Tak/115",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-53-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "7 places to visit in Uttaradit",
+  "url": "https://www.tourismthailand.org/Articles/7-places-to-visit-in-uttaradit",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-61-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Uthai Thani – official destination profile (Thai)",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Phang-Nga/116",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-62-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Kamphaeng Phet – official destination profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Rai/103",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-62-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Kamphaeng Phet Historical Park – attraction profile",
+  "url": "https://www.tourismthailand.org/Attraction/khamphaeng-phet-historical-park",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-50-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Official province profile / travel article",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Mai/101",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-61-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Tham Hup Pa Tat attraction profile",
+  "url": "https://www.tourismthailand.org/Attraction/tham-hup-pa-tat",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-53-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "7 places to visit in Uttaradit",
+  "url": "https://www.tourismthailand.org/Articles/7-places-to-visit-in-uttaradit",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-54-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Green Route ... Phrae",
+  "url": "https://www.tourismthailand.org/Articles/green-route-phrae",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-56-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "10 Things to Do in Phayao",
+  "url": "https://www.tourismthailand.org/Articles/10-things-to-do-in-phayao",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-55-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Doi Phu Kha National Park attraction page",
+  "url": "https://www.tourismthailand.org/Attraction/doi-phu-kha-national-park",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-57-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Rong Khun and Baan Dam Museum attraction pages",
+  "url": "https://www.tourismthailand.org/Attraction/wat-rong-khun ; https://www.tourismthailand.org/Attraction/ban-dam-museum",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-58-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Mae Hong Son province profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Mae-Hong-Son/106",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-60-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Bueng Boraphet attraction page and Nakhon Sawan province profile",
+  "url": "https://www.tourismthailand.org/Attraction/bueng-boraphet ; https://www.tourismthailand.org/Destinations/Provinces/Nakhon%20Sawan/107",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-64-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Sukhothai province profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Sukhothai/114",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-65-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phitsanulok province profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Phitsanulok/112",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-66-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phichit province profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Phichit/111",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-67-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Si Thep Historical Park attraction page and Phetchabun province profile",
+  "url": "https://www.tourismthailand.org/Attraction/si-thep-historical-park ; https://www.tourismthailand.org/Destinations/Provinces/Phetchabun/110",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-63-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Tak province profile",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Tak/115",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-ACCESS-01",
+  "publisher": "State Railway of Thailand",
+  "title": "Official website",
+  "url": "https://www.railway.co.th/",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-ACCESS-02",
+  "publisher": "The Transport Co., Ltd.",
+  "title": "Official website",
+  "url": "https://transport.co.th/home/en/home-en/",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-PARK-01",
+  "publisher": "Thailand Public Relations Department / DNP",
+  "title": "Thailand National Park and Forest Park Seasonal Closure Schedule 2026",
+  "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/468202",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-IMG-PEXELS-01",
+  "publisher": "Pexels",
+  "title": "Pexels License",
+  "url": "https://www.pexels.com/license/",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-57-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Rong Khun attraction page",
+  "url": "https://www.tourismthailand.org/Attraction/wat-rong-khun",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-57-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Ban Dam Museum attraction page",
+  "url": "https://www.tourismthailand.org/Attraction/ban-dam-museum",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-67-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Si Thep Historical Park attraction page",
+  "url": "https://www.tourismthailand.org/Attraction/si-thep-historical-park",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-ACCESS-03",
+  "publisher": "State Railway of Thailand",
+  "title": "D-Ticket official booking portal",
+  "url": "https://dticket.railway.co.th/DTicketPublicWeb/home/Home",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-ACCESS-04",
+  "publisher": "The Transport Co., Ltd.",
+  "title": "Official English website – Find bus trips and reserve seats",
+  "url": "https://transport.co.th/home/en/home-en/",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-ACCESS-05",
+  "publisher": "BusTicket.in.th / The Transport Co.",
+  "title": "Transport Co. bus ticket booking portal",
+  "url": "https://busticket.in.th/en-us/",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-ACCESS-06",
+  "publisher": "Airports of Thailand (AOT)",
+  "title": "Airports of Thailand official portal",
+  "url": "https://www.airportthai.co.th/",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-IMG-COMMONS-01",
+  "publisher": "Wikimedia Commons",
+  "title": "Individual image file pages (license metadata)",
+  "url": "https://commons.wikimedia.org/",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-NORTH-2025-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "TAT KL E-News June 2025 – 5 Must Do in the North",
+  "url": "https://tourismthailand.my/TAT_KL_E-News_June2025.pdf",
+  "checked": "2026-12-16"
+ }
+]

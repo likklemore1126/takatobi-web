@@ -1,0 +1,1075 @@
+[
+ {
+  "id": "CM-001",
+  "province_id": "TH-50",
+  "name_ja": "ワット・プラタート・ドーイステープ",
+  "name_official": "Wat Phra That Doi Suthep / วัดพระธาตุดอยสุเทพ",
+  "type": "寺院・文化",
+  "area": "ムアン・チェンマイ郡、スッテープ地区",
+  "facts": "ドーイステープ山の上に建つ、チェンマイを代表する寺院です。黄金の仏塔を中心に、参拝者が上るナーガ（蛇神）をかたどった階段や、市街地を見渡す眺望で知られています。",
+  "highlights": "境内では、黄金の仏塔やランナー様式の建築を見学できます。天候がよければ、展望エリアからチェンマイ市街を一望できます。参拝の場なので、肌の露出を控えた服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Mai/101",
+  "source_ids": [
+   "SRC-TH-50-01"
+  ],
+  "fee_status": "料金・営業時間は掲載前に再確認",
+  "status": "公開用原稿整備済み（料金・営業時間は掲載時に最新確認）",
+  "photo_ids": [
+   "IMG-CNX-001"
+  ]
+ },
+ {
+  "id": "CM-002",
+  "province_id": "TH-50",
+  "name_ja": "ドイ・インタノン",
+  "name_official": "Doi Inthanon / ดอยอินทนนท์",
+  "type": "自然・国立公園",
+  "area": "チョームトーン郡ほか",
+  "facts": "ドーイ・インタノンはタイ最高峰として知られる山で、周辺一帯は国立公園に指定されています。山頂周辺の森林や展望スポット、複数の滝など、標高や場所によって異なる自然の景色を楽しめます。",
+  "highlights": "山頂エリアだけでなく、滝や遊歩道など見どころが点在しています。園内は広く、各スポット間の移動にも時間がかかるため、訪問先を絞って計画すると回りやすくなります。トレイルの開閉状況や利用条件は事前に確認してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Mai/101",
+  "source_ids": [
+   "SRC-TH-50-01"
+  ],
+  "fee_status": "未確認",
+  "status": "公開用原稿整備済み（国立公園の利用条件は訪問前確認）",
+  "photo_ids": [
+   "IMG-CNX-002",
+   "IMG-CNX-003"
+  ]
+ },
+ {
+  "id": "CM-003",
+  "province_id": "TH-50",
+  "name_ja": "ターペー・ウォーキングストリート",
+  "name_official": "Tha Phae Walking Street / ถนนคนเดินท่าแพ",
+  "type": "市場・ショッピング",
+  "area": "ムアン・チェンマイ郡、旧市街東側",
+  "facts": "ターペー門から旧市街のラチャダムヌーン通り方面へ続く、日曜日開催のウォーキングストリートです。通りには手工芸品や土産物などの屋台が並び、買い物をしながら地元の雰囲気を楽しめます。",
+  "highlights": "夕方から夜にかけて歩きながら、工芸品やローカルフードを見て回るのが定番の楽しみ方です。開催日や出店状況、交通規制は変更される場合があるため、訪問当日に最新情報を確認してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Mai/101",
+  "source_ids": [
+   "SRC-TH-50-01"
+  ],
+  "fee_status": "開催日・時間は要再確認",
+  "status": "公開用原稿整備済み（開催状況・時間は訪問当日確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "CM-004",
+  "province_id": "TH-50",
+  "name_ja": "ニマンヘミン通り",
+  "name_official": "Nimmanhaemin Road / ถนนนิมมานเหมินท์",
+  "type": "街歩き・飲食・ショッピング",
+  "area": "ムアン・チェンマイ郡",
+  "facts": "ニマンヘミン通りは、チェンマイ市街の西側にあるショップや飲食店、アート関連のスポットが集まるエリアです。伝統的な旧市街とは異なる、現代的なチェンマイの街の表情に触れられます。",
+  "highlights": "カフェやレストラン、ショップを巡りながら、街の雰囲気を楽しむ散策に向いています。店舗ごとに営業時間や定休日が異なるため、目当ての店がある場合は個別に確認してから出かけましょう。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Mai/101",
+  "source_ids": [
+   "SRC-TH-50-01"
+  ],
+  "fee_status": "個別店舗情報は未確認",
+  "status": "公開用原稿整備済み（店舗情報は個別確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "CM-005",
+  "province_id": "TH-50",
+  "name_ja": "メーカンポン村",
+  "name_official": "Mae Kampong / แม่กำปอง",
+  "type": "村・エコツーリズム",
+  "area": "メーオーン郡",
+  "facts": "メーカンポンは、チェンマイ郊外の山間部にある村です。タイ国政府観光庁は、地域の暮らしに触れられるエコツーリズム型ホームステイの例として紹介しています。",
+  "highlights": "市街地とは異なる山あいの環境で、村の景観や地域の暮らしを感じながら過ごす旅先です。宿泊施設や体験プログラムの内容、受け入れ状況は施設・時期によって異なるため、事前に確認して計画しましょう。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Mai/101",
+  "source_ids": [
+   "SRC-TH-50-01"
+  ],
+  "fee_status": "宿泊・営業情報未確認",
+  "status": "公開用原稿整備済み（宿泊・体験情報は個別確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "CM-006",
+  "province_id": "TH-50",
+  "name_ja": "ワット・チェディルアン",
+  "name_official": "Wat Chedi Luang / วัดเจดีย์หลวงวรวิหาร",
+  "type": "寺院・文化",
+  "area": "ムアン・チェンマイ郡、旧市街",
+  "facts": "ワット・チェディルアンは、チェンマイ旧市街の中心部にある歴史ある寺院です。大きな仏塔（チェディ）が境内の象徴で、ランナー様式の建築やナーガの装飾も見どころです。",
+  "highlights": "境内では、地震で上部が損傷し現在の姿になった大仏塔を間近に見ることができます。旧市街の寺院を巡る際に立ち寄りやすい場所です。参拝の場にふさわしい服装で訪れ、撮影や立ち入りに関する現地の案内に従ってください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Mai/101",
+  "source_ids": [
+   "SRC-TH-50-01"
+  ],
+  "fee_status": "未確認",
+  "status": "公開用原稿整備済み（料金・営業時間は掲載時に最新確認）",
+  "photo_ids": [
+   "IMG-CNX-004"
+  ]
+ },
+ {
+  "id": "TH-51-SP-01",
+  "province_id": "TH-51",
+  "name_ja": "ワット・プラタート・ハリプンチャイ",
+  "name_official": "Wat Phra That Hariphunchai Woramahawihan / วัดพระธาตุหริภุญชัยวรมหาวิหาร",
+  "type": "寺院・文化",
+  "area": "ムアンラムプーン郡",
+  "facts": "ハリプンチャイの歴史を伝えるラムプーンの代表的な寺院です。",
+  "highlights": "寺院建築や地域の信仰に触れられます。参拝時は現地の服装・参拝案内に従ってください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Lamphun/105",
+  "source_ids": [
+   "SRC-TH-51-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": [
+   "IMG-LPH-001"
+  ]
+ },
+ {
+  "id": "TH-51-SP-02",
+  "province_id": "TH-51",
+  "name_ja": "チャマテーウィー女王記念碑",
+  "name_official": "Queen Chamadevi Monument / อนุสาวรีย์พระนางจามเทวี",
+  "type": "歴史・文化",
+  "area": "ムアンラムプーン郡",
+  "facts": "ハリプンチャイの歴史に関わるチャマテーウィー女王を記念する場所です。",
+  "highlights": "地域の歴史を知る手がかりとして、旧市街の寺院や史跡と合わせて訪れることができます。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Lamphun/105",
+  "source_ids": [
+   "SRC-TH-51-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-51-SP-03",
+  "province_id": "TH-51",
+  "name_ja": "パーサーン手工芸センター",
+  "name_official": "Pa Sang Handicraft Center / ศูนย์หัตถกรรมผ้าฝ้ายเวียงยอง",
+  "type": "工芸・ショッピング",
+  "area": "パーサーン郡",
+  "facts": "綿織物など、ラムプーンの手仕事に触れられる施設としてTATが紹介しています。",
+  "highlights": "織物や地域の工芸品に関心がある人に向く立ち寄り先です。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Lamphun/105",
+  "source_ids": [
+   "SRC-TH-51-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-52-SP-01",
+  "province_id": "TH-52",
+  "name_ja": "カート・コーンター",
+  "name_official": "Kad Kong Ta Walking Street / กาดกองต้า",
+  "type": "歴史地区・街歩き",
+  "area": "ムアンランパーン郡",
+  "facts": "ワン川沿いに広がる歴史的な商業地区です。",
+  "highlights": "古い建物や川沿いの街並みを歩きながら、ランパーンの往時の雰囲気を感じられます。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Lampang/104",
+  "source_ids": [
+   "SRC-TH-52-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-52-SP-02",
+  "province_id": "TH-52",
+  "name_ja": "ワット・プラタート・ランパーン・ルアン",
+  "name_official": "Wat Phra That Lampang Luang / วัดพระธาตุลำปางหลวง",
+  "type": "寺院・文化",
+  "area": "コーカー郡",
+  "facts": "ランパーンを代表する歴史ある寺院として紹介されています。",
+  "highlights": "ランナー様式の寺院建築に関心がある人におすすめです。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Lampang/104",
+  "source_ids": [
+   "SRC-TH-52-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-52-SP-03",
+  "province_id": "TH-52",
+  "name_ja": "ワット・チャルームプラキアット",
+  "name_official": "Wat Chaloem Phra Kiat Phrachomklao Rachanusorn / วัดเฉลิมพระเกียรติพระจอมเกล้าราชานุสรณ์",
+  "type": "寺院・景観",
+  "area": "チェーホム郡",
+  "facts": "山頂の白い仏塔が特徴的な寺院としてTATが紹介しています。",
+  "highlights": "山上の景観と寺院を楽しめる場所です。アクセス条件や歩行ルートは訪問前に確認してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Lampang/104",
+  "source_ids": [
+   "SRC-TH-52-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-54-SP-01",
+  "province_id": "TH-54",
+  "name_ja": "ワット・プラタート・チョーヘー",
+  "name_official": "Wat Phra That Cho Hae / วัดพระธาตุช่อแฮ",
+  "type": "寺院・文化",
+  "area": "ムアンプレー郡",
+  "facts": "プレー県を代表する重要な寺院として紹介されています。",
+  "highlights": "地域の信仰や寺院建築に触れられる場所です。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/phrae/113",
+  "source_ids": [
+   "SRC-TH-54-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-54-SP-02",
+  "province_id": "TH-54",
+  "name_ja": "クム・ウォンブリー",
+  "name_official": "Khum Wong Buri / คุ้มวงศ์บุรี",
+  "type": "歴史建築",
+  "area": "ムアンプレー郡",
+  "facts": "木造建築と装飾が特徴的な歴史的邸宅です。",
+  "highlights": "伝統的な木造建築や当時の意匠を見学できるスポットです。見学可能時間は事前確認してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/phrae/113",
+  "source_ids": [
+   "SRC-TH-54-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-54-SP-03",
+  "province_id": "TH-54",
+  "name_ja": "ペー・ムアン・ピー",
+  "name_official": "Phae Mueang Phi Forest Park / วนอุทยานแพะเมืองผี",
+  "type": "自然景観",
+  "area": "ムアンプレー郡",
+  "facts": "浸食によって独特の形になった土柱や岩の景観が広がります。",
+  "highlights": "自然がつくり出した奇岩の景観を楽しめます。足元や天候に注意して見学してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/phrae/113",
+  "source_ids": [
+   "SRC-TH-54-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-56-SP-01",
+  "province_id": "TH-56",
+  "name_ja": "クワーン・パヤオ",
+  "name_official": "Kwan Phayao / กว๊านพะเยา",
+  "type": "湖・自然",
+  "area": "ムアンパヤオ郡",
+  "facts": "パヤオ市街に広がる湖で、湖畔の景色を楽しめる場所です。",
+  "highlights": "湖畔の散策や夕景を楽しむ立ち寄り先として紹介されています。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Yala/109",
+  "source_ids": [
+   "SRC-TH-56-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-56-SP-02",
+  "province_id": "TH-56",
+  "name_ja": "ワット・シーコームカム",
+  "name_official": "Wat Si Khom Kham (Phrachao Ton Luang) / วัดศรีโคมคำ",
+  "type": "寺院・文化",
+  "area": "ムアンパヤオ郡",
+  "facts": "パヤオを代表する寺院の一つとしてTATが紹介しています。",
+  "highlights": "寺院の建築や仏教文化に触れられます。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Yala/109",
+  "source_ids": [
+   "SRC-TH-56-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-56-SP-03",
+  "province_id": "TH-56",
+  "name_ja": "プールーンカー国立公園",
+  "name_official": "Phu Langka National Park / อุทยานแห่งชาติภูลังกา",
+  "type": "国立公園・自然",
+  "area": "ポン郡・チェンカム郡周辺",
+  "facts": "山岳景観を楽しめる自然エリアとして紹介されています。",
+  "highlights": "山の景色を目的に訪れる場合は、天候や道路状況を確認して計画しましょう。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Yala/109",
+  "source_ids": [
+   "SRC-TH-56-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-55-SP-01",
+  "province_id": "TH-55",
+  "name_ja": "ワット・プーミン",
+  "name_official": "Wat Phumin / วัดภูมินทร์",
+  "type": "寺院・文化",
+  "area": "ムアンナーン郡",
+  "facts": "ナーン市街にある寺院で、壁画「プーマン・ヤーマン」で知られています。",
+  "highlights": "寺院の壁画や建築を通じて、地域の芸術と文化に触れられます。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Nan/108",
+  "source_ids": [
+   "SRC-TH-55-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-55-SP-02",
+  "province_id": "TH-55",
+  "name_ja": "ナーン国立博物館",
+  "name_official": "Nan National Museum / พิพิธภัณฑสถานแห่งชาติน่าน",
+  "type": "博物館・文化",
+  "area": "ムアンナーン郡",
+  "facts": "ランナー地域の美術や歴史資料を展示する博物館として紹介されています。",
+  "highlights": "寺院巡りと合わせて、ナーンの歴史や地域文化を知るのに適した場所です。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Nan/108",
+  "source_ids": [
+   "SRC-TH-55-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-55-SP-03",
+  "province_id": "TH-55",
+  "name_ja": "ドーイ・プーカー国立公園",
+  "name_official": "Doi Phu Kha National Park / อุทยานแห่งชาติดอยภูคา",
+  "type": "国立公園・自然",
+  "area": "プア郡ほか8郡",
+  "facts": "ナーン県の山岳自然を楽しめる国立公園です。",
+  "highlights": "山岳景観や自然散策を目的に訪れる場合は、季節・天候・道路状況を確認してください。",
+  "official_url": "https://www.tourismthailand.org/Attraction/doi-phu-kha-national-park",
+  "source_ids": [
+   "SRC-TH-55-02"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ表示確認・変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-57-SP-01",
+  "province_id": "TH-57",
+  "name_ja": "ワット・ロンクン",
+  "name_official": "Wat Rong Khun (White Temple) / วัดร่องขุ่น",
+  "type": "寺院・アート",
+  "area": "ムアンチェンライ郡・パーオードーンチャイ地区",
+  "facts": "白を基調とした独特の建築で知られる寺院・芸術施設です。",
+  "highlights": "建築や装飾の細部を見学できます。施設の見学ルールや撮影条件を確認して訪問しましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-rong-khun",
+  "source_ids": [
+   "SRC-TH-57-03"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ表示確認・変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": [
+   "IMG-CRI-001"
+  ]
+ },
+ {
+  "id": "TH-57-SP-02",
+  "province_id": "TH-57",
+  "name_ja": "バーンダム・ミュージアム",
+  "name_official": "Baan Dam Museum / พิพิธภัณฑ์บ้านดำ",
+  "type": "美術・文化",
+  "area": "ムアンチェンライ郡・ナーンレー地区",
+  "facts": "芸術家タワン・ダッチャニーの作品を集めた施設として紹介されています。",
+  "highlights": "複数の建物や作品を通して、独自の芸術表現に触れられます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ban-dam-museum",
+  "source_ids": [
+   "SRC-TH-57-04"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ表示確認・変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-57-SP-03",
+  "province_id": "TH-57",
+  "name_ja": "プーチーファー",
+  "name_official": "Phu Chi Fa Forest Park / วนอุทยานภูชี้ฟ้า",
+  "type": "山岳・展望地",
+  "area": "テーン郡",
+  "facts": "山頂からメコン川方面の景色や雲海を望める展望地として紹介されています。",
+  "highlights": "日の出や雲海を目的に訪れる場合は、早朝の移動と山間部の気温に備えてください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/chiang-rai/102",
+  "source_ids": [
+   "SRC-TH-57-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-58-SP-01",
+  "province_id": "TH-58",
+  "name_ja": "パンウン",
+  "name_official": "Pang Ung (Pang Tong Reservoir) / ปางอุ๋ง",
+  "type": "湖・自然",
+  "area": "ムアンメーホンソーン郡・หมอกจำแป่地区",
+  "facts": "山間の湖と森林の景観で知られる自然エリアです。",
+  "highlights": "静かな水辺の風景を楽しめます。訪問条件や許可の要否は最新の管理機関案内を確認してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Mae-Hong-Son/106",
+  "source_ids": [
+   "SRC-TH-58-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-58-SP-02",
+  "province_id": "TH-58",
+  "name_ja": "パーイ",
+  "name_official": "Pai / ปาย",
+  "type": "町・自然",
+  "area": "パーイ郡",
+  "facts": "山々に囲まれた地域で、メーホンソーン県を代表する観光エリアの一つです。",
+  "highlights": "山間の町での滞在や周辺の自然散策を楽しめます。連休や観光シーズンは宿泊予約を早めに検討しましょう。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Mae-Hong-Son/106",
+  "source_ids": [
+   "SRC-TH-58-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-60-SP-01",
+  "province_id": "TH-60",
+  "name_ja": "ブン・ボラペット",
+  "name_official": "Bueng Boraphet / บึงบอระเพ็ด",
+  "type": "湿地・自然",
+  "area": "ムアンナコーンサワン郡ほか3郡",
+  "facts": "多様な鳥類が生息する自然湖として紹介されています。",
+  "highlights": "湖の自然観察やボートでの散策を楽しめます。運航状況は現地で確認してください。",
+  "official_url": "https://www.tourismthailand.org/Attraction/bueng-boraphet",
+  "source_ids": [
+   "SRC-TH-60-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-60-SP-02",
+  "province_id": "TH-60",
+  "name_ja": "パーサーン",
+  "name_official": "Pasan / พาสาน",
+  "type": "建築・ランドマーク",
+  "area": "ムアンナコーンサワン郡・パークナムポー",
+  "facts": "パークナムポーにある、曲線的な建築が特徴のランドマークです。",
+  "highlights": "建築を眺めたり写真を撮ったりしながら、川の合流点周辺の景観を楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Nakhon%20Sawan/107",
+  "source_ids": [
+   "SRC-TH-60-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-60-SP-03",
+  "province_id": "TH-60",
+  "name_ja": "カオノー・カオケーオ",
+  "name_official": "Khao No – Khao Kaeo / เขาหน่อ-เขาแก้ว",
+  "type": "自然・展望",
+  "area": "บรรพตพิสัย郡",
+  "facts": "石灰岩の山並みと周辺の景観で知られる場所です。",
+  "highlights": "登山・展望を目的に訪れる場合は、気象や登山道の状況を確認してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Nakhon%20Sawan/107",
+  "source_ids": [
+   "SRC-TH-60-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-65-SP-01",
+  "province_id": "TH-65",
+  "name_ja": "ワット・プラシーラタナーマハータート",
+  "name_official": "Wat Phra Si Rattana Mahathat Woramahawihan / วัดพระศรีรัตนมหาธาตุวรมหาวิหาร",
+  "type": "寺院・文化",
+  "area": "ムアンピッサヌローク郡",
+  "facts": "プラ・プッタ・チンナラートを安置する寺院として知られています。",
+  "highlights": "仏像や寺院建築を見学できる、ピッサヌロークを代表する参拝地です。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phitsanulok/112",
+  "source_ids": [
+   "SRC-TH-65-01"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ表示確認・変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": [
+   "IMG-PLK-001"
+  ]
+ },
+ {
+  "id": "TH-65-SP-02",
+  "province_id": "TH-65",
+  "name_ja": "プーヒンローンクラー国立公園",
+  "name_official": "Phu Hin Rong Kla National Park / อุทยานแห่งชาติภูหินร่องกล้า",
+  "type": "国立公園・自然",
+  "area": "ナコーンサーン郡・チャットトラカーン郡・ロムサック郡",
+  "facts": "自然景観と歴史的背景を持つ国立公園として紹介されています。",
+  "highlights": "自然散策と地域の歴史をあわせて知ることができます。園内の利用条件を事前に確認してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phitsanulok/112",
+  "source_ids": [
+   "SRC-TH-65-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-65-SP-03",
+  "province_id": "TH-65",
+  "name_ja": "チャットトラカーン滝",
+  "name_official": "Chat Trakan Waterfall / น้ำตกชาติตระการ",
+  "type": "滝・自然",
+  "area": "チャットトラカーン郡",
+  "facts": "ピッサヌローク県の自然観光地として紹介されている滝です。",
+  "highlights": "水量や遊歩道の状態は季節・天候によって変わるため、訪問前に確認してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phitsanulok/112",
+  "source_ids": [
+   "SRC-TH-65-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-66-SP-01",
+  "province_id": "TH-66",
+  "name_ja": "ブン・シーファイ",
+  "name_official": "Bueng Si Fai / บึงสีไฟ",
+  "type": "湖・自然",
+  "area": "ムアンピチット郡",
+  "facts": "ピチットを代表する湖で、水辺の景色を楽しめる場所です。",
+  "highlights": "湖畔でゆっくり過ごしたり、夕景を眺めたりするのに向いています。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phichit/111",
+  "source_ids": [
+   "SRC-TH-66-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-66-SP-02",
+  "province_id": "TH-66",
+  "name_ja": "ピチット旧市街公園",
+  "name_official": "Phichit Old City Park / อุทยานเมืองเก่าพิจิตร",
+  "type": "歴史・遺跡",
+  "area": "ムアンピチット郡",
+  "facts": "スコータイからアユタヤ時代にかけての遺跡が残るエリアとして紹介されています。",
+  "highlights": "城壁や堀、寺院跡などを通じて地域の歴史に触れられます。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phichit/111",
+  "source_ids": [
+   "SRC-TH-66-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-66-SP-03",
+  "province_id": "TH-66",
+  "name_ja": "ワン・クロート古市場",
+  "name_official": "Wang Krot Old Market / ตลาดเก่าวังกรด",
+  "type": "市場・文化",
+  "area": "ムアンピチット郡",
+  "facts": "昔ながらの暮らしや商いの雰囲気が残る市場として紹介されています。",
+  "highlights": "地域の生活文化やローカルな商店を見て歩くのに向いています。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phichit/111",
+  "source_ids": [
+   "SRC-TH-66-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-64-SP-01",
+  "province_id": "TH-64",
+  "name_ja": "スコータイ歴史公園",
+  "name_official": "Sukhothai Historical Park / อุทยานประวัติศาสตร์สุโขทัย",
+  "type": "歴史遺産・世界遺産",
+  "area": "ムアン旧市街郡",
+  "facts": "スコータイ王朝の都の遺跡群を保存する歴史公園です。",
+  "highlights": "宮殿跡や寺院、堀や城壁などが広がり、遺跡群を巡りながら歴史をたどれます。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Sukhothai/114",
+  "source_ids": [
+   "SRC-TH-64-02"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ表示確認・変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-64-SP-02",
+  "province_id": "TH-64",
+  "name_ja": "ワット・シーチュム",
+  "name_official": "Wat Si Chum / วัดศรีชุม",
+  "type": "寺院・歴史遺産",
+  "area": "ムアン旧市街郡",
+  "facts": "四方を壁に囲まれた堂内に大きな仏像を安置する寺院として知られています。",
+  "highlights": "堂内に座す仏像の姿が見どころです。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Sukhothai/114",
+  "source_ids": [
+   "SRC-TH-64-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": [
+   "IMG-SKT-001"
+  ]
+ },
+ {
+  "id": "TH-64-SP-03",
+  "province_id": "TH-64",
+  "name_ja": "ワット・マハータート",
+  "name_official": "Wat Mahathat / วัดมหาธาตุ",
+  "type": "寺院・歴史遺産",
+  "area": "ムアン旧市街郡",
+  "facts": "スコータイ歴史公園内の主要な寺院遺跡の一つです。",
+  "highlights": "スコータイ様式の仏塔や遺跡の配置を見ながら、かつての都の中心部を歩けます。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Sukhothai/114",
+  "source_ids": [
+   "SRC-TH-64-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-67-SP-01",
+  "province_id": "TH-67",
+  "name_ja": "シーテープ歴史公園",
+  "name_official": "Si Thep Historical Park / อุทยานประวัติศาสตร์ศรีเทพ",
+  "type": "歴史遺産・世界遺産",
+  "area": "シーテープ郡",
+  "facts": "古代都市の遺跡群を保存する歴史公園で、ユネスコ世界遺産に登録されています。",
+  "highlights": "古代都市の構造や遺跡を見学し、地域の長い歴史に触れられます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/si-thep-historical-park",
+  "source_ids": [
+   "SRC-TH-67-03"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ表示確認・変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-67-SP-02",
+  "province_id": "TH-67",
+  "name_ja": "プータップブーク",
+  "name_official": "Phu Thap Boek / ภูทับเบิก",
+  "type": "山岳・展望地",
+  "area": "ローンカーオ郡",
+  "facts": "ペッチャブーン県の高地にある観光地で、山並みや朝の景色で知られています。",
+  "highlights": "高原の景観や周辺の農地を楽しめます。気温が下がる時期や天候の変化に備えてください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phetchabun/110",
+  "source_ids": [
+   "SRC-TH-67-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-67-SP-03",
+  "province_id": "TH-67",
+  "name_ja": "ワット・プラタート・パーソーンケーオ",
+  "name_official": "Wat Phra That Pha Son Kaew / วัดพระธาตุผาซ่อนแก้ว",
+  "type": "寺院・景観",
+  "area": "カオコー郡",
+  "facts": "山々に囲まれた場所に建つ寺院で、複数の白い仏像が重なる景観が特徴です。",
+  "highlights": "山の景色と寺院建築を一緒に楽しめます。参拝時は服装や撮影ルールに配慮してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phetchabun/110",
+  "source_ids": [
+   "SRC-TH-67-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": [
+   "IMG-PBN-001"
+  ]
+ },
+ {
+  "id": "TH-63-SP-01",
+  "province_id": "TH-63",
+  "name_ja": "ティーロースー滝",
+  "name_official": "Thi Lo Su Waterfall / น้ำตกทีลอซู",
+  "type": "滝・自然",
+  "area": "ウムパーン郡",
+  "facts": "ウムパーン野生生物保護区内にある大規模な滝として紹介されています。",
+  "highlights": "滝へのアクセスや入域条件は季節・道路状況によって変わるため、訪問前に管理機関の最新案内を確認してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Tak/115",
+  "source_ids": [
+   "SRC-TH-63-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-63-SP-02",
+  "province_id": "TH-63",
+  "name_ja": "ブミポン・ダム",
+  "name_official": "Bhumibol Dam / เขื่อนภูมิพล",
+  "type": "ダム・景観",
+  "area": "サームガオ郡",
+  "facts": "ターク県の代表的な景観スポットとして紹介されているダムです。",
+  "highlights": "ダム周辺の景色を楽しめます。見学可能エリアや施設の利用条件は現地案内に従ってください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Tak/115",
+  "source_ids": [
+   "SRC-TH-63-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": [
+   "IMG-TAK-001"
+  ]
+ },
+ {
+  "id": "TH-63-SP-03",
+  "province_id": "TH-63",
+  "name_ja": "ラタナコーシン200周年記念吊り橋",
+  "name_official": "Rattanakosin 200 Years Bridge / สะพานแขวนสมโภชกรุงรัตนโกสินทร์ 200 ปี",
+  "type": "橋・景観",
+  "area": "ムアンターク郡",
+  "facts": "ピン川沿いの景観を楽しめる橋としてTATが紹介しています。",
+  "highlights": "川や周辺の街並みを眺める立ち寄り先です。夜間の照明や通行条件は訪問前に確認してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Tak/115",
+  "source_ids": [
+   "SRC-TH-63-02"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-62-SP-01",
+  "province_id": "TH-62",
+  "name_ja": "カムペーンペット歴史公園",
+  "name_official": "Kamphaeng Phet Historical Park",
+  "type": "歴史遺跡・世界遺産",
+  "area": "ムアンカムペーンペット郡",
+  "facts": "城壁・堀・寺院遺跡などからなる歴史公園。スコータイ関連の歴史的遺跡群として世界遺産に登録されている。",
+  "highlights": "ワット・プラケーオやワット・チャーンロープなどの遺跡を巡り、古代都市の構造や建築を鑑賞できる。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Rai/103",
+  "source_ids": [
+   "SRC-TH-62-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-62-SP-02",
+  "province_id": "TH-62",
+  "name_ja": "クローンラーン国立公園",
+  "name_official": "Khlong Lan National Park",
+  "type": "国立公園・自然",
+  "area": "クローンラーン郡",
+  "facts": "カムペーンペット県の代表的な自然観光地としてTATが紹介している国立公園。",
+  "highlights": "森林や滝などの自然を楽しむ候補。園内施設・入域条件・季節ごとの通行状況は訪問前に確認。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Rai/103",
+  "source_ids": [
+   "SRC-TH-62-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-62-SP-03",
+  "province_id": "TH-62",
+  "name_ja": "メーウォン国立公園",
+  "name_official": "Mae Wong National Park",
+  "type": "国立公園・山岳",
+  "area": "カムペーンペット県・ナコーンサワン県周辺",
+  "facts": "県内の自然観光地としてTATが紹介し、モークチュー山頂は冬季の霧景色で知られる。",
+  "highlights": "山岳景観や自然を楽しむ候補。登山道・キャンプ・入域条件は国立公園の最新案内を確認。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Rai/103",
+  "source_ids": [
+   "SRC-TH-62-01"
+  ],
+  "fee_status": "未確認（変動情報）",
+  "status": "公開候補・個別確認前",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-53-SP-01",
+  "province_id": "TH-53",
+  "name_ja": "プラミン橋",
+  "name_official": "Paramin Bridge",
+  "type": "橋・歴史",
+  "area": "ピチャイ郡・バーンダーラー",
+  "facts": "ラーマ5世期の1906年に建設され、ナーン川を渡る北部鉄道の橋。1909年12月7日にラーマ5世が開通式を行い、橋名を授けた。第二次世界大戦中に損傷し、1953年に鋼橋として再建された。",
+  "highlights": "橋の下は川沿いの公共公園として整備されている。バーンダーラー分岐駅周辺の鉄道史とあわせて訪問できる。",
+  "official_url": "https://www.tourismthailand.org/Articles/7-places-to-visit-in-uttaradit",
+  "source_ids": [
+   "SRC-TH-53-02"
+  ],
+  "fee_status": "2026-12-16（TAT記事確認）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-53-SP-02",
+  "province_id": "TH-53",
+  "name_ja": "ワット・プラボーロマタート・トゥンヤン",
+  "name_official": "Wat Phra Borommathat Thung Yang",
+  "type": "寺院・文化",
+  "area": "ラップレー郡・トゥンヤン",
+  "facts": "ランナー様式の三層屋根を持つ本堂、チェンセーン期の仏像、プラ・サン・トーンを描いた壁画、仏舎利を納める仏塔がある古刹。",
+  "highlights": "寺院建築と壁画を鑑賞する文化スポット。参拝時は服装・撮影ルールに配慮。",
+  "official_url": "https://www.tourismthailand.org/Articles/7-places-to-visit-in-uttaradit",
+  "source_ids": [
+   "SRC-TH-53-02"
+  ],
+  "fee_status": "2026-12-16（TAT記事確認）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-53-SP-03",
+  "province_id": "TH-53",
+  "name_ja": "ラムナムナーン国立公園",
+  "name_official": "Lam Nam Nan National Park",
+  "type": "国立公園・自然",
+  "area": "ウッタラディット県・プレー県にまたがる",
+  "facts": "プレー県とウッタラディット県にまたがる山地の国立公園。最高地点プー・パヤーポーは標高1,350mで、シリキット・ダム上流の水源域を含む。",
+  "highlights": "シリキット・ダム貯水池、ケーンナンパヤー急流、複数の滝などが見どころです。",
+  "official_url": "https://www.tourismthailand.org/Articles/7-places-to-visit-in-uttaradit",
+  "source_ids": [
+   "SRC-TH-53-02"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ表示確認・変動情報）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-53-SP-04",
+  "province_id": "TH-53",
+  "name_ja": "ワット・プローイ・サグワン・ニルン",
+  "name_official": "Wat Phloi Sangwon Nirun",
+  "type": "寺院・文化",
+  "area": "トーンサエンカン郡・パークカー地区",
+  "facts": "ナー・ルアン寺院の分院として紹介される寺院。ナーガに守られた姿勢の大仏像プラ・サーラ・スティ・ムニナートを安置する。",
+  "highlights": "ナーガ像と寺院入口の双龍装飾が特徴。",
+  "official_url": "https://www.tourismthailand.org/Articles/7-places-to-visit-in-uttaradit",
+  "source_ids": [
+   "SRC-TH-53-02"
+  ],
+  "fee_status": "2026-12-16（TAT記事確認）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-53-SP-05",
+  "province_id": "TH-53",
+  "name_ja": "フアイナムリー・スカイウォーク",
+  "name_official": "Huai Nam Ri Skywalk",
+  "type": "展望・ダム",
+  "area": "ター・プラー郡・チリム地区",
+  "facts": "フアイナムリー貯水池プロジェクトの一部として整備された全長720mのコンクリート橋。",
+  "highlights": "貯水池を見下ろす展望スポット。冬季には雲海が見られることがあるとTATが紹介。",
+  "official_url": "https://www.tourismthailand.org/Articles/7-places-to-visit-in-uttaradit",
+  "source_ids": [
+   "SRC-TH-53-02"
+  ],
+  "fee_status": "2026-12-16（TAT記事確認）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-53-SP-06",
+  "province_id": "TH-53",
+  "name_ja": "ワット・タータノン",
+  "name_official": "Wat Tha Thanon",
+  "type": "寺院・文化",
+  "area": "ムアンウッタラディット郡・ターイット地区",
+  "facts": "ナーン川沿い、ウッタラディット駅の向かいに位置する寺院。チェンセーン期の青銅仏ルアンポーペットを安置する。",
+  "highlights": "駅から近く、鉄道利用の前後にも立ち寄りやすい寺院。",
+  "official_url": "https://www.tourismthailand.org/Articles/7-places-to-visit-in-uttaradit",
+  "source_ids": [
+   "SRC-TH-53-02"
+  ],
+  "fee_status": "2026-12-16（TAT記事確認）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-53-SP-07",
+  "province_id": "TH-53",
+  "name_ja": "ワット・バーンケーンタイ",
+  "name_official": "Wat Ban Kaeng Tai",
+  "type": "寺院・歴史",
+  "area": "トロン郡・バーンケーン地区",
+  "facts": "約300年前に創建されたとTATが紹介する寺院。かつてナーン川の中州にあったが、川岸の浸食を受け現在地に移された。",
+  "highlights": "プラヤー・ピチャイが幼少期に修練した場所と伝えられ、ルアンポーペット像を安置する。",
+  "official_url": "https://www.tourismthailand.org/Articles/7-places-to-visit-in-uttaradit",
+  "source_ids": [
+   "SRC-TH-53-02"
+  ],
+  "fee_status": "2026-12-16（TAT記事確認）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-61-SP-01",
+  "province_id": "TH-61",
+  "name_ja": "フップパータート",
+  "name_official": "Hup Pa That Cave",
+  "type": "自然・洞窟",
+  "area": "ランサック郡",
+  "facts": "石灰岩地形の洞窟と、内部に広がるビャクダン科植物の森が特徴としてTATに紹介されている。",
+  "highlights": "鍾乳石・石筍と独特の植生を観察する自然スポット。管理区域のルールに従う。",
+  "official_url": "https://www.tourismthailand.org/Attraction/tham-hup-pa-tat",
+  "source_ids": [
+   "SRC-TH-61-02"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ確認）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-61-SP-02",
+  "province_id": "TH-61",
+  "name_ja": "ワット・ターソン（ワット・チャンタラーム）",
+  "name_official": "Wat Tha Sung (Wat Chantharam)",
+  "type": "寺院・建築",
+  "area": "ムアンウタイターニー郡",
+  "facts": "約100mのガラス張りの礼拝堂を持つ寺院としてTATが紹介している。",
+  "highlights": "ガラス装飾の堂内が見どころ。礼拝時間・撮影ルールを現地で確認。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phang-Nga/116",
+  "source_ids": [
+   "SRC-TH-61-01"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ確認）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-61-SP-03",
+  "province_id": "TH-61",
+  "name_ja": "ワット・タムカオウォン",
+  "name_official": "Wat Tham Khao Wong",
+  "type": "寺院・建築",
+  "area": "バーンライ郡",
+  "facts": "石灰岩の山を背景に建つ、木造のタイ伝統建築を持つ寺院。",
+  "highlights": "木造建築と周囲の岩山の景観をあわせて鑑賞できる。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phang-Nga/116",
+  "source_ids": [
+   "SRC-TH-61-01"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ確認）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-61-SP-04",
+  "province_id": "TH-61",
+  "name_ja": "フアイカーケン野生生物保護区",
+  "name_official": "Huai Kha Khaeng Wildlife Sanctuary",
+  "type": "自然保護区・世界遺産",
+  "area": "ウタイターニー県ほか",
+  "facts": "豊かな森林と野生生物で知られるユネスコ世界自然遺産。TATは指定ルートでの自然観察・学習を紹介している。",
+  "highlights": "通常の観光地と異なり、入域可能区域・ガイド・活動条件の確認が必要。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phang-Nga/116",
+  "source_ids": [
+   "SRC-TH-61-01"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ確認）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-61-SP-05",
+  "province_id": "TH-61",
+  "name_ja": "ワット・ウポーサタラーム",
+  "name_official": "Wat Uposatharam",
+  "type": "寺院・歴史",
+  "area": "ムアンウタイターニー郡・サケークラン川沿い",
+  "facts": "サケークラン川沿いに位置する古寺。TATは西洋風の建築要素を含む複数様式の建築を紹介している。",
+  "highlights": "川沿いの歴史的景観と建築を鑑賞できる。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phang-Nga/116",
+  "source_ids": [
+   "SRC-TH-61-01"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ確認）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-61-SP-06",
+  "province_id": "TH-61",
+  "name_ja": "パーン・サワン堰",
+  "name_official": "Pang Sawan Weir",
+  "type": "水辺・景観",
+  "area": "バーンライ郡",
+  "facts": "ウタイターニー県の自然景観スポットとしてTATが紹介している堰。",
+  "highlights": "水が流れ落ちる景観で知られる。水量・立入条件は天候に左右される。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Phang-Nga/116",
+  "source_ids": [
+   "SRC-TH-61-01"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ確認）",
+  "status": "公開候補・料金等の変動情報は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-62-SP-04",
+  "province_id": "TH-62",
+  "name_ja": "ワット・プラシーイリヤボット",
+  "name_official": "Wat Phra Si Iriyabot",
+  "type": "寺院・遺跡",
+  "area": "カムペーンペット歴史公園内",
+  "facts": "歴史公園内に位置する寺院遺跡。ラテライトを用いた建築遺構が特徴としてTATに紹介されている。",
+  "highlights": "歴史公園の遺跡群の一つとして、周辺の城壁・寺院遺構とあわせて見学できる。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Rai/103",
+  "source_ids": [
+   "SRC-TH-62-01"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ確認）",
+  "status": "公開候補・営業条件は要確認",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-62-SP-05",
+  "province_id": "TH-62",
+  "name_ja": "ナコーンチュム・レトロマーケット",
+  "name_official": "Nakhon Chum Retro Market",
+  "type": "市場・文化",
+  "area": "ナコーンチュム地区",
+  "facts": "タイ伝統衣装をまとった商人がいるレトロな雰囲気の市場としてTATが紹介している。",
+  "highlights": "地域産品や地元の雰囲気を楽しむ候補。開催日・時間は別途確認。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Rai/103",
+  "source_ids": [
+   "SRC-TH-62-01"
+  ],
+  "fee_status": "2026-12-16（TAT公式ページ確認）",
+  "status": "公開候補・営業条件は要確認",
+  "photo_ids": []
+ }
+]
