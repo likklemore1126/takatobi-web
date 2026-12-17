@@ -1147,7 +1147,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-CBI-001"
+  ]
  },
  {
   "id": "TH-20-SP-05",
@@ -1164,7 +1166,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-CBI-002"
+  ]
  },
  {
   "id": "TH-20-SP-06",
@@ -1181,7 +1185,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-CBI-003"
+  ]
  },
  {
   "id": "TH-21-SP-01",
@@ -1220,7 +1226,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-RYG-001"
+  ]
  },
  {
   "id": "TH-21-SP-03",
@@ -1293,7 +1301,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-CTI-001"
+  ]
  },
  {
   "id": "TH-22-SP-03",
@@ -1367,7 +1377,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-TRT-001"
+  ]
  },
  {
   "id": "TH-23-SP-02",
@@ -1384,7 +1396,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-TRT-002"
+  ]
  },
  {
   "id": "TH-23-SP-03",
@@ -1401,7 +1415,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-TRT-003"
+  ]
  },
  {
   "id": "TH-23-SP-04",
@@ -1418,7 +1434,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-TRT-004"
+  ]
  },
  {
   "id": "TH-23-SP-05",
@@ -1532,7 +1550,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-PRI-001"
+  ]
  },
  {
   "id": "TH-25-SP-02",
@@ -1549,7 +1569,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-PRI-002"
+  ]
  },
  {
   "id": "TH-25-SP-03",
@@ -1566,7 +1588,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-PRI-003"
+  ]
  },
  {
   "id": "TH-25-SP-04",
@@ -1584,7 +1608,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-PRI-004"
+  ]
  },
  {
   "id": "TH-25-SP-05",
@@ -1601,7 +1627,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-PRI-005"
+  ]
  },
  {
   "id": "TH-26-SP-01",
@@ -1618,7 +1646,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-NYK-002"
+  ]
  },
  {
   "id": "TH-26-SP-02",
@@ -1653,7 +1683,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-NYK-003"
+  ]
  },
  {
   "id": "TH-26-SP-04",
@@ -1689,7 +1721,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-NYK-004"
+  ]
  },
  {
   "id": "TH-27-SP-01",
@@ -1707,7 +1741,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-SKA-001"
+  ]
  },
  {
   "id": "TH-27-SP-02",
@@ -1725,7 +1761,9 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-SKA-002"
+  ]
  },
  {
   "id": "TH-27-SP-03",
@@ -1739,6 +1777,739 @@
   "official_url": "https://www.tourismthailand.org/Articles/5-natural-wonders-en",
   "source_ids": [
    "SRC-TH-27-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SKA-003"
+  ]
+ },
+ {
+  "id": "TH-10-SP-01",
+  "province_id": "TH-10",
+  "name_ja": "王宮",
+  "name_official": "The Grand Palace / พระบรมมหาราชวัง",
+  "type": "寺院・文化",
+  "area": "プラナコーン区",
+  "facts": "バンコクが都となって以来、タイ王室を象徴する建築です。現在、王室の方々はチットラダー宮殿にお住まいで、王宮は主に儀式の場として使われています。",
+  "highlights": "王室の儀式に使われる格式の高い場所です。見学の際は、袖のある上着と長ズボン（女性はひざ丈以上のスカートも可）など、決められた服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/the-grand-palace",
+  "source_ids": [
+   "SRC-TH-10-02",
+   "SRC-TH-CEN-DRESS"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-10-SP-02",
+  "province_id": "TH-10",
+  "name_ja": "ワット・ポー",
+  "name_official": "Wat Phra Chetuphon Wimonmangkalaram (Wat Pho) / วัดพระเชตุพนวิมลมังคลาราม",
+  "type": "寺院・文化",
+  "area": "プラナコーン区",
+  "facts": "王宮の隣にある寺院です。ラーマ3世の時代に、れんがと漆喰でつくられ金で覆われた大きな寝釈迦仏が祀られています。",
+  "highlights": "金色に輝く大きな寝釈迦仏が見どころです。王宮と合わせて歩いて回れます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-phra-chetuphon-wimonmangkalaram-ratchaworamahawihan-or-wat-pho",
+  "source_ids": [
+   "SRC-TH-10-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-10-SP-03",
+  "province_id": "TH-10",
+  "name_ja": "ワット・アルン",
+  "name_official": "Wat Arun Ratchawararam / วัดอรุณราชวราราม",
+  "type": "寺院・文化",
+  "area": "バンコクヤイ区",
+  "facts": "チャオプラヤー川の西岸に建つ「暁の寺」です。特徴的な仏塔（プラーン）は、19世紀初めのラーマ2世の時代につくられました。",
+  "highlights": "川沿いにそびえる仏塔は、対岸や川の上からも眺められます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phraprang-wat-arun-ratchawararam-ratchawora-mahawi",
+  "source_ids": [
+   "SRC-TH-10-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-10-SP-04",
+  "province_id": "TH-10",
+  "name_ja": "ワット・サケットと黄金の山",
+  "name_official": "Wat Saket and the Golden Mount / วัดสระเกศ ภูเขาทอง",
+  "type": "寺院・文化",
+  "area": "チャックラパットディポン通り",
+  "facts": "バンコクで唯一の丘とされる場所に建つ寺院です。もとはワット・サケーと呼ばれ、ラーマ1世の時代に再建されてワット・サケットと名付けられました。",
+  "highlights": "320段の階段を上った頂上から、ラタナコーシン島（旧市街）を一望できます。毎年ロイクラトンの時期には、仏舎利をたたえる7日7夜の祭りが開かれます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-saket-and-the-golden-mount",
+  "source_ids": [
+   "SRC-TH-10-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-10-SP-05",
+  "province_id": "TH-10",
+  "name_ja": "チャトゥチャック・ウィークエンドマーケット",
+  "name_official": "Chatuchak Weekend Market / ตลาดนัดจตุจักร",
+  "type": "市場・ショッピング",
+  "area": "チャトゥチャック区（パホンヨーティン通り）",
+  "facts": "チャトゥチャック公園の近くにある大きな市場で、27の区画に8,000以上の店が並びます。",
+  "highlights": "衣類やバッグ、手工芸品、みやげ物、食べ物のほか、花や植物、骨董品、古書も見つかります。BTSモーチット駅やMRTの駅から歩いて行けます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/chatuchak-weekend-market",
+  "source_ids": [
+   "SRC-TH-10-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-11-SP-01",
+  "province_id": "TH-11",
+  "name_ja": "ムアンボーラン（エンシェント・シティ）",
+  "name_official": "Ancient City (Mueang Boran) / เมืองโบราณ",
+  "type": "寺院・文化",
+  "area": "ムアンサムットプラーカーン郡",
+  "facts": "世界最大級の野外博物館のひとつとされ、タイ各地の重要な建物や場所116か所を再現しています。市街地から約8kmの場所にあります。",
+  "highlights": "広い園内は、自転車やトラム、ボートで回れます。タイ全国の名所を一度にめぐるように見学できます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ancient-city",
+  "source_ids": [
+   "SRC-TH-11-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-11-SP-02",
+  "province_id": "TH-11",
+  "name_ja": "エラワン・ミュージアム",
+  "name_official": "Erawan Museum / พิพิธภัณฑ์ช้างเอราวัณ",
+  "type": "寺院・文化",
+  "area": "ムアンサムットプラーカーン郡",
+  "facts": "三つの頭を持つ巨大な象の形をした建物の中に、骨董品や聖なる品々のコレクションを収めた博物館です。",
+  "highlights": "遠くからも目を引く三頭の象の建物そのものが見どころです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/erawan-museum",
+  "source_ids": [
+   "SRC-TH-11-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-11-SP-03",
+  "province_id": "TH-11",
+  "name_ja": "バーンナムプン水上マーケット",
+  "name_official": "Bang Namphueng Floating Market / ตลาดน้ำบางน้ำผึ้ง",
+  "type": "市場・ショッピング",
+  "area": "プラプラデーン郡",
+  "facts": "タイ・モン系の人々が暮らすコミュニティの運河沿いに開かれる市場で、地元の人たちが店を出しています。",
+  "highlights": "料理やお菓子、農産物、季節の果物、観葉植物、地元の特産品（OTOP）などが並びます。開催は週末が中心なので、日時は訪問前に確認しましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/bang-namphueng-floating-market",
+  "source_ids": [
+   "SRC-TH-11-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-12-SP-01",
+  "province_id": "TH-12",
+  "name_ja": "クレット島",
+  "name_official": "Ko Kret / เกาะเกร็ด",
+  "type": "村・エコツーリズム",
+  "area": "パーククレット郡",
+  "facts": "チャオプラヤー川の湾曲部を横切る運河を掘ったことでできた島です。住民の多くはモン族の子孫で、アユタヤ様式を残す寺院があります。",
+  "highlights": "島のワット・ポラマイイカワートは、モン語の読経を今に伝える寺とされています。島は小さいので、自転車やバイクで回るのが一般的です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ko-kret",
+  "source_ids": [
+   "SRC-TH-12-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-12-SP-02",
+  "province_id": "TH-12",
+  "name_ja": "ワット・チャルームプラキアット",
+  "name_official": "Wat Chaloem Phra Kiat Worawihan / วัดเฉลิมพระเกียรติวรวิหาร",
+  "type": "寺院・文化",
+  "area": "ムアンノンタブリー郡",
+  "facts": "チャオプラヤー川の西岸に建つ二級王室寺院です。1847年、ラーマ3世が祖父母と母にささげて建立しました。",
+  "highlights": "本堂は漆喰の装飾や中国の陶磁器、壁画で飾られ、境内にはセイロン様式の仏塔や、タイと中国の様式を合わせた説法堂があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-chaloem-phra-kiat-worawiharn",
+  "source_ids": [
+   "SRC-TH-12-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-12-SP-03",
+  "province_id": "TH-12",
+  "name_ja": "ワット・サオトーンヒン",
+  "name_official": "Wat Sao Thong Hin / วัดเสาธงหิน",
+  "type": "寺院・文化",
+  "area": "バーンヤイ郡",
+  "facts": "オームノン運河のそばにある寺院で、アユタヤ時代後期の1767年ごろに建てられました。かつてはワット・サックと呼ばれていました。",
+  "highlights": "古い本堂の本尊は、銀で鋳造されたという言い伝えがあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-sao-thong-hin",
+  "source_ids": [
+   "SRC-TH-12-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-13-SP-01",
+  "province_id": "TH-13",
+  "name_ja": "ワット・チェーディーホイ",
+  "name_official": "Wat Chedi Hoi / วัดเจดีย์หอย",
+  "type": "寺院・文化",
+  "area": "ラートルムケーオ郡",
+  "facts": "地下から約800万年前とされる大きなカキの化石が見つかった寺院です。住職がその貝殻を使い、珍しい形の仏塔を2基つくりました。",
+  "highlights": "カキの貝殻でできた仏塔が見どころです。周辺にはトキやウ、アカガシラサギなどの鳥が集まります。",
+  "official_url": "https://www.tourismthailand.org/Articles/10-things-to-do-in-pathum-thani",
+  "source_ids": [
+   "SRC-TH-13-01",
+   "SRC-TH-13-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-13-SP-02",
+  "province_id": "TH-13",
+  "name_ja": "クローンラヘーン古い市場",
+  "name_official": "Khlong Rahaeng Old Market / ตลาดโบราณคลองระแหง",
+  "type": "市場・ショッピング",
+  "area": "ラートルムケーオ郡",
+  "facts": "ラヘーン運河のほとりにある地元の市場です。",
+  "highlights": "木造の建物が残り、運河の水運とともにあった昔の暮らしの雰囲気を感じられます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khlong-rahaeng-old-market",
+  "source_ids": [
+   "SRC-TH-13-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-13-SP-03",
+  "province_id": "TH-13",
+  "name_ja": "国王即位50周年記念農業博物館",
+  "name_official": "Golden Jubilee Museum of Agriculture / พิพิธภัณฑ์การเกษตรเฉลิมพระเกียรติ",
+  "type": "寺院・文化",
+  "area": "クローンルアン郡",
+  "facts": "ラーマ9世が提唱した「足るを知る経済（充足経済）」の考え方を、最新の技術を使って紹介する博物館です。",
+  "highlights": "イベントや農業の講座が開かれ、レストランやカフェ、ロイヤルプロジェクトの製品を扱う店もあります。",
+  "official_url": "https://www.tourismthailand.org/Articles/10-things-to-do-in-pathum-thani",
+  "source_ids": [
+   "SRC-TH-13-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-14-SP-01",
+  "province_id": "TH-14",
+  "name_ja": "アユタヤ歴史公園（ワット・プラシーサンペット）",
+  "name_official": "Phra Nakhon Si Ayutthaya Historical Park / อุทยานประวัติศาสตร์พระนครศรีอยุธยา",
+  "type": "寺院・文化",
+  "area": "プラナコーンシーアユタヤ郡",
+  "facts": "アユタヤの町の中心にある歴史公園で、ユネスコの世界遺産です。1日では回りきれないほど多くの寺院や遺跡があります。",
+  "highlights": "王宮の敷地内にあったワット・プラシーサンペットは王室専用の寺院で、高い基壇の上に並ぶ3基の釣鐘形の仏塔には、アユタヤ王の遺灰が納められています。",
+  "official_url": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+  "source_ids": [
+   "SRC-TH-14-01",
+   "SRC-TH-14-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-14-SP-02",
+  "province_id": "TH-14",
+  "name_ja": "ワット・マハータート",
+  "name_official": "Wat Mahathat / วัดมหาธาตุ",
+  "type": "寺院・文化",
+  "area": "プラナコーンシーアユタヤ郡",
+  "facts": "仏舎利を納め、大僧正の座所でもあった寺院の遺跡です。",
+  "highlights": "アユタヤ陥落の際に台座から落ちた砂岩の仏頭が、長い年月をかけて木の根に包まれた姿で残り、写真の名所になっています。",
+  "official_url": "https://www.tourismthailand.org/Articles/discover-9-sacred-mahathat-temples-for-blessings",
+  "source_ids": [
+   "SRC-TH-14-04",
+   "SRC-TH-14-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-14-SP-03",
+  "province_id": "TH-14",
+  "name_ja": "ワット・チャイワッタナーラーム",
+  "name_official": "Wat Chaiwatthanaram / วัดไชยวัฒนาราม",
+  "type": "寺院・文化",
+  "area": "プラナコーンシーアユタヤ郡（チャオプラヤー川西岸）",
+  "facts": "島の外、チャオプラヤー川の西岸にある寺院で、1630年にプラーサートトーン王が建てました。中央の大きな仏塔（プラーン）を、基壇の四隅の小さな仏塔が囲んでいます。",
+  "highlights": "夕日の名所として人気があり、川をボートで渡ると対岸から寺院の全景を眺められます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-chaiwatthanaram",
+  "source_ids": [
+   "SRC-TH-14-05",
+   "SRC-TH-14-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-14-SP-04",
+  "province_id": "TH-14",
+  "name_ja": "ワット・パナンチューン",
+  "name_official": "Wat Phanan Choeng Worawihan / วัดพนัญเชิงวรวิหาร",
+  "type": "寺院・文化",
+  "area": "プラナコーンシーアユタヤ郡（クローンスアンプルー地区）",
+  "facts": "パーサック川のほとりにある二級王室寺院で、アユタヤが都になる前からあったとされています。",
+  "highlights": "本尊は高さ約19mの金色の座仏「ルアンポートー」で、地元では「サムポーコン」とも呼ばれています。",
+  "official_url": "https://www.tourismthailand.org/Articles/spiritural-places-to-visit-for-blessing-in-2025",
+  "source_ids": [
+   "SRC-TH-14-06",
+   "SRC-TH-14-07"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-15-SP-01",
+  "province_id": "TH-15",
+  "name_ja": "ワット・ムアン",
+  "name_official": "Wat Muang / วัดม่วง",
+  "type": "寺院・文化",
+  "area": "ウィセートチャイチャーン郡",
+  "facts": "降魔印の姿をした金色の巨大な座仏がある寺院です。仏像は高さ95m、ひざの幅63mあります。",
+  "highlights": "遠くからでも見える金色の大仏が見どころです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-muang",
+  "source_ids": [
+   "SRC-TH-15-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-15-SP-02",
+  "province_id": "TH-15",
+  "name_ja": "ワット・チャイヨー",
+  "name_official": "Wat Chaiyo Worawihan (Wat Ket Chaiyo) / วัดไชโยวรวิหาร",
+  "type": "寺院・文化",
+  "area": "チャイヨー郡",
+  "facts": "チャオプラヤー川の西岸にある寺院で、瞑想の姿をした仏像「ルアンポートー」が祀られています。",
+  "highlights": "本堂には、ラーマ5世の時代に描かれた仏陀の生涯の壁画があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-chaiyo-worawihan-or-wat-ket-chaiyo",
+  "source_ids": [
+   "SRC-TH-15-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-15-SP-03",
+  "province_id": "TH-15",
+  "name_ja": "ワット・クンインタプラムーン",
+  "name_official": "Wat Khun Inthapramun / วัดขุนอินทประมูล",
+  "type": "寺院・文化",
+  "area": "ポートーン郡",
+  "facts": "アーントーンで最も古い寺院のひとつです。",
+  "highlights": "「プラシームアントーン」と呼ばれる大きな寝釈迦仏が祀られています。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Ang-Thong/218",
+  "source_ids": [
+   "SRC-TH-15-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-15-SP-04",
+  "province_id": "TH-15",
+  "name_ja": "太鼓づくりの村",
+  "name_official": "Drum-Making Village / หมู่บ้านทำกลอง",
+  "type": "村・エコツーリズム",
+  "area": "パーモーク郡",
+  "facts": "牛の皮を太鼓の面に使う、伝統的な太鼓づくりの村です。",
+  "highlights": "木を彫る最初の工程から、組み立て、音の調整まで、太鼓ができあがるまでの作業を見学できます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/drum-making-village",
+  "source_ids": [
+   "SRC-TH-15-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-16-SP-01",
+  "province_id": "TH-16",
+  "name_ja": "プラ・プラーン・サームヨート",
+  "name_official": "Phra Prang Sam Yot / พระปรางค์สามยอด",
+  "type": "寺院・文化",
+  "area": "ムアンロッブリー郡",
+  "facts": "3基の仏塔（プラーン）を回廊でつないだ、12〜13世紀ごろのバイヨン様式のクメール建築です。鉄道の西側、プラカーン祠の近くの小高い場所にあります。",
+  "highlights": "周辺はサルが多いことで知られ、ロッブリーを代表する風景になっています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phra-prang-sam-yot",
+  "source_ids": [
+   "SRC-TH-16-02",
+   "SRC-TH-16-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-16-SP-02",
+  "province_id": "TH-16",
+  "name_ja": "プラ・ナーラーイ・ラーチャニウェート（ナーラーイ王宮殿）",
+  "name_official": "Phra Narai Ratchaniwet / พระนารายณ์ราชนิเวศน์",
+  "type": "寺院・文化",
+  "area": "ムアンロッブリー郡",
+  "facts": "1666年、ナーラーイ王がロッブリーに王の住まいとして建てた宮殿です。外廷・中廷・内廷の3つの区域に分かれ、11の門で守られています。宮殿内の建物は、ソムデット・プラナーラーイ国立博物館になっています。",
+  "highlights": "タイとフランスの建築様式を合わせたドゥシットサワン・タンヤーマハープラサート宮殿など、異国の影響を受けた建物が見どころです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phra-narai-ratchaniwet",
+  "source_ids": [
+   "SRC-TH-16-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-16-SP-03",
+  "province_id": "TH-16",
+  "name_ja": "ワット・プラシーラッタナマハータート",
+  "name_official": "Wat Phra Si Rattana Mahathat (Lop Buri) / วัดพระศรีรัตนมหาธาตุ ลพบุรี",
+  "type": "寺院・文化",
+  "area": "ムアンロッブリー郡（プラヤーカムチャット通り）",
+  "facts": "クメール時代に建てられ、アユタヤ時代の王たちによって修復されてきた寺院の遺跡です。",
+  "highlights": "ラテライトと漆喰でできた仏塔や、仏像の漆喰彫刻が残る破風が見どころです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-phra-si-rattana-mahathat",
+  "source_ids": [
+   "SRC-TH-16-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-17-SP-01",
+  "province_id": "TH-17",
+  "name_ja": "ワット・プラノーン・チャクシー",
+  "name_official": "Wat Phra Non Chakkrasi Worawihan / วัดพระนอนจักรสีห์วรวิหาร",
+  "type": "寺院・文化",
+  "area": "ムアンシンブリー郡",
+  "facts": "シンブリーの町から南へ約4km、シンブリーとスパンブリーを結ぶ道沿いにある寺院です。全長約46mのスコータイ様式の寝釈迦仏が祀られています。",
+  "highlights": "地元の人々に深く信仰されている、大きな寝釈迦仏が見どころです。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/sing-buri/238",
+  "source_ids": [
+   "SRC-TH-17-01",
+   "SRC-TH-17-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-17-SP-02",
+  "province_id": "TH-17",
+  "name_ja": "ワット・プッタ",
+  "name_official": "Wat Buddha / วัดพุทธ",
+  "type": "寺院・文化",
+  "area": "ムアンシンブリー郡",
+  "facts": "池の中央に本堂が建つ寺院で、この本堂は重要な仏教の日の儀式に使われています。",
+  "highlights": "観音像の庭園や中国式の祠、世界各地の古いビーズを集めた石の博物館があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-buddha",
+  "source_ids": [
+   "SRC-TH-17-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-17-SP-03",
+  "province_id": "TH-17",
+  "name_ja": "ワット・アムパワン",
+  "name_official": "Wat Amphawan / วัดอัมพวัน",
+  "type": "寺院・文化",
+  "area": "プロムブリー郡",
+  "facts": "アユタヤ時代からワット・アムパワンの名で呼ばれてきた古い寺院です。",
+  "highlights": "長い歴史をもつ地域の寺院として、静かに参拝できます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-amphawan-2",
+  "source_ids": [
+   "SRC-TH-17-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-18-SP-01",
+  "province_id": "TH-18",
+  "name_ja": "チャイナート鳥類公園",
+  "name_official": "Chainat Bird Park / สวนนกชัยนาท",
+  "type": "自然・国立公園",
+  "area": "ムアンチャイナート郡",
+  "facts": "1983年に造られた公園で、アジア最大の鳥舎とされています。100種以上の鳥が暮らしています。",
+  "highlights": "チャオプラヤー川の淡水魚を集めた水族館や、小さな人工の滝、庭園もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/chainat-bird-park",
+  "source_ids": [
+   "SRC-TH-18-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-18-SP-02",
+  "province_id": "TH-18",
+  "name_ja": "チャオプラヤー・ダム",
+  "name_official": "Chao Phraya Dam / เขื่อนเจ้าพระยา",
+  "type": "自然・国立公園",
+  "area": "サッパヤー郡",
+  "facts": "タイで最初のダムとされる、チャオプラヤー川のダムです。",
+  "highlights": "チャイナートとシンブリーを回る2日間のモデルコースにも組み込まれている、県の代表的な景観です。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chainat/221",
+  "source_ids": [
+   "SRC-TH-18-01",
+   "SRC-TH-18-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-18-SP-03",
+  "province_id": "TH-18",
+  "name_ja": "ワット・マハータート（チャイナート）",
+  "name_official": "Wat Mahathat (Chai Nat) / วัดมหาธาตุ ชัยนาท",
+  "type": "寺院・文化",
+  "area": "サンカブリー郡（プラーク）",
+  "facts": "古い町プラークにある古寺で、ロッブリー様式の仏塔が残っています。もとはワット・フアムアンと呼ばれていました。",
+  "highlights": "仏舎利を納めたロッブリー様式の仏塔（プラーン）や、仏像の残る遺跡が見どころです。",
+  "official_url": "https://www.tourismthailand.org/Articles/the-ancient-buddha-statue-wat-mahathat-chainat",
+  "source_ids": [
+   "SRC-TH-18-04",
+   "SRC-TH-18-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-19-SP-01",
+  "province_id": "TH-19",
+  "name_ja": "ワット・プラプッタバート",
+  "name_official": "Wat Phra Phutthabat Ratchaworamahawihan / วัดพระพุทธบาทราชวรมหาวิหาร",
+  "type": "寺院・文化",
+  "area": "プラプッタバート郡",
+  "facts": "1624年、アユタヤ王朝のソンタム王の時代に建てられた寺院です。県の中心部から約28kmの場所にあります。",
+  "highlights": "108の吉相をすべて備えた大きな仏足跡が、七層の屋根をもつお堂に納められています。毎年7月には花を供える祭りが行われます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-phra-phutthabat-ratchaworamahawihan",
+  "source_ids": [
+   "SRC-TH-19-02",
+   "SRC-TH-19-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-19-SP-02",
+  "province_id": "TH-19",
+  "name_ja": "ワット・プラプッタチャーイ",
+  "name_official": "Wat Phra Phuttachai / วัดพระพุทธฉาย",
+  "type": "寺院・文化",
+  "area": "ムアンサラブリー郡",
+  "facts": "サラブリーの町の近く、カオプッタチャーイ山のふもとにある寺院で、崖に仏足跡が刻まれています。",
+  "highlights": "周囲の山々を見渡す眺めも楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-phra-phuttachai",
+  "source_ids": [
+   "SRC-TH-19-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-19-SP-03",
+  "province_id": "TH-19",
+  "name_ja": "ナムトック・チェットサーオノーイ国立公園",
+  "name_official": "Namtok Chet Sao Noi National Park / อุทยานแห่งชาติน้ำตกเจ็ดสาวน้อย",
+  "type": "自然・国立公園",
+  "area": "ムアックレック郡",
+  "facts": "7段に分かれた小さな滝がある国立公園です。それぞれの段は高さ約4mです。",
+  "highlights": "木陰のある水遊びの場所があり、気軽に滝を楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/nakhon-nayok-saraburi-2-days",
+  "source_ids": [
+   "SRC-TH-19-04",
+   "SRC-TH-19-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-73-SP-01",
+  "province_id": "TH-73",
+  "name_ja": "ワット・プラ・パトム・チェーディー",
+  "name_official": "Wat Phra Pathom Chedi Ratchaworamahawihan / วัดพระปฐมเจดีย์ราชวรมหาวิหาร",
+  "type": "寺院・文化",
+  "area": "ムアンナコーンパトム郡",
+  "facts": "タイで最も大きな仏塔がある王室寺院で、仏塔はナコーンパトムのシンボルです。現在の仏塔はラーマ4世の時代に建てられ、地面から頂上までの高さは120.5m、基部の周囲は233mあります。",
+  "highlights": "仏塔の北側には、スコータイ県シーサッチャナーライの仏像の頭・手・足を用いた立像「プラ・ルアン・ローチャナリット」が祀られています。境内には出土品を展示する博物館もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-phra-pathom-chedi-ratchaworamahawihan",
+  "source_ids": [
+   "SRC-TH-73-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-73-SP-02",
+  "province_id": "TH-73",
+  "name_ja": "サナームチャン宮殿",
+  "name_official": "Sanam Chandra Palace / พระราชวังสนามจันทร์",
+  "type": "寺院・文化",
+  "area": "ムアンナコーンパトム郡",
+  "facts": "ラーマ6世の時代に、プラ・パトム・チェーディーを参拝する際の滞在の場として建てられた宮殿です。建設には4年をかけ、敷地は約888ライあります。",
+  "highlights": "敷地内には、ピマーンパトム宮殿などの宮殿建築が点在しています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/sanam-chandra-palace",
+  "source_ids": [
+   "SRC-TH-73-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-73-SP-03",
+  "province_id": "TH-73",
+  "name_ja": "ドンワイ市場",
+  "name_official": "Don Wai Market / ตลาดดอนหวาย",
+  "type": "市場・ショッピング",
+  "area": "サームプラーン郡",
+  "facts": "ワット・ドンワイの裏手、ターチン川沿いにある市場で、食べ物やおみやげが集まります。ラーマ6世の時代の木造建築が残っています。",
+  "highlights": "川沿いで船から品物を売る店もあり、週末には川をめぐるボートツアーも行われています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/don-wai-market",
+  "source_ids": [
+   "SRC-TH-73-05",
+   "SRC-TH-73-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-73-SP-04",
+  "province_id": "TH-73",
+  "name_ja": "マハーサワット運河のコミュニティ",
+  "name_official": "Khlong Mahasawat Community / ชุมชนคลองมหาสวัสดิ์",
+  "type": "村・エコツーリズム",
+  "area": "プッタモントン郡",
+  "facts": "マハーサワット運河沿いのコミュニティで、ボートで地域をめぐるツアーが行われています。",
+  "highlights": "果樹園やスイレンの畑、ランの農園、田んぼなどをボートでめぐり、せんべいの試食なども楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khlong-mahasawat-community",
+  "source_ids": [
+   "SRC-TH-73-06",
+   "SRC-TH-73-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-74-SP-01",
+  "province_id": "TH-74",
+  "name_ja": "マハーチャイ市場",
+  "name_official": "Mahachai Market / ตลาดมหาชัย",
+  "type": "市場・ショッピング",
+  "area": "ムアンサムットサーコーン郡",
+  "facts": "テーサバーン船着き場と市の柱の祠の近くにある、新鮮な海産物の市場です。タイでも有数の規模の海産物の取引場とされています。",
+  "highlights": "海の幸が並ぶ活気ある市場で、籐の家具や焼き物などの手工芸品も売られています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/mahachai-market-municipal-port",
+  "source_ids": [
+   "SRC-TH-74-03",
+   "SRC-TH-74-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-74-SP-02",
+  "province_id": "TH-74",
+  "name_ja": "ワット・ヤイチョームプラサート",
+  "name_official": "Wat Yai Chom Prasat / วัดใหญ่จอมปราสาท",
+  "type": "寺院・文化",
+  "area": "ムアンサムットサーコーン郡（ターチン地区）",
+  "facts": "県の中心部から約4kmの場所にある、アユタヤ時代に建てられたとされる古い寺院です。1936年に芸術局によって国の古代遺跡に登録されました。",
+  "highlights": "彫刻が施された木の扉や窓が見どころです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-yai-chom-prasat",
+  "source_ids": [
+   "SRC-TH-74-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-74-SP-03",
+  "province_id": "TH-74",
+  "name_ja": "パンターイノーラシン歴史公園",
+  "name_official": "Phanthai Norasing Historical Park / อุทยานประวัติศาสตร์พันท้ายนรสิงห์",
+  "type": "自然・国立公園",
+  "area": "ムアンサムットサーコーン郡",
+  "facts": "アユタヤ時代の記録に残る忠臣パンターイノーラシンをまつる祠がある歴史公園です。",
+  "highlights": "園内にはマングローブ林を学びながら歩ける自然散策路があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phanthainorasingh-shrine",
+  "source_ids": [
+   "SRC-TH-74-05",
+   "SRC-TH-74-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-74-SP-04",
+  "province_id": "TH-74",
+  "name_ja": "塩田",
+  "name_official": "Salt Pans / นาเกลือ",
+  "type": "展望・景観",
+  "area": "トンブリー〜パクトー道路沿い",
+  "facts": "トンブリー〜パクトー道路沿いに広がる塩田です。海塩づくりは県の主要な産業のひとつです。",
+  "highlights": "見渡すかぎり広がる塩田の風景は、写真の撮影地としても人気があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/salt-pan",
+  "source_ids": [
+   "SRC-TH-74-06",
+   "SRC-TH-74-01"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",

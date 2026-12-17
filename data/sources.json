@@ -705,5 +705,460 @@
   "title": "Travel Advisory – Border Safety Measures in Place Across Eastern and Northeastern Thailand",
   "url": "https://www.tatnews.org/2025/12/travel-advisory-border-safety-measures-in-place-across-eastern-and-northeastern-thailand/",
   "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-CEN-DRESS",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Dressing to Visit Royal Palaces in Thailand?",
+  "url": "https://www.tourismthailand.org/Articles/dressing-to-visit-royal-palaces-in-thailand",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-CEN-AOT",
+  "publisher": "Airports of Thailand（AOT）",
+  "title": "Airports of Thailand（AOT）",
+  "url": "https://www.airportthai.co.th/",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-10-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Bangkok",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Bangkok/219",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-10-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "The Grand Palace",
+  "url": "https://www.tourismthailand.org/Attraction/the-grand-palace",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-10-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Phra Chetuphon Wimonmangkalaram Ratchaworamahawihan or Wat Pho",
+  "url": "https://www.tourismthailand.org/Attraction/wat-phra-chetuphon-wimonmangkalaram-ratchaworamahawihan-or-wat-pho",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-10-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phraprang Wat Arun Ratchawararam Ratchawora Mahawihan",
+  "url": "https://www.tourismthailand.org/Attraction/phraprang-wat-arun-ratchawararam-ratchawora-mahawi",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-10-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Saket and the Golden Mount",
+  "url": "https://www.tourismthailand.org/Attraction/wat-saket-and-the-golden-mount",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-10-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Chatuchak Weekend Market",
+  "url": "https://www.tourismthailand.org/Attraction/chatuchak-weekend-market",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-11-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Samut Prakan",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/samut-prakan/234",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-11-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Ancient City",
+  "url": "https://www.tourismthailand.org/Attraction/ancient-city",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-11-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Erawan Museum",
+  "url": "https://www.tourismthailand.org/Attraction/erawan-museum",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-11-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "10 THINGS TO DO IN SAMUT PRAKAN",
+  "url": "https://www.tourismthailand.org/Articles/10-things-to-do-in-samut-prakan",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-11-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Bang Namphueng Floating Market",
+  "url": "https://www.tourismthailand.org/Attraction/bang-namphueng-floating-market",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-12-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Nonthaburi",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Nonthaburi/226",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-12-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Ko Kret",
+  "url": "https://www.tourismthailand.org/Attraction/ko-kret",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-12-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Chaloem Phra Kiat Worawiharn",
+  "url": "https://www.tourismthailand.org/Attraction/wat-chaloem-phra-kiat-worawiharn",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-12-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Sao Thong Hin",
+  "url": "https://www.tourismthailand.org/Attraction/wat-sao-thong-hin",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-13-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Pathum Thani",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Pathum-Thani/227",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-13-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "10 THINGS TO DO IN PATHUM THANI",
+  "url": "https://www.tourismthailand.org/Articles/10-things-to-do-in-pathum-thani",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-13-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Khlong Rahaeng Old Market",
+  "url": "https://www.tourismthailand.org/Attraction/khlong-rahaeng-old-market",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-14-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phra Nakhon Si Ayutthaya",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Phra-Nakhon-Si-Ayutthaya/229",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-14-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "NINE TEMPLES IN AYUTTHAYA : EXOTIC PILGRIMAGE IN THE HISTORICAL CITY",
+  "url": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-14-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "SLOW LANE IN AYUTTHAYA",
+  "url": "https://www.tourismthailand.org/Articles/slow-lane-in-ayutthaya",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-14-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Discover 9 Sacred Mahathat Temples for Blessings",
+  "url": "https://www.tourismthailand.org/Articles/discover-9-sacred-mahathat-temples-for-blessings",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-14-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Chaiwatthanaram",
+  "url": "https://www.tourismthailand.org/Attraction/wat-chaiwatthanaram",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-14-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Spiritural places to visit for blessing in 2025",
+  "url": "https://www.tourismthailand.org/Articles/spiritural-places-to-visit-for-blessing-in-2025",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-14-07",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "The power of Devotion Big budhas in Thailand",
+  "url": "https://www.tourismthailand.org/Articles/the-power-of-devotion-big-budhas-in-thailand",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-14-08",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "SLOW LANE IN AYUTTHAYA（アクセス）",
+  "url": "https://www.tourismthailand.org/Articles/slow-lane-in-ayutthaya",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-15-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Ang Thong",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Ang-Thong/218",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-15-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Muang",
+  "url": "https://www.tourismthailand.org/Attraction/wat-muang",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-15-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Chaiyo Worawihan or Wat Ket Chaiyo",
+  "url": "https://www.tourismthailand.org/Attraction/wat-chaiyo-worawihan-or-wat-ket-chaiyo",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-15-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Drum-Making Village",
+  "url": "https://www.tourismthailand.org/Attraction/drum-making-village",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-15-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Ang Thong（アクセス）",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Ang-Thong/218",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-16-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Lop Buri",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Lop-Buri/223",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-16-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phra Prang Sam Yot",
+  "url": "https://www.tourismthailand.org/Attraction/phra-prang-sam-yot",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-16-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phra Narai Ratchaniwet",
+  "url": "https://www.tourismthailand.org/Attraction/phra-narai-ratchaniwet",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-16-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Phra Si Rattana Mahathat",
+  "url": "https://www.tourismthailand.org/Attraction/wat-phra-si-rattana-mahathat",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-16-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "10 THINGS TO DO IN LOP BURI",
+  "url": "https://www.tourismthailand.org/Articles/10-things-to-do-in-lop-buri",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-17-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Sing Buri",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/sing-buri/238",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-17-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Sing Buri - Chai Nat 2 Days",
+  "url": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/sing-buri-chai-nat-2-days",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-17-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Buddha",
+  "url": "https://www.tourismthailand.org/Attraction/wat-buddha",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-17-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Amphawan",
+  "url": "https://www.tourismthailand.org/Attraction/wat-amphawan-2",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-18-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Chainat",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Chainat/221",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-18-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Chainat Bird Park",
+  "url": "https://www.tourismthailand.org/Attraction/chainat-bird-park",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-18-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Sing Buri - Chai Nat 2 Days（チャイナート）",
+  "url": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/sing-buri-chai-nat-2-days",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-18-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "THE ANCIENT BUDDHA STATUE. WAT MAHATHAT, CHAINAT",
+  "url": "https://www.tourismthailand.org/Articles/the-ancient-buddha-statue-wat-mahathat-chainat",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-19-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Saraburi",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Saraburi/237",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-19-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Phra Phutthabat Ratchaworamahawihan",
+  "url": "https://www.tourismthailand.org/Attraction/wat-phra-phutthabat-ratchaworamahawihan",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-19-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Phra Phuttachai",
+  "url": "https://www.tourismthailand.org/Attraction/wat-phra-phuttachai",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-19-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Nakhon Nayok - Saraburi 2 Days",
+  "url": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/nakhon-nayok-saraburi-2-days",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-19-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "White-water Rafting at Phu Ko",
+  "url": "http://adventure.tourismthailand.org/eng/whitewater-rafting/phu-ko",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-73-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Nakhon Pathom",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Nakhon-Pathom/225",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-73-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Phra Pathom Chedi Ratchaworamahawihan",
+  "url": "https://www.tourismthailand.org/Attraction/wat-phra-pathom-chedi-ratchaworamahawihan",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-73-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Sanam Chandra Palace",
+  "url": "https://www.tourismthailand.org/Attraction/sanam-chandra-palace",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-73-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "10 THINGS TO DO IN NAKHON PATHOM",
+  "url": "https://www.tourismthailand.org/Articles/10-things-to-do-in-nakhon-pathom",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-73-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Don Wai Market",
+  "url": "https://www.tourismthailand.org/Attraction/don-wai-market",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-73-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Khlong Mahasawat Community",
+  "url": "https://www.tourismthailand.org/Attraction/khlong-mahasawat-community",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-73-07",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Nakhon Pathom（アクセス）",
+  "url": "https://na.tourismthailand.org/About-Thailand/Destination/Nakhon-Pathom",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-74-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Samut Sakhon",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Samut-Sakhon/235",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-74-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Samut Sakhon - Samut Prakan 2 Days",
+  "url": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/samut-sakhon-samut-prakan-2-days",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-74-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Mahachai Market-Municipal port",
+  "url": "https://www.tourismthailand.org/Attraction/mahachai-market-municipal-port",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-74-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Yai Chom Prasat",
+  "url": "https://www.tourismthailand.org/Attraction/wat-yai-chom-prasat",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-74-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phanthainorasingh Shrine",
+  "url": "https://www.tourismthailand.org/Attraction/phanthainorasingh-shrine",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-74-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Salt pan",
+  "url": "https://www.tourismthailand.org/Attraction/salt-pan",
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-74-07",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Samut Sakhon（アクセス）",
+  "url": "https://au.tourismthailand.org/About-Thailand/Destination/Samut-Sakhon",
+  "checked": "2026-12-17"
  }
 ]
