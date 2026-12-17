@@ -1,10 +1,16 @@
 # タイ観光ガイド（/thailand/）の更新手順
 
+## 元データ（マスター）
+- **`tools/master/takatobi_guide_master.xlsx`** が唯一の元データ（v24＝北部17県＋東部8県、2026-12-17時点）
+- 修正はHTMLではなく必ずこのExcelに入れ、下のコマンドでページを作り直す（HTMLだけ直すと次の生成で消える）
+- 更新したら同じファイル名で上書きし、`00_使い方・サンプル説明` シートに版と変更内容を1行追記する
+- TAKA撮影の写真は `素材サイト` が「TakaTobi（自分撮影）」の行。元画像はTAKAのPC（デスクトップ「タイ画像」フォルダ）にあり、長辺1600px・位置情報削除済みのものを `images/spots/` に置いている
+
 データはすべてExcel（77県マスター）で管理し、HTMLには直接書かない。
 
 ```
-python3 tools/fetch_photos.py <Excel>   # 採用済み写真を取得 → images/spots/<写真レコードID>.jpg（長辺1600px）
-python3 tools/build_guide.py  <Excel>   # Excel → data/*.json → thailand/ 以下のHTMLを生成
+python3 tools/fetch_photos.py tools/master/takatobi_guide_master.xlsx   # 採用済み写真を取得 → images/spots/<写真レコードID>.jpg（長辺1600px）
+python3 tools/build_guide.py  tools/master/takatobi_guide_master.xlsx   # Excel → data/*.json → thailand/ 以下のHTMLを生成
 ```
 
 ## 公開されるもの
