@@ -1199,7 +1199,11 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-OWN-RYG-001",
+   "IMG-OWN-RYG-002",
+   "IMG-OWN-RYG-003"
+  ]
  },
  {
   "id": "TH-21-SP-02",
@@ -1268,7 +1272,10 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-OWN-CTI-001",
+   "IMG-OWN-CTI-002"
+  ]
  },
  {
   "id": "TH-22-SP-02",
@@ -1304,7 +1311,10 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-OWN-CTI-003",
+   "IMG-OWN-CTI-004"
+  ]
  },
  {
   "id": "TH-22-SP-04",
@@ -1444,7 +1454,10 @@
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-OWN-CCO-004",
+   "IMG-OWN-CCO-005"
+  ]
  },
  {
   "id": "TH-24-SP-02",
