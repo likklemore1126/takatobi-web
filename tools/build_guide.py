@@ -25,6 +25,7 @@ FALLBACK_IMAGE = "/images/spots/noimage.svg"
 GUIDE_ROOT = "thailand"          # 公開URL: https://takatobi.jp/thailand/
 NOINDEX = True                    # サンプル期間中は検索エンジンに載せない
 ADOPTED = "採用"                  # 公開してよい採用ステータス（完全一致）
+OWN_SITE = "TakaTobi"             # 素材サイト欄がこれで始まる写真＝TAKA自身の撮影
 TYPE_ORDER = ["寺院・文化", "自然・国立公園", "村・エコツーリズム", "市場・ショッピング", "街歩き・飲食・ショッピング"]
 
 SHEETS = {
@@ -113,11 +114,12 @@ def build_data(xlsx, site):
     for r in T["photos"]:
         pid = r["写真レコードID"]
         reasons = []
+        own = r["素材サイト"].startswith(OWN_SITE)   # TAKA自身の写真（原典ページ・外部URLなし）
         if r["採用ステータス"] != ADOPTED: reasons.append("採用ステータス=" + (r["採用ステータス"] or "空欄"))
         if unset(r["ライセンス確認"]): reasons.append("ライセンス未確認")
-        if not r["写真掲載ページ（原典）"].startswith("http") or "/search/" in r["写真掲載ページ（原典）"]:
+        if not own and (not r["写真掲載ページ（原典）"].startswith("http") or "/search/" in r["写真掲載ページ（原典）"]):
             reasons.append("原典ページ未特定")
-        if not r["画像ファイルURL"].startswith("http"): reasons.append("画像ファイルURLなし")
+        if not own and not r["画像ファイルURL"].startswith("http"): reasons.append("画像ファイルURLなし")
         local = os.path.join(site, IMAGE_BASE.strip("/"), pid + ".jpg")
         if not reasons and not os.path.exists(local):
             reasons.append("画像ファイル未保存（tools/fetch_photos.py で取得）")
@@ -134,7 +136,7 @@ def build_data(xlsx, site):
         photos.append({
             "id": pid, "spot_id": r["紐づくスポットID"], "province_ja": r["県名"], "place": r["観光地名"], "title": r["写真タイトル"],
             "photographer": r["撮影者"], "site": r["素材サイト"], "license": r["ライセンス確認"],
-            "license_short": license_short(r["ライセンス確認"]),
+            "license_short": license_short(r["ライセンス確認"]), "own": own,
             "source_page_url": r["写真掲載ページ（原典）"],     # 原典（クレジット・ライセンス確認用）
             "image_file_url": r["画像ファイルURL"],              # 素材サイト上の画像ファイル（取得元）
             "src": IMAGE_BASE + pid + ".jpg",                    # 表示用（自サイト配信）
@@ -289,6 +291,11 @@ def img_tag(p, cls, alt, eager=False):
 def credit(p, short=False):
     if not p:
         return ""
+    if p.get("own"):
+        if short:
+            return f'<span class="g-credit">Photo: {E(p["photographer"])}</span>'
+        return (f'<figcaption class="g-cap"><span class="g-cap-t">{E(p["title"])}</span>'
+                f'<span class="g-cap-c">撮影：{E(p["photographer"])}（TakaTobi）</span></figcaption>')
     if short:
         lic = f' / {p["license_short"]}' if p.get("license_short") else ""
         return f'<span class="g-credit">Photo: {E(p["photographer"])} / {E(p["site"])}{lic}</span>'

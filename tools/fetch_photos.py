@@ -29,6 +29,8 @@ def main():
         ok = (d["採用ステータス"] == "採用" and d["ライセンス確認"] and not d["ライセンス確認"].startswith("未")
               and d["写真掲載ページ（原典）"].startswith("http") and "/search/" not in d["写真掲載ページ（原典）"]
               and d["画像ファイルURL"].startswith("http"))
+        if d.get("素材サイト","").startswith("TakaTobi"):
+            print(f"own  {pid}（自分撮影：PC側で縮小・位置情報削除して images/spots/ に配置）"); continue
         if not ok:
             print(f"skip {pid}（公開条件を満たさない）"); continue
         dst = os.path.join(out, pid + ".jpg")

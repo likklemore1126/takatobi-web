@@ -1071,5 +1071,664 @@
   "fee_status": "2026-12-16（TAT公式ページ確認）",
   "status": "公開候補・営業条件は要確認",
   "photo_ids": []
+ },
+ {
+  "id": "TH-20-SP-01",
+  "province_id": "TH-20",
+  "name_ja": "サンクチュアリー・オブ・トゥルース",
+  "name_official": "The Sanctuary of Truth / ปราสาทสัจธรรม",
+  "type": "寺院・文化",
+  "area": "バーンラムン郡ナクルア（北パタヤ）",
+  "facts": "北パタヤの海辺に建つ木造の建築物で、彫刻が建物全体を覆っています。創設者が1981年に構想した施設として紹介されています。",
+  "highlights": "金属の釘を使わない伝統的な木組みの技法で建設と修復が続けられていて、木彫りの作業場も見学できます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/the-sanctuary-of-truth-museum",
+  "source_ids": [
+   "SRC-TH-20-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-CBI-001",
+   "IMG-OWN-CBI-002"
+  ]
+ },
+ {
+  "id": "TH-20-SP-02",
+  "province_id": "TH-20",
+  "name_ja": "カオチーチャン（ブッダ・マウンテン）",
+  "name_official": "Khao Chi Chan / เขาชีจรรย์",
+  "type": "寺院・景観",
+  "area": "サッタヒープ郡",
+  "facts": "岩山の斜面に、高さ30m・幅70mの仏像の輪郭がレーザーで刻まれています。ラーマ9世の即位50周年を記念して造られました。",
+  "highlights": "山の周囲には手入れの行き届いた庭園が広がり、巨大な仏像を正面から眺められます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khao-chi-chan-buddha-mountain",
+  "source_ids": [
+   "SRC-TH-20-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-CBI-003"
+  ]
+ },
+ {
+  "id": "TH-20-SP-03",
+  "province_id": "TH-20",
+  "name_ja": "ラン島",
+  "name_official": "Ko Lan / เกาะล้าน",
+  "type": "島・ビーチ",
+  "area": "バーンラムン郡（パタヤ沖）",
+  "facts": "パタヤの沖合約7.5kmにある、長さ5km・幅2kmほどの島です。ターウェーン、ティエン、トーンラーンなど白砂のビーチがあります。",
+  "highlights": "島の反対側にはサンゴ礁があり、シュノーケリングやグラスボートでの観察も楽しめます。パタヤのバリハイ桟橋からフェリーが出ています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ko-lan",
+  "source_ids": [
+   "SRC-TH-20-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-CBI-004",
+   "IMG-OWN-CBI-005"
+  ]
+ },
+ {
+  "id": "TH-20-SP-04",
+  "province_id": "TH-20",
+  "name_ja": "カオサームムック",
+  "name_official": "Khao Sam Muk / เขาสามมุข",
+  "type": "山・展望",
+  "area": "ムアン・チョンブリー郡（アーンシラーとバーンセーンの間）",
+  "facts": "県の紋章にも描かれている丘で、頂上近くに女神を祀る廟があります。斜面には野生の猿が多く暮らしています。",
+  "highlights": "チョンブリーの海を一望できる展望スポットです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khao-sam-muk",
+  "source_ids": [
+   "SRC-TH-20-05",
+   "SRC-TH-20-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-20-SP-05",
+  "province_id": "TH-20",
+  "name_ja": "バーンセーンビーチ",
+  "name_official": "Bang Saen Beach / หาดบางแสน",
+  "type": "ビーチ",
+  "area": "ムアン・チョンブリー郡センスック地区",
+  "facts": "県の中心部から約14kmにある、昔からタイの人々に人気の海水浴場です。",
+  "highlights": "海沿いの道には飲食店や宿が並び、休日には近隣の町から多くの人が訪れてにぎわいます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/bang-saen-beach",
+  "source_ids": [
+   "SRC-TH-20-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-20-SP-06",
+  "province_id": "TH-20",
+  "name_ja": "ノンヌット・トロピカルガーデン",
+  "name_official": "Nong Nooch Tropical Garden / สวนนงนุช",
+  "type": "庭園・自然",
+  "area": "サッタヒープ郡（パタヤの南約18km）",
+  "facts": "タイの伝統家屋とともに、ラン・ヤシ・盆栽・サボテンなどの庭園が広がる大規模な公園です。",
+  "highlights": "動物の展示や蝶の庭園もあり、園内を巡りながら様々な植物を楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/nong-nooch-tropical",
+  "source_ids": [
+   "SRC-TH-20-07"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-21-SP-01",
+  "province_id": "TH-21",
+  "name_ja": "サメット島",
+  "name_official": "Ko Samet / เกาะเสม็ด",
+  "type": "島・国立公園",
+  "area": "ムアン・ラヨーン郡（カオレームヤー・ムーコサメット国立公園）",
+  "facts": "カオレームヤー・ムーコサメット国立公園に含まれる島で、白砂のビーチで知られています。国立公園にはサメット島のほか、クディー島やタルー島などの島々が含まれます。",
+  "highlights": "にぎやかなサイケーオビーチや静かなビーチなど、過ごし方に合わせて浜を選べます。島と本土側に自然遊歩道があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khao-laem-ya-muko-samet-national-park",
+  "source_ids": [
+   "SRC-TH-21-02",
+   "SRC-TH-21-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-21-SP-02",
+  "province_id": "TH-21",
+  "name_ja": "メーピム岬",
+  "name_official": "Laem Mae Phim / แหลมแม่พิมพ์",
+  "type": "ビーチ",
+  "area": "クレーン郡",
+  "facts": "白い砂浜が続く岬で、大きな波が少なく海水浴に向いています。",
+  "highlights": "本土側でゆったりと海の景色を楽しめます。周辺には宿やレストランがあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/laem-mae-phim",
+  "source_ids": [
+   "SRC-TH-21-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-21-SP-03",
+  "province_id": "TH-21",
+  "name_ja": "トゥンプロントーン",
+  "name_official": "Thung Prong Thong / ทุ่งโปรงทอง",
+  "type": "マングローブ・自然",
+  "area": "クレーン郡パークナムプラセー",
+  "facts": "約6,000ライ（約2,400エーカー）に広がる、ラヨーン県最大のマングローブ林です。地元の漁業の暮らしを支える場所でもあります。",
+  "highlights": "約1kmの木道を歩きながら、日差しを受けて金色に見えるマングローブの景観を楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/thung-prong-thong",
+  "source_ids": [
+   "SRC-TH-21-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-21-SP-04",
+  "province_id": "TH-21",
+  "name_ja": "カオチャマオ・カオウォン国立公園",
+  "name_official": "Khao Chamao-Khao Wong National Park / อุทยานแห่งชาติเขาชะเมา-เขาวง",
+  "type": "国立公園・自然",
+  "area": "カオチャマオ郡",
+  "facts": "ラヨーンの県都から約71kmにあり、ラヨーン県とチャンタブリー県にまたがる国立公園です。手つかずの森が残っています。",
+  "highlights": "海辺の県で、森と山の自然に触れられる場所です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khao-chamao-khao-wong-national-park",
+  "source_ids": [
+   "SRC-TH-21-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-22-SP-01",
+  "province_id": "TH-22",
+  "name_ja": "チャンタブーン水辺コミュニティ",
+  "name_official": "Chanthaboon Waterfront Community / ชุมชนริมน้ำจันทบูร",
+  "type": "街歩き・文化",
+  "area": "ムアン・チャンタブリー郡ワットマイ地区",
+  "facts": "チャンタブリー川沿いに300年以上の歴史をもつ古い地区です。中国系・ベトナム系の移民が暮らし、のちに東部の交易の中心として発展しました。",
+  "highlights": "古い家並みが続く川沿いを歩きながら、地元の味や雑貨を楽しめます。",
+  "official_url": "https://thai.tourismthailand.org/Attraction/%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%9A%E0%B8%B9%E0%B8%A3",
+  "source_ids": [
+   "SRC-TH-22-02",
+   "SRC-TH-22-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-22-SP-02",
+  "province_id": "TH-22",
+  "name_ja": "無原罪の御宿り大聖堂",
+  "name_official": "Cathedral of the Immaculate Conception / อาสนวิหารพระนางมารีอาปฏิสนธินิรมล",
+  "type": "教会・建築",
+  "area": "ムアン・チャンタブリー郡（旧市街）",
+  "facts": "タイで最も大きなカトリックの大聖堂として紹介されていて、タイで最も古い教会のひとつでもあります。",
+  "highlights": "フランス統治の名残を感じる町並みとあわせて訪ねられます。",
+  "official_url": "https://7greens.tourismthailand.org/en/2020/08/21/%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5/",
+  "source_ids": [
+   "SRC-TH-22-01",
+   "SRC-TH-22-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-22-SP-03",
+  "province_id": "TH-22",
+  "name_ja": "ナムトックプリオ国立公園",
+  "name_official": "Namtok Phlio National Park / อุทยานแห่งชาติน้ำตกพลิ้ว",
+  "type": "滝・国立公園",
+  "area": "レームシン郡",
+  "facts": "3段の滝と澄んだ淵で知られる国立公園です。滝の手前の淵には魚が群れていて、園内には遺跡が2か所あります。",
+  "highlights": "大きな木々に囲まれた森の中で、澄んだ水と魚の群れを眺められます。",
+  "official_url": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/chanthaburi-2-days",
+  "source_ids": [
+   "SRC-TH-22-04",
+   "SRC-TH-22-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-22-SP-04",
+  "province_id": "TH-22",
+  "name_ja": "カオキッチャクート国立公園",
+  "name_official": "Khao Khitchakut National Park / อุทยานแห่งชาติเขาคิชฌกูฏ",
+  "type": "山・巡礼地",
+  "area": "カオキッチャクート郡",
+  "facts": "標高1,050mの山の上に仏足跡があり、仏教徒の巡礼地として知られています。山頂への参拝は毎年決まった期間だけ開かれます。",
+  "highlights": "参拝期間には多くの巡礼者が山頂を目指し、赤い布を結んで祈りを捧げます。参拝期間は年によって異なるため、事前に確認してください。",
+  "official_url": "https://www.tourismthailand.org/Events-and-Festivals/worship-of-the-buddha-s-footprint-khao-khitchakut-district",
+  "source_ids": [
+   "SRC-TH-22-05",
+   "SRC-TH-22-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-22-SP-05",
+  "province_id": "TH-22",
+  "name_ja": "バーンフアレーム仏塔展望所",
+  "name_official": "Chedi Ban Hua Laem Viewpoint / จุดชมวิวเจดีย์บ้านหัวแหลม",
+  "type": "展望・景観",
+  "area": "チャンタブリー県の海沿い",
+  "facts": "海の中に建つ約200年前の仏塔で、漁師の信仰を集めてきたとされています。約50mの木の橋を渡って参拝できます。",
+  "highlights": "朝夕の時間帯に訪れると、海と仏塔の景色がいっそう美しく見えます。",
+  "official_url": "https://www.tourismthailand.org/Articles/https-www-tourismthailand-org-articles-chantaburi-in-2-days-1-night-on-a-food-fun-and-photo-trip",
+  "source_ids": [
+   "SRC-TH-22-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-23-SP-01",
+  "province_id": "TH-23",
+  "name_ja": "チャーン島",
+  "name_official": "Ko Chang / เกาะช้าง",
+  "type": "島・国立公園",
+  "area": "チャーン島郡（ムーコチャーン国立公園）",
+  "facts": "面積429km²の、タイで2番目に大きい島です。山がちな地形で、最高地点は標高744mのカオサラックペットです。",
+  "highlights": "島の西海岸にはビーチとサンゴ礁が広がり、東側には国立公園事務所とタンマヨムの滝があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ko-chang",
+  "source_ids": [
+   "SRC-TH-23-02",
+   "SRC-TH-23-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-23-SP-02",
+  "province_id": "TH-23",
+  "name_ja": "クート島",
+  "name_official": "Ko Kut / เกาะกูด",
+  "type": "島・ビーチ",
+  "area": "クート島郡",
+  "facts": "トラートの海の東端にある島で、長さ25km・幅12kmとタイで4番目に大きい島です。トラートの町から約80km離れています。",
+  "highlights": "自然がよく残り、一年中水が流れるクローンチャオ滝などがあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ko-kut",
+  "source_ids": [
+   "SRC-TH-23-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-23-SP-03",
+  "province_id": "TH-23",
+  "name_ja": "マーク島",
+  "name_official": "Ko Mak / เกาะหมาก",
+  "type": "島・ビーチ",
+  "area": "クート島郡",
+  "facts": "本土から約40km離れた小さな島で、落ち着いた雰囲気の中で過ごせます。",
+  "highlights": "にぎやかな観光地から離れて、のんびりした島時間を楽しみたい人に向いています。",
+  "official_url": "https://www.tourismthailand.org/Articles/the-gulf-of-thailand-koh-mak-trat",
+  "source_ids": [
+   "SRC-TH-23-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-23-SP-04",
+  "province_id": "TH-23",
+  "name_ja": "レームンゴップ（東の果ての地）",
+  "name_official": "Laem Ngop / แหลมงอบ",
+  "type": "展望・景観",
+  "area": "レームンゴップ郡",
+  "facts": "タイ東部の「陸の果て」を示す展望地で、高い灯台が目印になっています。",
+  "highlights": "東部でも美しい夕日の名所のひとつとして紹介されています。",
+  "official_url": "https://www.tourismthailand.org/Articles/10-things-to-do-in-trat",
+  "source_ids": [
+   "SRC-TH-23-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-23-SP-05",
+  "province_id": "TH-23",
+  "name_ja": "バーンナムチアオ・コミュニティ",
+  "name_official": "Ban Nam Chiao Community / ชุมชนบ้านน้ำเชี่ยว",
+  "type": "村・コミュニティ",
+  "area": "レームンゴップ郡",
+  "facts": "仏教徒、イスラム教徒、中国系の人々が共に暮らす、2つの宗教と3つの文化のコミュニティです。",
+  "highlights": "農作業用の帽子「ンゴップ」作りなど、地域の暮らしに触れる体験ができます。",
+  "official_url": "https://www.tourismthailand.org/Articles/10-things-to-do-in-trat",
+  "source_ids": [
+   "SRC-TH-23-06",
+   "SRC-TH-23-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-24-SP-01",
+  "province_id": "TH-24",
+  "name_ja": "ワット・ソートーン",
+  "name_official": "Wat Sothon Wararam Worawihan / วัดโสธรวรารามวรวิหาร",
+  "type": "寺院・文化",
+  "area": "ムアン・チャチューンサオ郡",
+  "facts": "タイを代表する仏像のひとつ「ルアンポーソートーン」を祀る寺院で、チャチューンサオの人々の信仰の中心です。",
+  "highlights": "タイの伝統装飾を施した本堂に、ルアンポーソートーンが安置されています。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chachoengsao/220",
+  "source_ids": [
+   "SRC-TH-24-01",
+   "SRC-TH-24-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-24-SP-02",
+  "province_id": "TH-24",
+  "name_ja": "ワット・サマーン・ラッタナーラーム",
+  "name_official": "Wat Saman Rattanaram / วัดสมานรัตนาราม",
+  "type": "寺院・文化",
+  "area": "ムアン・チャチューンサオ郡バーンケーオ地区",
+  "facts": "高さ16m・長さ24mの、鮮やかなピンク色の巨大なガネーシャ像で知られる寺院です。",
+  "highlights": "横たわる姿のガネーシャ像は、手に折れた牙と蓮の花を持っています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-saman-ratanaram",
+  "source_ids": [
+   "SRC-TH-24-03",
+   "SRC-TH-24-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-CCO-001"
+  ]
+ },
+ {
+  "id": "TH-24-SP-03",
+  "province_id": "TH-24",
+  "name_ja": "クローンクアン・ガネーシャ公園",
+  "name_official": "Ganesha Park Khlong Khuean / อุทยานพระพิฆเนศ คลองเขื่อน",
+  "type": "公園・文化",
+  "area": "クローンクアン郡",
+  "facts": "世界最大級の立像のガネーシャ像がある公園として紹介されています。",
+  "highlights": "並木道の先にそびえるガネーシャ像を眺めながら、園内を散策できます。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Chachoengsao/220",
+  "source_ids": [
+   "SRC-TH-24-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-CCO-002",
+   "IMG-OWN-CCO-003"
+  ]
+ },
+ {
+  "id": "TH-24-SP-04",
+  "province_id": "TH-24",
+  "name_ja": "バーンマイ市場",
+  "name_official": "Baan Mai Riverside Market / ตลาดบ้านใหม่",
+  "type": "市場・街歩き",
+  "area": "ムアン・チャチューンサオ郡",
+  "facts": "ラーマ5世の時代から100年以上続く、バーンパコン川沿いの市場です。",
+  "highlights": "川の交易で栄えた時代の面影が残る町並みを歩けます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/baan-mai-riverside-market",
+  "source_ids": [
+   "SRC-TH-24-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-25-SP-01",
+  "province_id": "TH-25",
+  "name_ja": "アパイプーベート館",
+  "name_official": "Chao Phraya Abhaibhubejhr Building / ตึกเจ้าพระยาอภัยภูเบศร",
+  "type": "歴史建築・博物館",
+  "area": "ムアン・プラーチーンブリー郡（アパイプーベート病院内）",
+  "facts": "1909年に、ラーマ5世のプラーチーンブリー滞在のための住まいとして建てられた、ヨーロッパ様式の2階建ての建物です。",
+  "highlights": "館内ではタイ伝統医学の資料や古い医療器具が展示されています。",
+  "official_url": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/prachin-buri-sa-kaeo-3-days",
+  "source_ids": [
+   "SRC-TH-25-02",
+   "SRC-TH-25-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-25-SP-02",
+  "province_id": "TH-25",
+  "name_ja": "ワット・ケーオピチット",
+  "name_official": "Wat Kaeo Phichit / วัดแก้วพิจิตร",
+  "type": "寺院・建築",
+  "area": "ムアン・プラーチーンブリー郡（バーンパコン川沿い）",
+  "facts": "1879年に創建された古い寺院で、1918年に建てられた本堂はタイ・中国・西洋・カンボジアの様式を組み合わせた造りです。",
+  "highlights": "本堂の外壁のラーマーヤナの壁画や、ラーマ6世の時代の画家による堂内の仏教説話の絵が見どころです。",
+  "official_url": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/prachin-buri-sa-kaeo-3-days",
+  "source_ids": [
+   "SRC-TH-25-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-25-SP-03",
+  "province_id": "TH-25",
+  "name_ja": "サ・モーラコット遺跡",
+  "name_official": "Sa Morakot Archaeological Site / กลุ่มโบราณสถานสระมรกต",
+  "type": "遺跡・歴史",
+  "area": "シーマホーソット郡",
+  "facts": "ワット・モーラコットの境内にある遺跡で、自然のラテライトに刻まれた仏足跡が見られます。",
+  "highlights": "仏教徒にとって特別な意味をもつ場所として紹介されています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/sa-morakot-archaeological-site",
+  "source_ids": [
+   "SRC-TH-25-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-25-SP-04",
+  "province_id": "TH-25",
+  "name_ja": "タップラーン国立公園",
+  "name_official": "Thap Lan National Park / อุทยานแห่งชาติทับลาน",
+  "type": "国立公園・自然",
+  "area": "ナーディー郡ほか",
+  "facts": "面積約2,245km²の、タイで2番目に広い国立公園です。プラーチーンブリー県とナコーンラーチャシーマー県にまたがっています。",
+  "highlights": "ターラパームの森が広がる、大きな自然を体感できる公園です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/thap-lan-national-park-2",
+  "source_ids": [
+   "SRC-TH-25-04",
+   "SRC-TH-25-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-25-SP-05",
+  "province_id": "TH-25",
+  "name_ja": "ケーンヒンプーン",
+  "name_official": "Kaeng Hin Phoeng / แก่งหินเพิง",
+  "type": "川・アクティビティ",
+  "area": "カオヤイ国立公園内",
+  "facts": "カオヤイ国立公園内にある急流で、ゴムボートで急流を下るラフティングが楽しめます。",
+  "highlights": "実施時期や参加条件は、運営事業者に確認してください。",
+  "official_url": "http://adventure.tourismthailand.org/eng/whitewater-rafting/kaeng-hin-phoeng",
+  "source_ids": [
+   "SRC-TH-25-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-26-SP-01",
+  "province_id": "TH-26",
+  "name_ja": "サーリカー滝",
+  "name_official": "Namtok Sarika / น้ำตกสาริกา",
+  "type": "滝・自然",
+  "area": "ムアン・ナコーンナーヨック郡サーリカー地区",
+  "facts": "ナコーンナーヨックで最も有名な滝で、市街の東約15kmにあります。9段の滝が崖から森へと流れ落ちます。",
+  "highlights": "各段に大きな滝つぼがあり、水遊びを楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/namtok-sarika",
+  "source_ids": [
+   "SRC-TH-26-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-26-SP-02",
+  "province_id": "TH-26",
+  "name_ja": "ワンタクライ",
+  "name_official": "Wang Takhrai / วังตะไคร้",
+  "type": "公園・自然",
+  "area": "ムアン・ナコーンナーヨック郡",
+  "facts": "サーリカー滝の近くにある、財団が運営する公園兼植物園です。約600エーカーの敷地が広がります。",
+  "highlights": "美しい景観と小さな渓流、多様な植物を楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wang-takhrai",
+  "source_ids": [
+   "SRC-TH-26-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-26-SP-03",
+  "province_id": "TH-26",
+  "name_ja": "クンダーンプラーカーンチョン・ダム",
+  "name_official": "Khun Dan Prakan Chon Dam / เขื่อนขุนด่านปราการชล",
+  "type": "ダム・景観",
+  "area": "ムアン・ナコーンナーヨック郡",
+  "facts": "ラーマ9世の発案で、洪水と干ばつの被害をなくすために造られたダムです。タイで最大級のコンクリートダムとして紹介されています。",
+  "highlights": "堤の上からは広い湖の景色を一望でき、貯水池ではボートやカヤックなどのアクティビティも楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Articles/easy-weekend-in-nakhon-nayok",
+  "source_ids": [
+   "SRC-TH-26-04",
+   "SRC-TH-26-01"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-26-SP-04",
+  "province_id": "TH-26",
+  "name_ja": "マーカブーチャー記念仏教公園",
+  "name_official": "Phuttha Utthayan Makha Bucha Anusorn / พุทธอุทยานมาฆบูชาอนุสรณ์",
+  "type": "寺院・文化",
+  "area": "ムアン・ナコーンナーヨック郡サーリカー地区",
+  "facts": "仏教の祝日「マーカブーチャー」の由来となった出来事を表した仏教公園で、TATのモデルコースにも組み込まれています。",
+  "highlights": "大仏を囲むように並ぶ金色の弟子たちの像が見どころです。",
+  "official_url": "https://www.tourismthailand.org/Trip-Planner/Suggestion-Detail/2-days-1-night-recommended-route-in-nakhon-nayok",
+  "source_ids": [
+   "SRC-TH-26-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-NYK-001"
+  ]
+ },
+ {
+  "id": "TH-26-SP-05",
+  "province_id": "TH-26",
+  "name_ja": "カオヤイ国立公園（ヘーウナロック滝）",
+  "name_official": "Khao Yai National Park / อุทยานแห่งชาติเขาใหญ่",
+  "type": "国立公園・滝",
+  "area": "ムアン・ナコーンナーヨック郡ほか",
+  "facts": "タイで最初に指定された国立公園で、ナコーンナーヨックを含む4県にまたがっています。ナコーンナーヨック側の代表的な見どころがヘーウナロック滝です。",
+  "highlights": "森や渓流、滝など、変化に富んだ自然と多様な動植物に出会えます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khao-yai-national-park",
+  "source_ids": [
+   "SRC-TH-26-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-27-SP-01",
+  "province_id": "TH-27",
+  "name_ja": "パーンシーダー国立公園",
+  "name_official": "Pang Sida National Park / อุทยานแห่งชาติปางสีดา",
+  "type": "国立公園・自然",
+  "area": "ムアン・サケーオ郡ほか",
+  "facts": "サケーオ県とプラーチーンブリー県にまたがる国立公園で、500種以上の蝶が生息することから「東部の森の蝶の国」とも呼ばれています。",
+  "highlights": "雨季には多くの蝶が森の中を舞う光景が見られます。",
+  "official_url": "https://www.tourismthailand.org/Articles/4-place-for-flowers-and-butterflies",
+  "source_ids": [
+   "SRC-TH-27-02",
+   "SRC-TH-25-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-27-SP-02",
+  "province_id": "TH-27",
+  "name_ja": "ラルー",
+  "name_official": "Lalu / ละลุ",
+  "type": "自然景観",
+  "area": "ターパヤー郡",
+  "facts": "地盤の沈下によってできた、渓谷のような土の造形が広がる場所です。",
+  "highlights": "自然が作り出した独特の地形を眺められます。国境に近い地域のため、訪問前に最新の安全情報を確認してください。",
+  "official_url": "https://www.tourismthailand.org/Destinations/Provinces/Sa-Kaeo/233",
+  "source_ids": [
+   "SRC-TH-27-01",
+   "SRC-TH-EAST-BORDER"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-27-SP-03",
+  "province_id": "TH-27",
+  "name_ja": "カオチャカン",
+  "name_official": "Khao Chakan / เขาฉกรรจ์",
+  "type": "山・寺院",
+  "area": "カオチャカン郡",
+  "facts": "平野にそびえる石灰岩の山々で、麓にはワット・タム・カオチャカンがあります。",
+  "highlights": "階段を登って大小の洞窟を巡り、周囲の景色を一望できます。",
+  "official_url": "https://www.tourismthailand.org/Articles/5-natural-wonders-en",
+  "source_ids": [
+   "SRC-TH-27-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
  }
 ]
