@@ -486,6 +486,89 @@ def svg_region_map(M, provs, region):
     return (f'<svg class="mp mp-reg" viewBox="{vb[0]:.1f} {vb[1]:.1f} {vb[2]:.1f} {vb[3]:.1f}" role="img" aria-label="{E(region)}の地図">'
             + "".join(s) + "</svg>")
 
+# ===== 気候（月別の平均気温・降水量） ==============================
+# データは tools/make_climate_data.py で作る（WMO気候平年値 1991〜2020年＝タイ気象局の公式値）
+CLIMATE_JSON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "climate", "thailand_climate_normals.json")
+# 「おすすめ時期」のうち、どの県にも同じことを書いている定型文。気候グラフで置き換えるため表示しない
+GENERIC_SEASON = re.compile(r"^訪問時期は目的地.*出発前に最新の天候・施設情報を確認してください。$")
+DRY_MM = 60          # 月の降水量がこれ未満なら「雨が少ない月」（熱帯の乾季の目安とされる値）
+NEAR_KM = 15         # 県都から観測所までがこれを超えたら距離を表示する
+
+def month_ranges(ms):
+    """[11,12,1,2] → 「11〜2月」。年をまたぐ連続もまとめる"""
+    s = set(ms)
+    if not s:
+        return ""
+    if len(s) == 12:
+        return "1〜12月"
+    out = []
+    for a in sorted(m for m in s if (m - 2) % 12 + 1 not in s):
+        b = a
+        while b % 12 + 1 in s:
+            b = b % 12 + 1
+        out.append(f"{a}月" if a == b else f"{a}〜{b}月")
+    return "・".join(out)
+
+def svg_climate(rain, temp, place):
+    W, H, L, R, T, B = 340, 198, 34, 30, 18, 18
+    pw, ph = W - L - R, H - T - B
+    top = max(rain)
+    step = 100 if top <= 400 else (200 if top <= 1000 else 300)
+    rmax = max(400, math.ceil(top / step) * step)
+    tlo, thi = min(15, math.floor(min(temp) / 5) * 5), max(35, math.ceil(max(temp) / 5) * 5)
+    bw = pw / 12
+    ty = lambda t: T + ph - ph * (t - tlo) / (thi - tlo)
+    s = [f'<svg class="g-clim-svg" viewBox="0 0 {W} {H}" role="img" aria-label="{E(place)}の月別の降水量（棒）と平均気温（線）">']
+    for v in range(0, rmax + 1, step):
+        y = T + ph - ph * v / rmax
+        s.append(f'<line class="cg" x1="{L}" x2="{W - R}" y1="{y:.1f}" y2="{y:.1f}"/><text class="cx ce" x="{L - 4}" y="{y + 3:.1f}">{v}</text>')
+    for v in range(tlo, thi + 1, 5):
+        s.append(f'<text class="cx cs" x="{W - R + 4}" y="{ty(v) + 3:.1f}">{v}</text>')
+    for i, r in enumerate(rain):
+        h = ph * r / rmax
+        s.append(f'<g><title>{i + 1}月：降水量 {r:g}mm・平均気温 {temp[i]:g}℃</title>'
+                 f'<rect class="ch" x="{L + bw * i:.1f}" y="{T}" width="{bw:.1f}" height="{ph}"/>'
+                 f'<rect class="cb" x="{L + bw * i + bw * .2:.1f}" y="{T + ph - h:.1f}" width="{bw * .6:.1f}" height="{h:.1f}" rx="1.5"/></g>')
+        s.append(f'<text class="cx cm" x="{L + bw * i + bw / 2:.1f}" y="{H - 4}">{i + 1}月</text>' if i == 0 else f'<text class="cx cm" x="{L + bw * i + bw / 2:.1f}" y="{H - 4}">{i + 1}</text>')
+    pts = " ".join(f"{L + bw * i + bw / 2:.1f},{ty(t):.1f}" for i, t in enumerate(temp))
+    s.append(f'<polyline class="cl" points="{pts}"/>')
+    s += [f'<circle class="cd" cx="{L + bw * i + bw / 2:.1f}" cy="{ty(t):.1f}" r="2.4"/>' for i, t in enumerate(temp)]
+    s.append(f'<text class="cx ce" x="{L - 4}" y="{T - 7}">mm</text><text class="cx cs" x="{W - R + 4}" y="{T - 7}">℃</text>'
+             '</svg>')
+    return "".join(s), rmax > 400
+
+def climate_html(p, C, PV):
+    link = C["provinces"].get(p["id"])
+    if not link or link["station"] not in C["stations"]:
+        raise SystemExit(f"{p['id']}（{p['name_ja']}）の気候データがありません。tools/make_climate_data.py を確認してください")
+    st = C["stations"][link["station"]]
+    rain, temp = st["rain_mm"], st["temp_c"]
+    svg, wide = svg_climate(rain, temp, p["name_ja"])
+    if st["province_id"] == p["id"]:
+        where = f'{E(st["name_ja"])}観測所' + (f'（県内・県都から約{round(link["distance_km"] / 5) * 5}km）' if link["distance_km"] > NEAR_KM else "")
+    else:
+        sp = PV[st["province_id"]]["name_ja"]
+        where = f'{E(st["name_ja"])}観測所（{E(sp)}{"" if sp.endswith("都") else "県"}・{E(p["name_ja"])}の県都から約{max(5, round(link["distance_km"] / 5) * 5)}km）'
+    dry = month_ranges([i + 1 for i, r in enumerate(rain) if r < DRY_MM])
+    wet = sorted(sorted(range(12), key=lambda i: -rain[i])[:2])
+    hot, cool = max(range(12), key=lambda i: temp[i]), min(range(12), key=lambda i: temp[i])
+    rows = [("雨が少ない時期", f'{dry}<span class="g-muted">（月{DRY_MM}mm未満）</span>' if dry else f'なし<span class="g-muted">（毎月{DRY_MM}mm以上）</span>'),
+            ("雨が多い月", "・".join(f'{i + 1}月<span class="g-muted">（{rain[i]:,.0f}mm）</span>' for i in wet)),
+            ("最も暑い月", f'{hot + 1}月<span class="g-muted">（平均{temp[hot]:.1f}℃）</span>'),
+            ("最も涼しい月", f'{cool + 1}月<span class="g-muted">（平均{temp[cool]:.1f}℃）</span>'),
+            ("年間降水量", f'約{sum(rain):,.0f}mm')]
+    summ = "".join(f'<li><b>{h}</b><span>{v}</span></li>' for h, v in rows)
+    season = p["season"] if p["season"] and not GENERIC_SEASON.match(p["season"]) else ""
+    tbl = "".join(f'<tr><th>{i + 1}月</th><td>{temp[i]:.1f}℃</td><td>{rain[i]:,.1f}mm</td></tr>' for i in range(12))
+    return (f'<section class="g-sec"><h2 class="g-h2">気候（月別の平均）</h2><div class="g-clim">'
+            f'<div class="g-clim-c"><div class="g-clim-lg"><span><i class="g-clim-kb"></i>降水量（mm・棒）</span><span><i class="g-clim-kl"></i>平均気温（℃・線）</span></div>{svg}'
+            + ('<p class="g-clim-w">雨の多い地域のため、降水量の目盛りを広げています。</p>' if wide else "")
+            + f'</div><div class="g-clim-t"><ul class="g-clim-s">{summ}</ul>'
+            + (f'<div class="g-clim-p"><h3>季節・訪問時のポイント</h3><p>{nl(season)}</p></div>' if season else "")
+            + f'<details class="g-clim-d"><summary>月別の数値を見る</summary><table><tr><th>月</th><th>平均気温</th><th>降水量</th></tr>{tbl}</table></details>'
+            f'<p class="g-clim-src">観測地点：{where}<br>1991〜2020年の平年値（<a href="https://www.tmd.go.th/" target="_blank" rel="noopener">タイ気象局</a>が世界気象機関（WMO）に提出した公式値）。年によって大きく変わるため、目安としてご覧ください。</p>'
+            f'</div></div></section>')
+
 # ===== ページ生成 ===============================================
 def build_pages(data, site, footer_html):
     P = {p["id"]: p for p in data["photos"]}
@@ -508,6 +591,7 @@ def build_pages(data, site, footer_html):
     provs = data["provinces"]
     PV = {p["id"]: p for p in provs}
     M = json.load(open(MAP_JSON, encoding="utf-8"))
+    C = json.load(open(CLIMATE_JSON, encoding="utf-8"))
     region_names = [r["name"] for r in data["regions"]]
     for r in region_names:
         if r not in REGION_INFO or r not in M["regions"]:
@@ -603,7 +687,7 @@ def build_pages(data, site, footer_html):
                          f'<div class="g-scard-b"><span class="g-tag">{E(x["type"])}</span>'
                          f'<h3>{E(x["name_ja"])}</h3><p>{E(x["highlights"])}</p></div></a>')
         info = [("地理・自然", p["geography"]), ("歴史・文化", p["history"]), ("食・特産品", p["food"]),
-                ("旅のスタイル", p["travel"]), ("旅行の時期", p["season"]), ("注意点", p["notes"])]
+                ("旅のスタイル", p["travel"]), ("注意点", p["notes"])]
         info_html = "".join(f'<div class="g-info"><h3>{E(h)}</h3><p>{nl(v)}</p></div>' for h, v in info if v)
         acc = "".join(f'<tr><th>{E(a["from"])}<br><span class="g-muted">{E(a["mode"])}</span></th>'
                       f'<td>{nl(a["route"])}<div class="g-muted g-small">所要時間：{E(a["time"]) or "要確認"} ／ 運賃：{E(a["fare"]) or "要確認"}</div>'
@@ -631,6 +715,7 @@ def build_pages(data, site, footer_html):
 <div class="g-wrap">
 <section class="g-sec"><h2 class="g-h2">観光スポット</h2><div class="g-scards">{"".join(cards)}</div></section>
 <section class="g-sec"><h2 class="g-h2">{E(p["name_ja"])}を知る</h2><div class="g-infos">{info_html}</div></section>
+{climate_html(p, C, PV)}
 {acc_html}{stay_html}{rel_html}
 <section class="g-sec g-srcs"><h2 class="g-h3">情報源</h2><ul class="g-list g-small">{src_list(p["source_ids"] + [i for a in p["access"] for i in a["source_ids"] if i not in p["source_ids"]], S)}</ul>
 {f'<p class="g-muted g-small">最終更新：{E(p["updated"])}</p>' if p["updated"] else ""}</section>

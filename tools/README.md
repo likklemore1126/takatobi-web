@@ -25,6 +25,7 @@ python3 tools/build_guide.py  tools/master/takatobi_guide_master.xlsx   # Excel 
   - 画像ファイルURLあり、かつ images/spots/ に保存済み
 - メイン写真：`04_観光スポット` の「写真レコードID」に書いた写真。同じスポットIDの他の写真はサブとして下に並ぶ
 - 宿泊の予約ボタン・関連記事/SNSは、URLが入った行だけ自動表示
+- 気候（月別の平均気温・降水量のグラフ）：全県ページに自動表示。`03_県別紹介` の「おすすめ時期」は、どの県にも同じ定型文（「訪問時期は目的地…最新の天候・施設情報を確認してください。」）なら表示せず、県ごとの内容なら「季節・訪問時のポイント」としてグラフの下に出す
 
 ## 77県へ広げる手順
 1. `01_77県マスター` の「TakaTobi地域区分」を入力（入れた県は地域ガイドの該当地域に並ぶ）
@@ -39,6 +40,11 @@ python3 tools/build_guide.py  tools/master/takatobi_guide_master.xlsx   # Excel 
 ## 地図データ
 - `tools/map/thailand_map.json`（県境・地域境のSVGパス）を使って地図を描く。元データは Natural Earth（パブリックドメイン）
 - 地域分け（`01_77県マスター` の地域区分）を変えた時だけ、`tools/make_map_data.py` の説明に従って作り直す（地図と地域分けが合わない時は生成が止まって知らせる）
+
+## 気候データ
+- `tools/climate/thailand_climate_normals.json` を使ってグラフを描く。元データは WMO 気候平年値 1991〜2020年（タイ気象局の公式値。タイ気象局の climate_normal.pdf と全観測所で一致を確認済み）
+- 県ごとの観測所は `tools/make_climate_data.py` の表で決めている（県内に観測所があれば県都にいちばん近いもの、無ければ県都にいちばん近いもの）。県都から15kmを超える場合はページに距離を出す
+- 平年値は10年ごとにしか変わらないので、普段は作り直さなくてよい。新しい地域を公開する時は、その地域の県と観測所の対応が妥当かだけ確認する
 
 ## 写真の配信元を変える時
 `tools/build_guide.py` の `IMAGE_BASE` を変えるだけ（例：Cloudflare R2 のURL）。

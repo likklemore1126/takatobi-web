@@ -202,3 +202,38 @@ a.g-pbtn:hover{border-color:#D9B26A;color:#D9B26A}
  .g-pbtn{font-size:12px;min-height:44px;padding:4px 4px}
  .g-treg-h{font-size:19px}
 }
+/* ===== 県ページ：気候（月別の平均気温・降水量） ===== */
+.g-infos > .g-info:last-child:nth-child(odd){grid-column:1/-1}
+.g-clim{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;background:#151D33;border:1px solid rgba(217,178,106,.25);border-radius:14px;padding:18px 20px}
+.g-clim-lg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;color:#CFC6B8;margin:0 0 6px}
+.g-clim-lg i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px}
+.g-clim-kb{background:#4F7FBF;border-radius:2px}
+.g-clim-kl{background:#D9B26A;height:2px!important;vertical-align:3px!important}
+.g-clim-svg{display:block;width:100%;height:auto}
+.g-clim-svg .cg{stroke:rgba(217,178,106,.16);stroke-width:1}
+.g-clim-svg .cx{font-size:9px;fill:#CFC6B8}
+.g-clim-svg .ce{text-anchor:end}.g-clim-svg .cs{text-anchor:start}.g-clim-svg .cm{text-anchor:middle}
+.g-clim-svg .ch{fill:transparent}
+.g-clim-svg g:hover .ch{fill:rgba(217,178,106,.08)}
+.g-clim-svg .cb{fill:#4F7FBF}
+.g-clim-svg .cl{fill:none;stroke:#D9B26A;stroke-width:2;stroke-linejoin:round}
+.g-clim-svg .cd{fill:#D9B26A}
+.g-clim-w{margin:6px 0 0;font-size:11px;color:#CFC6B8}
+.g-clim-s{list-style:none;margin:0;padding:0}
+.g-clim-s li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid rgba(217,178,106,.15);font-size:14px;line-height:1.6;color:#EDE3D3}
+.g-clim-s b{flex:0 0 7.5em;color:#D9B26A;font-weight:500;font-size:13px}
+.g-clim-s .g-muted{font-size:12px}
+.g-clim-p{margin:12px 0 0;padding:12px 14px;border-radius:10px;background:rgba(217,178,106,.07)}
+.g-clim-p h3{margin:0 0 4px;font-size:13px;letter-spacing:.1em;color:#D9B26A;font-weight:500}
+.g-clim-p p{margin:0;font-size:13px;line-height:1.85;color:#EDE3D3}
+.g-clim-d{margin:12px 0 0;font-size:13px;color:#EDE3D3}
+.g-clim-d summary{cursor:pointer;color:#D9B26A}
+.g-clim-d table{border-collapse:collapse;margin-top:8px;width:100%;max-width:320px}
+.g-clim-d th,.g-clim-d td{padding:3px 8px;border-bottom:1px solid rgba(217,178,106,.12);text-align:right;font-weight:400}
+.g-clim-d th:first-child{text-align:left;color:#CFC6B8}
+.g-clim-src{margin:12px 0 0;font-size:11px;line-height:1.7;color:#8A91A6}
+.g-clim-src a{color:#CFC6B8}
+@media (max-width:760px){
+ .g-clim{grid-template-columns:1fr;padding:14px 14px}
+ .g-clim-svg .cx{font-size:10px}
+}
