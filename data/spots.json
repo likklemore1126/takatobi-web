@@ -36,7 +36,7 @@
   "fee_status": "未確認",
   "status": "公開用原稿整備済み（国立公園の利用条件は訪問前確認）",
   "photo_ids": [
-   "IMG-CNX-002",
+   "IMG-CNX-010",
    "IMG-CNX-003"
   ]
  },
@@ -247,7 +247,7 @@
   "fee_status": "未確認（変動情報）",
   "status": "公開候補・個別確認前",
   "photo_ids": [
-   "IMG-PHR-002"
+   "IMG-PHR-004"
   ]
  },
  {
@@ -323,7 +323,7 @@
   "fee_status": "未確認（変動情報）",
   "status": "公開候補・個別確認前",
   "photo_ids": [
-   "IMG-PYO-002"
+   "IMG-PYO-004"
   ]
  },
  {
@@ -439,7 +439,7 @@
   "fee_status": "2026-12-16（TAT公式ページ表示確認・変動情報）",
   "status": "公開候補・個別確認前",
   "photo_ids": [
-   "IMG-CRI-002"
+   "IMG-CRI-004"
   ]
  },
  {
@@ -568,7 +568,7 @@
   "fee_status": "2026-12-16（TAT公式ページ表示確認・変動情報）",
   "status": "公開候補・個別確認前",
   "photo_ids": [
-   "IMG-PLK-001",
+   "IMG-PLK-005",
    "IMG-PLK-002"
   ]
  },
@@ -702,8 +702,8 @@
   "photo_ids": [
    "IMG-OWN-SKT-003",
    "IMG-OWN-SKT-004",
-   "IMG-SKT-001",
-   "IMG-SKT-002"
+   "IMG-SKT-002",
+   "IMG-SKT-005"
   ]
  },
  {
@@ -1285,7 +1285,7 @@
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
-   "IMG-CBI-003"
+   "IMG-CBI-004"
   ]
  },
  {
@@ -2192,7 +2192,7 @@
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-OWN-AYA-003",
-   "IMG-AYA-002",
+   "IMG-AYA-005",
    "IMG-OWN-AYA-004"
   ]
  },
@@ -2233,7 +2233,7 @@
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
-   "IMG-AYA-004"
+   "IMG-AYA-006"
   ]
  },
  {
@@ -2629,7 +2629,7 @@
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
-   "IMG-SKN-001"
+   "IMG-SKN-004"
   ]
  },
  {
