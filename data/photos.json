@@ -14,7 +14,7 @@
   "image_file_url": "https://images.pexels.com/photos/37250801/pexels-photo-37250801.jpeg?cs=srgb&dl=pexels-vishalcross-37250801.jpg&fm=jpg",
   "src": "/images/spots/IMG-CNX-001.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-16",
   "role": "sub"
  },
@@ -33,7 +33,7 @@
   "image_file_url": "https://images.pexels.com/photos/36125734/pexels-photo-36125734.jpeg?cs=srgb&dl=pexels-frank-van-dijk-121009207-36125734.jpg&fm=jpg",
   "src": "/images/spots/IMG-CNX-003.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-16",
   "role": "sub"
  },
@@ -52,7 +52,7 @@
   "image_file_url": "https://images.pexels.com/photos/36020570/pexels-photo-36020570.png?cs=srgb&dl=pexels-sliceisop-36020570.jpg&fm=jpg",
   "src": "/images/spots/IMG-CNX-004.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-16",
   "role": "main"
  },
@@ -90,27 +90,9 @@
   "image_file_url": "https://images.pexels.com/photos/14048543/pexels-photo-14048543.jpeg",
   "src": "/images/spots/IMG-CRI-001.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-16",
   "role": "sub"
- },
- {
-  "id": "IMG-UTI-001",
-  "spot_id": "",
-  "province_ja": "ウタイターニー",
-  "place": "ワット・サンカット・ラッタナーキリ",
-  "title": "Stairs on Hill in Wat Sangkat Rattana Khiri",
-  "photographer": "Happiness 44",
-  "site": "Pexels",
-  "license": "Pexels License（Free表示を個別ページで確認）。",
-  "license_short": "",
-  "own": false,
-  "source_page_url": "https://www.pexels.com/photo/stairs-on-hill-in-wat-sangkat-rattana-khiri-temple-in-thailand-18766207/",
-  "image_file_url": "https://images.pexels.com/photos/18766207/pexels-photo-18766207.jpeg",
-  "src": "/images/spots/IMG-UTI-001.jpg",
-  "width": 1067,
-  "height": 1600,
-  "checked": "2026-12-16"
  },
  {
   "id": "IMG-TAK-001",
@@ -127,7 +109,7 @@
   "image_file_url": "https://images.pexels.com/photos/30516867/pexels-photo-30516867.jpeg",
   "src": "/images/spots/IMG-TAK-001.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-16",
   "role": "main"
  },
@@ -145,8 +127,8 @@
   "source_page_url": "https://www.pexels.com/photo/five-intertwined-buddha-statues-at-night-32159852/",
   "image_file_url": "https://images.pexels.com/photos/32159852/pexels-photo-32159852.jpeg",
   "src": "/images/spots/IMG-PBN-001.jpg",
-  "width": 1200,
-  "height": 900,
+  "width": 1600,
+  "height": 1200,
   "checked": "2026-12-16",
   "role": "sub"
  },
@@ -165,7 +147,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wat_Phra_That_Lampangluang.jpg",
   "src": "/images/spots/IMG-LPG-002.jpg",
   "width": 1600,
-  "height": 900,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "sub"
  },
@@ -203,7 +185,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Kamphaeng_Phet_Historical_Park.jpg",
   "src": "/images/spots/IMG-KPP-002.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -222,7 +204,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Wat_Phra_Si_Rattana_Mahathat_-_Phitsanulok.jpg",
   "src": "/images/spots/IMG-PLK-002.jpg",
   "width": 1600,
-  "height": 1066,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "sub"
  },
@@ -241,7 +223,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Earth_pillars_at_Phae_Mueang_Phi_Forest_Park%2C_Phrae_Province%2C_Thailand.jpg",
   "src": "/images/spots/IMG-PHR-001.jpg",
   "width": 1600,
-  "height": 900,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -279,7 +261,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Bueng_Boraphet_%28I%29.jpg",
   "src": "/images/spots/IMG-NSW-001.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -297,8 +279,8 @@
   "source_page_url": "https://commons.wikimedia.org/wiki/File:%E0%B8%96%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%9A%E0%B8%B6%E0%B8%87%E0%B8%AA%E0%B8%B5%E0%B9%84%E0%B8%9F.jpg",
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E0%B8%96%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%9A%E0%B8%B6%E0%B8%87%E0%B8%AA%E0%B8%B5%E0%B9%84%E0%B8%9F.jpg",
   "src": "/images/spots/IMG-PCT-001.jpg",
-  "width": 1600,
-  "height": 1489,
+  "width": 1108,
+  "height": 831,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -317,7 +299,7 @@
   "image_file_url": "自分撮影（タイ画像フォルダ。長辺1600pxに縮小し位置情報を削除して配信）",
   "src": "/images/spots/IMG-OWN-CBI-001.jpg",
   "width": 1600,
-  "height": 1201,
+  "height": 1200,
   "checked": "2026-12-16",
   "role": "main"
  },
@@ -336,7 +318,7 @@
   "image_file_url": "自分撮影（タイ画像フォルダ。長辺1600pxに縮小し位置情報を削除して配信）",
   "src": "/images/spots/IMG-OWN-CBI-002.jpg",
   "width": 1600,
-  "height": 1201,
+  "height": 1200,
   "checked": "2026-12-16",
   "role": "sub"
  },
@@ -355,7 +337,7 @@
   "image_file_url": "自分撮影（タイ画像フォルダ。長辺1600pxに縮小し位置情報を削除して配信）",
   "src": "/images/spots/IMG-OWN-CBI-003.jpg",
   "width": 1600,
-  "height": 1201,
+  "height": 1200,
   "checked": "2026-12-16",
   "role": "main"
  },
@@ -412,7 +394,7 @@
   "image_file_url": "自分撮影（タイ画像フォルダ。長辺1600pxに縮小し位置情報を削除して配信）",
   "src": "/images/spots/IMG-OWN-CCO-002.jpg",
   "width": 1600,
-  "height": 1199,
+  "height": 1200,
   "checked": "2026-12-16",
   "role": "main"
  },
@@ -602,7 +584,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Khao_Sam_Muk18.JPG",
   "src": "/images/spots/IMG-CBI-001.jpg",
   "width": 1600,
-  "height": 958,
+  "height": 1200,
   "checked": "2026-12-17",
   "role": "main"
  },
@@ -659,7 +641,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/01-%E0%B8%AD%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%B2%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%AA%E0%B8%99%E0%B8%98%E0%B8%B4%E0%B8%99%E0%B8%B4%E0%B8%A3%E0%B8%A1%E0%B8%A5.jpg",
   "src": "/images/spots/IMG-CTI-001.jpg",
   "width": 1600,
-  "height": 1068,
+  "height": 1200,
   "checked": "2026-12-17",
   "role": "main"
  },
@@ -678,7 +660,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/1045_%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%9A%E0%B9%89%E0%B8%B2_%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87_2.jpg",
   "src": "/images/spots/IMG-TRT-001.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-17",
   "role": "main"
  },
@@ -716,7 +698,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Ko_Mak_-_Ao_Kao_Beach.jpg",
   "src": "/images/spots/IMG-TRT-003.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-17",
   "role": "main"
  },
@@ -754,7 +736,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Abhaibhubejhr_01.jpg",
   "src": "/images/spots/IMG-PRI-001.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-17",
   "role": "main"
  },
@@ -773,7 +755,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%9E%E0%B8%B4%E0%B8%88%E0%B8%B4%E0%B8%95%E0%B8%A3_1.jpg",
   "src": "/images/spots/IMG-PRI-002.jpg",
   "width": 1600,
-  "height": 1099,
+  "height": 1200,
   "checked": "2026-12-17",
   "role": "main"
  },
@@ -792,7 +774,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A3%E0%B8%81%E0%B8%95DSC_0960.jpg",
   "src": "/images/spots/IMG-PRI-003.jpg",
   "width": 1600,
-  "height": 1063,
+  "height": 1200,
   "checked": "2026-12-17",
   "role": "main"
  },
@@ -829,8 +811,8 @@
   "source_page_url": "https://commons.wikimedia.org/wiki/File:%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%87%E0%B8%AB%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B8%87.jpg",
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%87%E0%B8%AB%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B8%87.jpg",
   "src": "/images/spots/IMG-PRI-005.jpg",
-  "width": 1067,
-  "height": 800,
+  "width": 1600,
+  "height": 1200,
   "checked": "2026-12-17",
   "role": "main"
  },
@@ -849,7 +831,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Sarika_Waterfall_-_Khao_Yai_National_Park.jpg",
   "src": "/images/spots/IMG-NYK-002.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-17",
   "role": "main"
  },
@@ -887,7 +869,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Haew_narok_waterfall_first_tier.jpg",
   "src": "/images/spots/IMG-NYK-004.jpg",
   "width": 1600,
-  "height": 1063,
+  "height": 1200,
   "checked": "2026-12-17",
   "role": "main"
  },
@@ -906,7 +888,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Pang_Sida_National_Park_%281%29.jpg",
   "src": "/images/spots/IMG-SKA-001.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-17",
   "role": "main"
  },
@@ -925,7 +907,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Lalu-001.jpg",
   "src": "/images/spots/IMG-SKA-002.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-17",
   "role": "main"
  },
@@ -963,7 +945,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/%E0%B8%96%E0%B8%99%E0%B8%99%E0%B8%99%E0%B8%B4%E0%B8%A1%E0%B8%A1%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B9%8C_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_%281%29.jpg",
   "src": "/images/spots/IMG-CNX-008.jpg",
   "width": 1600,
-  "height": 1202,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1020,7 +1002,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/019-Wat_Phra_Chettuphon_Wimon_Mangkhalaram_Ratchaworamahawihan.jpg",
   "src": "/images/spots/IMG-BKK-002.jpg",
   "width": 1600,
-  "height": 774,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "sub"
  },
@@ -1039,7 +1021,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/0000140_-_Wat_Arun_Ratchawararam_005.jpg",
   "src": "/images/spots/IMG-BKK-003.jpg",
   "width": 1600,
-  "height": 1065,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "sub"
  },
@@ -1058,7 +1040,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Wat_Saket%2C_Golden_Mount%2C_Bangkok%2C_Thailand.jpg",
   "src": "/images/spots/IMG-BKK-004.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1077,7 +1059,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Colorful_covered_alley_lined_with_clothing_and_souvenir_stalls_at_Chatuchak_Weekend_Market%2C_Bangkok.jpg",
   "src": "/images/spots/IMG-BKK-005.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1096,7 +1078,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%93_%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3_Ancient_City%2CSamutprakan_%2883%29.jpg",
   "src": "/images/spots/IMG-SPK-001.jpg",
   "width": 1600,
-  "height": 1202,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1153,7 +1135,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%99%E0%B8%99%E0%B8%97%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%281%29.jpg",
   "src": "/images/spots/IMG-NBI-002.jpg",
   "width": 1600,
-  "height": 1202,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1190,7 +1172,7 @@
   "source_page_url": "https://commons.wikimedia.org/wiki/File:Pathumthani_The_Golden_Jubilee_Museum_of_Agriculture_1.jpg",
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Pathumthani_The_Golden_Jubilee_Museum_of_Agriculture_1.jpg",
   "src": "/images/spots/IMG-PTE-002.jpg",
-  "width": 1224,
+  "width": 1085,
   "height": 814,
   "checked": "2026-12-18",
   "role": "main"
@@ -1210,7 +1192,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Wat_Ratchaburana%2C_Ayutthaya_20231230_%28IV%29.jpg",
   "src": "/images/spots/IMG-AYA-001.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "sub"
  },
@@ -1229,7 +1211,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/02f-Wat_Chaiwatthanaram_%28NgnL%29-08776.jpg",
   "src": "/images/spots/IMG-AYA-003.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1305,7 +1287,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Lopburi_-_Phra_Prang_Sam_Yot_view_from_road.jpg",
   "src": "/images/spots/IMG-LRI-001.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1324,7 +1306,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%93%E0%B9%8C%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%A8%E0%B8%99%E0%B9%8C_-2.jpg",
   "src": "/images/spots/IMG-LRI-002.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1343,7 +1325,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Wat_Mahathat%2C_Lop_Buri_%28I%29.jpg",
   "src": "/images/spots/IMG-LRI-003.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1381,7 +1363,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Chao_Phrayah_Dam-2-2024-12-17.jpg",
   "src": "/images/spots/IMG-CNT-002.jpg",
   "width": 1600,
-  "height": 1068,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1400,7 +1382,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Wat_Mahathat_Chai_nat.jpg",
   "src": "/images/spots/IMG-CNT-003.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1419,7 +1401,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%9A%E0%B8%B2%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3-5.jpg",
   "src": "/images/spots/IMG-SRI-001.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1438,7 +1420,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%89%E0%B8%B2%E0%B8%A2_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%AA%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_%2817%29.jpg",
   "src": "/images/spots/IMG-SRI-002.jpg",
   "width": 1600,
-  "height": 1202,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1457,7 +1439,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Kad_Kongta.jpg",
   "src": "/images/spots/IMG-LPG-003.jpg",
   "width": 1600,
-  "height": 1065,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1551,7 +1533,7 @@
   "source_page_url": "https://commons.wikimedia.org/wiki/File:Vongburi_House5.jpg",
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Vongburi_House5.jpg",
   "src": "/images/spots/IMG-PHR-003.jpg",
-  "width": 1277,
+  "width": 1133,
   "height": 850,
   "checked": "2026-12-18",
   "role": "main"
@@ -1571,7 +1553,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Nan_National_Museum_2016.jpg",
   "src": "/images/spots/IMG-NAN-002.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1590,7 +1572,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Doi_Pu_Kha_top.jpg",
   "src": "/images/spots/IMG-NAN-003.jpg",
   "width": 1600,
-  "height": 900,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1609,7 +1591,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Phulangka_12.jpg",
   "src": "/images/spots/IMG-PYO-003.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1628,7 +1610,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Secrets_Beneath_the_Fog.jpg",
   "src": "/images/spots/IMG-CRI-003.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1666,7 +1648,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Pai_river%2C_north_of_Pai%2C_Mae_Hong_Son%2C_Thailand.jpg",
   "src": "/images/spots/IMG-MHS-003.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1704,7 +1686,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Wat_Tha_Sung09.JPG",
   "src": "/images/spots/IMG-UTI-003.jpg",
   "width": 1600,
-  "height": 1064,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1723,7 +1705,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Wat_Kao_Wong01.JPG",
   "src": "/images/spots/IMG-UTI-004.jpg",
   "width": 1600,
-  "height": 1064,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1742,7 +1724,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Huai_Kha_Khaeng%27s_Wild_Haven.jpg",
   "src": "/images/spots/IMG-UTI-005.jpg",
   "width": 1600,
-  "height": 1143,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1761,7 +1743,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/WAT_UBOSATHARAM_UTHAI_THANI.jpg",
   "src": "/images/spots/IMG-UTI-006.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1780,7 +1762,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Khlong_Lan_Waterfall_2.jpg",
   "src": "/images/spots/IMG-KPP-003.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1799,7 +1781,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/COD_5686.jpg",
   "src": "/images/spots/IMG-KPP-004.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1818,7 +1800,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Wat_Phra_Si_lriyabot9.jpg",
   "src": "/images/spots/IMG-KPP-005.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1837,7 +1819,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/TheeLorSue-h.jpg",
   "src": "/images/spots/IMG-TAK-002.jpg",
   "width": 1600,
-  "height": 997,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1856,7 +1838,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A5%E0%B9%89%E0%B8%AD%E0%B8%A1_%28%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C%E0%B8%AA%E0%B8%B8%E0%B9%82%E0%B8%82%E0%B8%97%E0%B8%B1%E0%B8%A2%29_2.jpg",
   "src": "/images/spots/IMG-SKT-003.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1875,7 +1857,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Sukhothai%2C_Wat_Mahathat%2C_Thailand.jpg",
   "src": "/images/spots/IMG-SKT-004.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "sub"
  },
@@ -1913,7 +1895,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nature%27s_Frame_at_Chat_Trakan.jpg",
   "src": "/images/spots/IMG-PLK-004.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1951,7 +1933,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/1048_Cabbages_Plantation_Field_on_Mountain_at_Phu_Thap_Boek_-_Phu_Hin_Rong_Kla_National_Park%2C_Phetchabun%2C_Thailand.jpg",
   "src": "/images/spots/IMG-PBN-003.jpg",
   "width": 1600,
-  "height": 1250,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -1989,7 +1971,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Chaleemongkolasana_Residence%2C_with_Statue_of_Jarlet_in_front%2C_Sanam_Chandra_Palace%2C_Nakhon_Pathom%2C_Thailand.jpg",
   "src": "/images/spots/IMG-NPT-002.jpg",
   "width": 1600,
-  "height": 1068,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -2007,8 +1989,8 @@
   "source_page_url": "https://commons.wikimedia.org/wiki/File:Mai_Nub_ped_palo_%28pot-stewed_duck%29.jpg",
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Mai_Nub_ped_palo_%28pot-stewed_duck%29.jpg",
   "src": "/images/spots/IMG-NPT-003.jpg",
-  "width": 1600,
-  "height": 901,
+  "width": 1280,
+  "height": 960,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -2027,7 +2009,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%97_03.jpg",
   "src": "/images/spots/IMG-SKN-002.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -2046,7 +2028,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Samutsakorn_Salt_Field_2.jpg",
   "src": "/images/spots/IMG-SKN-003.jpg",
   "width": 1600,
-  "height": 1084,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -2084,7 +2066,7 @@
   "image_file_url": "自分撮影（タイ画像フォルダ。長辺1600pxに縮小し位置情報を削除して配信）",
   "src": "/images/spots/IMG-OWN-CNX-004.jpg",
   "width": 1600,
-  "height": 1201,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -2141,7 +2123,7 @@
   "image_file_url": "自分撮影（タイ画像フォルダ。長辺1600pxに縮小し位置情報を削除して配信）",
   "src": "/images/spots/IMG-OWN-BKK-001.jpg",
   "width": 1600,
-  "height": 1201,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -2388,7 +2370,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Phayao_-_Ubosot_%28ordination_hall%29_at_Wat_Si_Khom_Kham_Jan_2024.jpg",
   "src": "/images/spots/IMG-PYO-004.jpg",
   "width": 1600,
-  "height": 1030,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -2445,7 +2427,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/%282019%29_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8_%E0%B8%AD.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2_%E0%B8%88.%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%A2%E0%B8%B8%E0%B8%98%E0%B8%A2%E0%B8%B2_%284%29.jpg",
   "src": "/images/spots/IMG-AYA-005.jpg",
   "width": 1600,
-  "height": 1201,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "sub"
  },
@@ -2483,7 +2465,7 @@
   "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Na_Chom_Thian%2C_Sattahip_District%2C_Chon_Buri%2C_Thailand_-_panoramio_%2816%29.jpg",
   "src": "/images/spots/IMG-CBI-004.jpg",
   "width": 1600,
-  "height": 1067,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
  },
@@ -2559,7 +2541,7 @@
   "image_file_url": "自分撮影（タイ画像フォルダ。長辺1600pxに縮小し位置情報を削除して配信）",
   "src": "/images/spots/IMG-OWN-CRI-003.jpg",
   "width": 1600,
-  "height": 1201,
+  "height": 1200,
   "checked": "2026-12-18",
   "role": "sub"
  },
@@ -2600,5 +2582,23 @@
   "height": 1200,
   "checked": "2026-12-18",
   "role": "main"
+ },
+ {
+  "id": "IMG-UTI-007",
+  "spot_id": "",
+  "province_ja": "ウタイターニー",
+  "place": "ワット・サンカット・ラッタナーキリ",
+  "title": "サケークラン山へ続く階段",
+  "photographer": "กสิณธร ราชโอรส",
+  "site": "Wikimedia Commons",
+  "license": "CC BY-SA 4.0（著作者表示・同一ライセンス継承が必要）",
+  "license_short": "CC BY-SA 4.0",
+  "own": false,
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:%282023%29_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%AA%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%84%E0%B8%B5%E0%B8%A3%E0%B8%B5_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%B1%E0%B8%A2%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_%28107%29.jpg",
+  "image_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/%282023%29_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%AA%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%84%E0%B8%B5%E0%B8%A3%E0%B8%B5_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%B1%E0%B8%A2%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5_%28107%29.jpg",
+  "src": "/images/spots/IMG-UTI-007.jpg",
+  "width": 1600,
+  "height": 1200,
+  "checked": "2026-12-18"
  }
 ]
