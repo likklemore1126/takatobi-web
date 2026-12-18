@@ -14,6 +14,8 @@ python3 tools/build_guide.py  tools/master/takatobi_guide_master.xlsx   # Excel 
 ```
 
 ## 公開されるもの
+- トップページ（/thailand/）：タイの地図（6地域）＋地域ごとの県名ボタン。県ページが1つ以上ある地域は地図とボタンからリンク
+- 地域ページ：県ページが1つ以上ある地域だけ（/thailand/north/・northeast/・central/・east/・west/・south/）。拡大地図から県を選べる。県名は重ならないよう自動で配置
 - 県ページ：`03_県別紹介` に行があり、`04_観光スポット` に1件以上ある県だけ（/thailand/<英語名>/）
 - スポットページ：`04_観光スポット` の全行（/thailand/<県>/<スポットID>/）
 - 写真：`10_写真素材台帳` で次をすべて満たすものだけ
@@ -29,6 +31,14 @@ python3 tools/build_guide.py  tools/master/takatobi_guide_master.xlsx   # Excel 
 2. `03_県別紹介`・`04_観光スポット`・`05_アクセス`・`07_情報源台帳` に行を追加
 3. `10_写真素材台帳` に写真を登録 → 原典を確認して「採用」に
 4. 上の2コマンドを実行してアップロード
+
+## 写真のサイズ
+- ガイドの写真はすべて横長4:3・1600×1200px（写真の枠も4:3）。縦長は使わず、元から横長の写真を優先する
+- `fetch_photos.py` は4:3に切り抜かないので、新しく取得した写真は4:3に切り抜いてから使う
+
+## 地図データ
+- `tools/map/thailand_map.json`（県境・地域境のSVGパス）を使って地図を描く。元データは Natural Earth（パブリックドメイン）
+- 地域分け（`01_77県マスター` の地域区分）を変えた時だけ、`tools/make_map_data.py` の説明に従って作り直す（地図と地域分けが合わない時は生成が止まって知らせる）
 
 ## 写真の配信元を変える時
 `tools/build_guide.py` の `IMAGE_BASE` を変えるだけ（例：Cloudflare R2 のURL）。

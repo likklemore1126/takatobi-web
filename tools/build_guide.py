@@ -14,7 +14,7 @@ TakaTobi タイ観光ガイド ジェネレーター
   - 写真は「採用」かつライセンス確認済み・原典URLあり・画像ファイルありのものだけ公開
   - 原典ページURL（クレジット用）と画像ファイルURL（表示用）は別管理
 """
-import argparse, datetime, html, json, os, re, sys
+import argparse, datetime, html, json, math, os, re, sys
 
 import openpyxl
 
@@ -320,6 +320,172 @@ def src_list(ids, S):
 def type_rank(t):
     return TYPE_ORDER.index(t) if t in TYPE_ORDER else 99
 
+# ===== 地図（トップページ・地域ページ） ==============================
+# 地図データ: tools/map/thailand_map.json（tools/make_map_data.py で Natural Earth から作成。パブリックドメイン）
+MAP_JSON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "map", "thailand_map.json")
+# 地域ページのURL（/thailand/<slug>/）と英字ラベル。県のslugと重ならない名前にする
+REGION_INFO = {"北部": ("north", "NORTH"), "東北部（イサーン）": ("northeast", "NORTHEAST"), "中部": ("central", "CENTRAL"),
+               "東部": ("east", "EAST"), "西部": ("west", "WEST"), "南部": ("south", "SOUTH")}
+# トップの地図に置く地域名の位置（地図座標）。lead があれば、地域の中の点 lead と線で結ぶ
+REGION_LABEL = {"北部": {"at": (150, 190)}, "東北部（イサーン）": {"at": (430, 300)}, "中部": {"at": (290, 650), "lead": (232, 445)},
+                "東部": {"at": (345, 520)}, "西部": {"at": (95, 480)}, "南部": {"at": (182, 830)}}
+MAP_SCREEN_W = 335   # 地域ページの地図がスマホで表示される幅（px）。県名の文字の大きさの基準
+LABEL_PX = 11        # 県名の文字の大きさ（スマホでのpx）
+
+def map_rings(d):
+    return [[tuple(map(float, pt.split(","))) for pt in r.rstrip("Z").split("L")] for r in d.split("M") if r]
+
+def in_rings(x, y, rings):
+    inside = False
+    for ring in rings:
+        n = len(ring)
+        for i in range(n):
+            x1, y1 = ring[i]; x2, y2 = ring[(i + 1) % n]
+            if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+                inside = not inside
+    return inside
+
+def text_w(t, fs):
+    return sum(fs * (0.6 if ord(c) < 128 else 1.0) for c in t)
+
+def place_labels(items, vb, fs):
+    """県名を重ならないように置く。置けない時は近くの空いた場所へずらし、県の中の点と線で結ぶ。
+    items: [{"name","rep","rings","area"}] → 各itemに x, y, box, lead(bool) を足して返す"""
+    vx, vy, vw, vh = vb
+    gap = fs * 0.18
+    placed = []
+    def ok(b, me):
+        x, y, w, h = b
+        if x < vx + gap or y < vy + gap or x + w > vx + vw - gap or y + h > vy + vh - gap:
+            return False
+        for o in placed:
+            ox, oy, ow, oh = o["box"]
+            if x < ox + ow + gap and ox < x + w + gap and y < oy + oh + gap and oy < y + h + gap:
+                return False
+            if o["lead"]:  # 他の県の点や線の起点にかぶせない
+                px, py = o["rep"]
+                if x - gap < px < x + w + gap and y - gap < py < y + h + gap:
+                    return False
+        for o in items:  # まだ置いていない県の中心をふさがない
+            if o is not me and "box" not in o:
+                px, py = o["rep"]
+                if x < px < x + w and y < py < y + h:
+                    return False
+        return True
+    for it in sorted(items, key=lambda i: i["area"]):
+        w, h = text_w(it["name"], fs), fs * 1.15
+        rx, ry = it["rep"]
+        cands = [(0, 0)] + [(fs * k * math.cos(math.radians(a)), fs * k * math.sin(math.radians(a)) * 0.8)
+                            for k in (0.7, 1.2, 1.8, 2.5, 3.3, 4.2, 5.2, 6.5, 8, 10) for a in range(0, 360, 20)]
+        best = None
+        for dx, dy in cands:
+            cx, cy = rx + dx, ry + dy
+            b = (cx - w / 2, cy - h / 2, w, h)
+            if not ok(b, it):
+                continue
+            near = math.hypot(dx, dy) <= fs * 1.3
+            # 文字の左端・中央・右端が自分の県の中に収まるか
+            inside = all(in_rings(px, cy, it["rings"]) for px in (b[0], cx, b[0] + w))
+            if near and inside:
+                best = (cx, cy, b, False); break
+            if best is None:
+                best = (cx, cy, b, True)
+            if not near:
+                break
+        if best is None:  # どうしても置けない時は中心に置く
+            best = (rx, ry, (rx - w / 2, ry - h / 2, w, h), False)
+        it["x"], it["y"], it["box"], it["lead"] = best
+        placed.append(it)
+    return items
+
+def leader_end(it):
+    """線の終点：文字の枠の、県の点に近い辺の中点"""
+    x, y, w, h = it["box"]; px, py = it["rep"]
+    cx, cy = x + w / 2, y + h / 2
+    if abs(px - cx) / (w / 2 + 1e-6) > abs(py - cy) / (h / 2 + 1e-6):
+        return (x if px < cx else x + w, cy)
+    return (cx, y if py < cy else y + h)
+
+def svg_top_map(M, provs, region_pages):
+    """トップページの地図：6地域。県ページのある地域は地域ページへのリンク"""
+    s = []
+    for pid, g in M["provinces"].items():
+        on = provs[pid]["region"] in region_pages
+        s.append(f'<path class="mp-pv{" is-on" if on else ""}" d="{g["d_lo"]}"/>')
+    order = [r for r in REGION_INFO if r in M["regions"]]
+    for r in order:
+        g = M["regions"][r]; on = r in region_pages
+        s.append(f'<path class="mp-rg{" is-on" if on else ""}" d="{g["d"]}"/>')
+    for r in order:
+        g = M["regions"][r]; L = REGION_LABEL[r]; x, y = L["at"]; on = r in region_pages
+        n = sum(1 for p in provs.values() if p["region"] == r)
+        pub = sum(1 for p in provs.values() if p["region"] == r and p["has_page"])
+        sub = (f"{n}都県" if pub == n else f"{pub}/{n}都県") if on else "準備中"
+        name = r.replace("（イサーン）", "")
+        lab = ""
+        if "lead" in L:
+            lx, ly = L["lead"]
+            lab += f'<path class="mp-ld" d="M{lx},{ly}L{x},{y - 36}"/><circle class="mp-dot" cx="{lx}" cy="{ly}" r="4"/>'
+        lab += (f'<text class="mp-rt" x="{x}" y="{y}">{E(name)}</text>'
+                f'<text class="mp-rs" x="{x}" y="{y + 36}">{sub}</text>')
+        if on:
+            slug = REGION_INFO[r][0]
+            s.append(f'<a href="/{GUIDE_ROOT}/{slug}/" aria-label="{E(r)}の都県を見る"><path class="mp-hit" d="{g["d"]}"/>{lab}</a>')
+        else:
+            s.append(f'<g class="mp-off">{lab}</g>')
+    return (f'<svg class="mp mp-top" viewBox="0 0 {M["vw"]} {M["vh"]}" role="img" aria-label="タイの地域地図">'
+            + "".join(s) + "</svg>")
+
+def svg_region_map(M, provs, region):
+    """地域ページの地図：地域を拡大し、県ごとにリンク。県名は重ならないように配置"""
+    x0, y0, x1, y1 = M["regions"][region]["bbox"]
+    vw0 = x1 - x0
+    fs = LABEL_PX * (vw0 * 1.2) / MAP_SCREEN_W
+    pad = max(fs * 2.5, vw0 * 0.08)
+    vb = (x0 - pad, y0 - pad, x1 - x0 + 2 * pad, y1 - y0 + 2 * pad)
+    fs = LABEL_PX * vb[2] / MAP_SCREEN_W
+    s = []
+    for pid, g in M["provinces"].items():   # 周りの県（薄く）
+        if provs[pid]["region"] == region:
+            continue
+        bx0, by0, bx1, by1 = g["bbox"]
+        if bx1 < vb[0] or by1 < vb[1] or bx0 > vb[0] + vb[2] or by0 > vb[1] + vb[3]:
+            continue
+        s.append(f'<path class="mp-nb" d="{g["d"]}"/>')
+    items = []
+    for pid in M["regions"][region]["ids"]:
+        g = M["provinces"][pid]; p = provs[pid]
+        items.append({"id": pid, "p": p, "name": p["name_ja"], "rep": tuple(g["rep"]), "area": g["area"],
+                      "rings": map_rings(g["d"]), "d": g["d"]})
+    place_labels(items, vb, fs)
+    for it in items:
+        p = it["p"]
+        shape_ = f'<path class="mp-pv{" is-on" if p["has_page"] else ""}" d="{it["d"]}"/>'
+        lab = ""
+        if it["lead"]:
+            ex, ey = leader_end(it); px, py = it["rep"]
+            lab += (f'<path class="mp-ld" d="M{px:.1f},{py:.1f}L{ex:.1f},{ey:.1f}"/>'
+                    f'<circle class="mp-dot" cx="{px:.1f}" cy="{py:.1f}" r="{fs * 0.22:.2f}"/>')
+        lab += (f'<text class="mp-lb" x="{it["x"]:.1f}" y="{it["y"] + fs * 0.38:.1f}" font-size="{fs:.2f}">{E(p["name_ja"])}</text>')
+        it["svg_shape"], it["svg_lab"] = shape_, lab
+    # 県の形 → 線・点 → 県名 の順に重ねる（県名がいちばん上）
+    for it in items:
+        p = it["p"]
+        if p["has_page"]:
+            s.append(f'<a href="/{GUIDE_ROOT}/{p["slug"]}/" aria-label="{E(p["name_ja"])}">{it["svg_shape"]}</a>')
+        else:
+            s.append(f'<g class="mp-off">{it["svg_shape"]}</g>')
+    for it in items:
+        p = it["p"]
+        bx, by, bw, bh = it["box"]
+        hit = f'<rect class="mp-hit" x="{bx:.1f}" y="{by:.1f}" width="{bw:.1f}" height="{bh:.1f}"/>'
+        if p["has_page"]:
+            s.append(f'<a href="/{GUIDE_ROOT}/{p["slug"]}/" tabindex="-1" aria-hidden="true">{hit}{it["svg_lab"]}</a>')
+        else:
+            s.append(f'<g class="mp-off">{it["svg_lab"]}</g>')
+    return (f'<svg class="mp mp-reg" viewBox="{vb[0]:.1f} {vb[1]:.1f} {vb[2]:.1f} {vb[3]:.1f}" role="img" aria-label="{E(region)}の地図">'
+            + "".join(s) + "</svg>")
+
 # ===== ページ生成 ===============================================
 def build_pages(data, site, footer_html):
     P = {p["id"]: p for p in data["photos"]}
@@ -338,11 +504,57 @@ def build_pages(data, site, footer_html):
     def main_photo(spot):
         return P.get(spot["photo_ids"][0]) if spot["photo_ids"] else None
 
-    # --- 地域ガイド（/thailand/） ---
+    # --- 地域ガイド（/thailand/）：地図＋地域ごとの県名ボタン ---
     provs = data["provinces"]
-    reg_html = []
+    PV = {p["id"]: p for p in provs}
+    M = json.load(open(MAP_JSON, encoding="utf-8"))
+    region_names = [r["name"] for r in data["regions"]]
+    for r in region_names:
+        if r not in REGION_INFO or r not in M["regions"]:
+            raise SystemExit(f"地域「{r}」の地図・URL設定がありません（REGION_INFO / tools/map/thailand_map.json）")
+    for r in region_names:   # 地図データの地域分けとExcelの地域分けが同じか確認
+        if sorted(M["regions"][r]["ids"]) != sorted(p["id"] for p in provs if p["region"] == r):
+            raise SystemExit(f"地域「{r}」の県の組み合わせが地図データと違います。tools/make_map_data.py で地図データを作り直してください")
+    clash = {v[0] for v in REGION_INFO.values()} & {p["slug"] for p in provs}
+    if clash:
+        raise SystemExit(f"地域ページと県ページのURLが重なっています: {sorted(clash)}")
+    region_pages = {r for r in region_names if any(p["has_page"] for p in provs if p["region"] == r)}
+    regs = []
     for rg in data["regions"]:
-        members = [p for p in provs if p["region"] == rg["name"]]
+        r = rg["name"]
+        members = [p for p in provs if p["region"] == r]
+        pub = [p for p in members if p["has_page"]]
+        if r in region_pages:
+            slug = REGION_INFO[r][0]
+            btns = "".join(f'<a class="g-pbtn" href="/{GUIDE_ROOT}/{p["slug"]}/">{E(p["name_ja"])}</a>' for p in pub)
+            btns += "".join(f'<span class="g-pbtn is-off">{E(p["name_ja"])}</span>' for p in members if not p["has_page"])
+            regs.append(f'<section class="g-treg"><h2 class="g-treg-h"><a href="/{GUIDE_ROOT}/{slug}/">{E(r)}<span class="g-treg-n">{len(members)}都県</span><span class="g-treg-go">地域ページ ›</span></a></h2>'
+                        f'<div class="g-pbtns">{btns}</div></section>')
+        else:
+            regs.append(f'<section class="g-treg is-off"><h2 class="g-treg-h"><span>{E(r)}<span class="g-treg-n">{len(members)}都県・準備中</span></span></h2></section>')
+    pending = [p for p in provs if p["region"] not in region_names]
+    pend_html = ""
+    if pending:
+        chips = "".join(f'<span class="g-chip">{E(p["name_ja"])}</span>' for p in pending)
+        pend_html = (f'<details class="g-pending"><summary>地域区分を照合中の都県（{len(pending)}）</summary>'
+                     f'<div class="g-chips">{chips}</div></details>')
+    body = f'''<section class="g-wrap g-intro">
+  <p class="g-lbl">THAILAND TRAVEL GUIDE</p>
+  <h1 class="g-h1">タイ77都県<br class="g-brm">観光ガイド</h1>
+  <p class="g-lead">北部・東北部・中部・東部・西部・南部。地図で地域を選ぶか、下の県名から選んでください。</p>
+</section>
+<div class="g-wrap g-top"><div class="g-map">{svg_top_map(M, PV, region_pages)}</div><div class="g-tregs">{"".join(regs)}</div></div>
+<div class="g-wrap">{pend_html}</div>'''
+    write("index.html", page("タイ77都県 観光ガイド｜TakaTobi", "タイ77都県の観光スポットを地域別に紹介するTakaTobiの旅行ガイド。",
+                             body, [("/", "TakaTobi"), (None, "タイ観光ガイド")], footer_html))
+
+    # --- 地域ページ（/thailand/<地域>/）：拡大地図＋県カード ---
+    for rg in data["regions"]:
+        r = rg["name"]
+        if r not in region_pages:
+            continue
+        slug, en = REGION_INFO[r]
+        members = [p for p in provs if p["region"] == r]
         lis = []
         for p in members:
             if p["has_page"]:
@@ -356,23 +568,19 @@ def build_pages(data, site, footer_html):
                            f'<span class="g-pcard-d">{E(p.get("title"))}</span></div></a>')
             else:
                 lis.append(f'<span class="g-chip">{E(p["name_ja"])}<small>準備中</small></span>')
-        inner = "".join(lis) if lis else '<p class="g-muted g-small">県ページを準備中です</p>'
-        reg_html.append(f'<section class="g-region"><div class="g-region-h"><h2>{E(rg["name"])}</h2>'
-                        f'<span class="g-muted g-small">{E(rg["units"])}都県</span></div><div class="g-region-b">{inner}</div></section>')
-    pending = [p for p in provs if p["region"] not in [r["name"] for r in data["regions"]]]
-    pend_html = ""
-    if pending:
-        chips = "".join(f'<span class="g-chip">{E(p["name_ja"])}</span>' for p in pending)
-        pend_html = (f'<details class="g-pending"><summary>地域区分を照合中の都県（{len(pending)}）</summary>'
-                     f'<div class="g-chips">{chips}</div></details>')
-    body = f'''<section class="g-wrap g-intro">
-  <p class="g-lbl">THAILAND TRAVEL GUIDE</p>
-  <h1 class="g-h1">タイ77都県<br class="g-brm">観光ガイド</h1>
-  <p class="g-lead">北部・東北部・中部・東部・西部・南部。地域ごとに、県の見どころと観光スポットを紹介します。</p>
+        body = f'''<section class="g-wrap g-intro">
+  <p class="g-lbl">{en}</p>
+  <h1 class="g-h1">{E(r)}</h1>
+  <p class="g-lead">{len(members)}都県。地図か下の一覧から県を選んでください。</p>
 </section>
-<div class="g-wrap">{"".join(reg_html)}{pend_html}</div>'''
-    write("index.html", page("タイ77都県 観光ガイド｜TakaTobi", "タイ77都県の観光スポットを地域別に紹介するTakaTobiの旅行ガイド。",
-                             body, [("/", "TakaTobi"), (None, "タイ観光ガイド")], footer_html))
+<div class="g-wrap"><div class="g-map g-map-reg">{svg_region_map(M, PV, r)}</div>
+<section class="g-sec"><h2 class="g-h2">{E(r)}の都県</h2><div class="g-region-b">{"".join(lis)}</div></section>
+<p class="g-back"><a href="/{GUIDE_ROOT}/">‹ タイ観光ガイド（地図）へ戻る</a></p></div>'''
+        write(f"{slug}/index.html", page(f"{r}の観光ガイド（{len(members)}都県）｜TakaTobi", f"タイ{r}の{len(members)}都県を地図から選べる観光ガイド。",
+                                         body, [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), (None, r)], footer_html))
+
+    def rcrumb(p):   # パンくずの地域（地域ページがある時だけ）
+        return [(f"/{GUIDE_ROOT}/{REGION_INFO[p['region']][0]}/", p["region"])] if p["region"] in region_pages else []
 
     # --- 県ページ・スポットページ ---
     for p in provs:
@@ -428,7 +636,7 @@ def build_pages(data, site, footer_html):
 {f'<p class="g-muted g-small">最終更新：{E(p["updated"])}</p>' if p["updated"] else ""}</section>
 </div>'''
         write(f'{p["slug"]}/index.html', page(f'{p["name_ja"]}の観光ガイド｜TakaTobi', p["title"], body,
-                                              [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), (None, p["name_ja"])], footer_html))
+                                              [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), *rcrumb(p), (None, p["name_ja"])], footer_html))
 
         for x in spots:
             ph = [P[i] for i in x["photo_ids"]]
@@ -460,7 +668,7 @@ def build_pages(data, site, footer_html):
 </div>'''
             write(f'{p["slug"]}/{x["id"].lower()}/index.html',
                   page(f'{x["name_ja"]}（{p["name_ja"]}）｜TakaTobi', x["highlights"], body,
-                       [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), (f"/{GUIDE_ROOT}/{p['slug']}/", p["name_ja"]), (None, x["name_ja"])],
+                       [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), *rcrumb(p), (f"/{GUIDE_ROOT}/{p['slug']}/", p["name_ja"]), (None, x["name_ja"])],
                        footer_html))
     return written
 
