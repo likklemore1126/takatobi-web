@@ -1160,5 +1160,33 @@
   "title": "Samut Sakhon（アクセス）",
   "url": "https://au.tourismthailand.org/About-Thailand/Destination/Samut-Sakhon",
   "checked": "2026-12-17"
+ },
+ {
+  "id": "SRC-TH-10-07",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "China Town",
+  "url": "https://www.tourismthailand.org/Attraction/china-town",
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "SRC-TH-10-08",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Top 5 Street food restaurants in Yaowarat to Turn Your Hunger into Happiness",
+  "url": "https://www.tourismthailand.org/Articles/top-5-street-food-restaurants-in-yaowarat-to-turn-your-hunger-into-happiness",
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "SRC-TH-13-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Eat & Meet Overnight Trip: Bangkok - Nonthaburi - Pathum Thani",
+  "url": "https://www.tourismthailand.org/Articles/eat-meet-overnight-trip",
+  "checked": "2026-12-18"
+ },
+ {
+  "id": "SRC-TH-16-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Pasak Chonlasit Dam",
+  "url": "https://tourismthailand.org/Attraction/pa-sak-jolasid-dam",
+  "checked": "2026-12-18"
  }
 ]
