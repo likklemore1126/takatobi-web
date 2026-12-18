@@ -698,10 +698,7 @@
   "status": "公開候補・個別確認前",
   "photo_ids": [
    "IMG-OWN-SKT-003",
-   "IMG-OWN-SKT-007",
-   "IMG-OWN-SKT-008",
-   "IMG-SKT-002",
-   "IMG-SKT-005"
+   "IMG-OWN-SKT-007"
   ]
  },
  {
@@ -1222,8 +1219,7 @@
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
-   "IMG-OWN-CBI-004",
-   "IMG-OWN-CBI-005"
+   "IMG-OWN-CBI-004"
   ]
  },
  {
@@ -2012,8 +2008,7 @@
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
-   "IMG-OWN-SPK-001",
-   "IMG-SPK-002"
+   "IMG-OWN-SPK-001"
   ]
  },
  {
