@@ -15,7 +15,9 @@
   "fee_status": "料金・営業時間は掲載前に再確認",
   "status": "公開用原稿整備済み（料金・営業時間は掲載時に最新確認）",
   "photo_ids": [
-   "IMG-CNX-001"
+   "IMG-OWN-CNX-003",
+   "IMG-CNX-001",
+   "IMG-OWN-CNX-004"
   ]
  },
  {
@@ -53,7 +55,10 @@
   ],
   "fee_status": "開催日・時間は要再確認",
   "status": "公開用原稿整備済み（開催状況・時間は訪問当日確認）",
-  "photo_ids": []
+  "photo_ids": [
+   "IMG-OWN-CNX-001",
+   "IMG-OWN-CNX-002"
+  ]
  },
  {
   "id": "CM-004",
@@ -90,7 +95,9 @@
   "fee_status": "宿泊・営業情報未確認",
   "status": "公開用原稿整備済み（宿泊・体験情報は個別確認）",
   "photo_ids": [
-   "IMG-CNX-009"
+   "IMG-OWN-CNX-005",
+   "IMG-CNX-009",
+   "IMG-OWN-CNX-006"
   ]
  },
  {
@@ -200,7 +207,9 @@
   "fee_status": "未確認（変動情報）",
   "status": "公開候補・個別確認前",
   "photo_ids": [
-   "IMG-LPG-002"
+   "IMG-OWN-LPG-001",
+   "IMG-LPG-002",
+   "IMG-OWN-LPG-002"
   ]
  },
  {
@@ -409,7 +418,9 @@
   "fee_status": "2026-12-16（TAT公式ページ表示確認・変動情報）",
   "status": "公開候補・個別確認前",
   "photo_ids": [
-   "IMG-CRI-001"
+   "IMG-OWN-CRI-001",
+   "IMG-CRI-001",
+   "IMG-OWN-CRI-002"
   ]
  },
  {
@@ -668,6 +679,8 @@
   "fee_status": "2026-12-16（TAT公式ページ表示確認・変動情報）",
   "status": "公開候補・個別確認前",
   "photo_ids": [
+   "IMG-OWN-SKT-001",
+   "IMG-OWN-SKT-002",
    "IMG-SKT-003"
   ]
  },
@@ -687,6 +700,8 @@
   "fee_status": "未確認（変動情報）",
   "status": "公開候補・個別確認前",
   "photo_ids": [
+   "IMG-OWN-SKT-003",
+   "IMG-OWN-SKT-004",
    "IMG-SKT-001",
    "IMG-SKT-002"
   ]
@@ -707,6 +722,8 @@
   "fee_status": "未確認（変動情報）",
   "status": "公開候補・個別確認前",
   "photo_ids": [
+   "IMG-OWN-SKT-005",
+   "IMG-OWN-SKT-006",
    "IMG-SKT-004"
   ]
  },
@@ -764,6 +781,8 @@
   "fee_status": "未確認（変動情報）",
   "status": "公開候補・個別確認前",
   "photo_ids": [
+   "IMG-OWN-PBN-001",
+   "IMG-OWN-PBN-002",
    "IMG-PBN-001"
   ]
  },
@@ -1900,7 +1919,9 @@
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
-   "IMG-BKK-002"
+   "IMG-OWN-BKK-001",
+   "IMG-BKK-002",
+   "IMG-OWN-BKK-002"
   ]
  },
  {
@@ -1919,7 +1940,9 @@
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
-   "IMG-BKK-003"
+   "IMG-OWN-BKK-003",
+   "IMG-BKK-003",
+   "IMG-OWN-BKK-004"
   ]
  },
  {
@@ -1995,6 +2018,7 @@
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
+   "IMG-OWN-SPK-001",
    "IMG-SPK-002"
   ]
  },
@@ -2145,7 +2169,9 @@
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
-   "IMG-AYA-001"
+   "IMG-OWN-AYA-001",
+   "IMG-AYA-001",
+   "IMG-OWN-AYA-002"
   ]
  },
  {
@@ -2165,7 +2191,9 @@
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
-   "IMG-AYA-002"
+   "IMG-OWN-AYA-003",
+   "IMG-AYA-002",
+   "IMG-OWN-AYA-004"
   ]
  },
  {
