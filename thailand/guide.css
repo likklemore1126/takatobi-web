@@ -55,7 +55,7 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;u
 
 /* 県トップの写真 */
 .g-hero{position:relative;max-width:1200px;margin:20px auto 0;padding:0 24px;box-sizing:border-box}
-.g-ph-hero{aspect-ratio:21/9;border-radius:14px}
+.g-ph-hero{aspect-ratio:4/3;border-radius:14px}
 .g-pill{position:absolute;right:36px;bottom:12px;display:inline-flex;flex-wrap:wrap;gap:2px 8px;align-items:center;font-size:11px;line-height:1.4;color:#F5EBDD;background:rgba(14,20,36,.75);padding:4px 12px;border-radius:999px}
 .g-intro-p{padding-top:36px}
 
