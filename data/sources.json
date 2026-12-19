@@ -108,8 +108,8 @@
   "id": "SRC-TH-56-01",
   "publisher": "Tourism Authority of Thailand",
   "title": "Phayao Province – official destination profile",
-  "url": "https://www.tourismthailand.org/Destinations/Provinces/Yala/109",
-  "checked": "2026-12-16"
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Phayao/109",
+  "checked": "2026-12-19"
  },
  {
   "id": "SRC-TH-55-01",
@@ -185,15 +185,15 @@
   "id": "SRC-TH-61-01",
   "publisher": "Tourism Authority of Thailand",
   "title": "Uthai Thani – official destination profile (Thai)",
-  "url": "https://www.tourismthailand.org/Destinations/Provinces/Phang-Nga/116",
-  "checked": "2026-12-16"
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Uthai-Thani/116",
+  "checked": "2026-12-19"
  },
  {
   "id": "SRC-TH-62-01",
   "publisher": "Tourism Authority of Thailand",
   "title": "Kamphaeng Phet – official destination profile",
-  "url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Rai/103",
-  "checked": "2026-12-16"
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Kamphaeng-Phet/103",
+  "checked": "2026-12-19"
  },
  {
   "id": "SRC-TH-62-02",
@@ -247,8 +247,8 @@
  {
   "id": "SRC-TH-57-02",
   "publisher": "Tourism Authority of Thailand",
-  "title": "Wat Rong Khun and Baan Dam Museum attraction pages",
-  "url": "https://www.tourismthailand.org/Attraction/wat-rong-khun ; https://www.tourismthailand.org/Attraction/ban-dam-museum",
+  "title": "Wat Rong Khun attraction page",
+  "url": "https://www.tourismthailand.org/Attraction/wat-rong-khun",
   "checked": "2026-12-16"
  },
  {
@@ -261,8 +261,8 @@
  {
   "id": "SRC-TH-60-02",
   "publisher": "Tourism Authority of Thailand",
-  "title": "Bueng Boraphet attraction page and Nakhon Sawan province profile",
-  "url": "https://www.tourismthailand.org/Attraction/bueng-boraphet ; https://www.tourismthailand.org/Destinations/Provinces/Nakhon%20Sawan/107",
+  "title": "Bueng Boraphet attraction page",
+  "url": "https://www.tourismthailand.org/Attraction/bueng-boraphet",
   "checked": "2026-12-16"
  },
  {
@@ -289,8 +289,8 @@
  {
   "id": "SRC-TH-67-02",
   "publisher": "Tourism Authority of Thailand",
-  "title": "Si Thep Historical Park attraction page and Phetchabun province profile",
-  "url": "https://www.tourismthailand.org/Attraction/si-thep-historical-park ; https://www.tourismthailand.org/Destinations/Provinces/Phetchabun/110",
+  "title": "Si Thep Historical Park attraction page",
+  "url": "https://www.tourismthailand.org/Attraction/si-thep-historical-park",
   "checked": "2026-12-16"
  },
  {
@@ -1492,9 +1492,9 @@
  },
  {
   "id": "SRC-EV-06",
-  "publisher": "Time Out Chiang Mai",
-  "title": "Borsang Umbrella Festival",
-  "url": "https://www.timeout.com/chiang-mai/things-to-do/join-a-celebration-of-colour-and-craft-at-the-borsang-umbrella-festival",
+  "publisher": "Le Petit Journal Thaïlande",
+  "title": "Bo Sang 2026 : tourbillon de couleurs et de poésie artisanale",
+  "url": "https://lepetitjournal.com/thailande/bo-sang-2026-tourbillon-couleurs-poesie-artisanale-431940",
   "checked": "2026-12-19"
  },
  {
