@@ -1,0 +1,1106 @@
+{
+ "sources": {
+  "area": {
+   "publisher": "タイ国家統計局（NSO）",
+   "title": "Statistical Yearbook Thailand 2026 表1.23（県別の面積）",
+   "as_of": "2025年12月31日時点",
+   "url": "https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2026_webPage/Page_SYB_EN.html",
+   "file": "https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2026_webPage/File_SYB/2026/1/T_1.23_2026.csv"
+  },
+  "population": {
+   "publisher": "タイ国家統計局（NSO）",
+   "title": "Statistical Yearbook Thailand 2026 表1.5（県別の住民登録人口）",
+   "as_of": "2025年（住民登録）",
+   "url": "https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2026_webPage/Page_SYB_EN.html",
+   "file": "https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2026_webPage/File_SYB/2026/1/T_1.5_2026.csv"
+  },
+  "japan": {
+   "publisher": "国土地理院",
+   "title": "全国都道府県市区町村別面積調",
+   "as_of": "令和8年10月1日時点",
+   "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+   "file": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/R8_10_mencho.csv"
+  }
+ },
+ "count": 77,
+ "provinces": {
+  "TH-10": {
+   "name_ja": "バンコク都",
+   "area_km2": 1568.737,
+   "area_rank": 69,
+   "population": 5422568,
+   "population_rank": 1,
+   "density": 3456.6,
+   "density_rank": 1,
+   "jp": {
+    "text": "日本の浜松市（静岡県）とほぼ同じ広さ",
+    "ref": "浜松市（静岡県）",
+    "ref_area": 1558.05
+   }
+  },
+  "TH-11": {
+   "name_ja": "サムットプラーカーン",
+   "area_km2": 1004.092,
+   "area_rank": 71,
+   "population": 1383924,
+   "population_rank": 12,
+   "density": 1378.3,
+   "density_rank": 3,
+   "jp": {
+    "text": "日本の山口市（山口県）とほぼ同じ広さ",
+    "ref": "山口市（山口県）",
+    "ref_area": 1023.18
+   }
+  },
+  "TH-12": {
+   "name_ja": "ノンタブリー",
+   "area_km2": 622.303,
+   "area_rank": 75,
+   "population": 1322280,
+   "population_rank": 14,
+   "density": 2124.8,
+   "density_rank": 2,
+   "jp": {
+    "text": "日本の東京23区とほぼ同じ広さ",
+    "ref": "東京23区",
+    "ref_area": 627.51
+   }
+  },
+  "TH-13": {
+   "name_ja": "パトゥムターニー",
+   "area_km2": 1525.856,
+   "area_rank": 70,
+   "population": 1246062,
+   "population_rank": 17,
+   "density": 816.6,
+   "density_rank": 4,
+   "jp": {
+    "text": "日本の浜松市（静岡県）とほぼ同じ広さ",
+    "ref": "浜松市（静岡県）",
+    "ref_area": 1558.05
+   }
+  },
+  "TH-14": {
+   "name_ja": "アユタヤ",
+   "area_km2": 2556.64,
+   "area_rank": 63,
+   "population": 822703,
+   "population_rank": 30,
+   "density": 321.8,
+   "density_rank": 11,
+   "jp": {
+    "text": "日本の佐賀県とほぼ同じ広さ",
+    "ref": "佐賀県",
+    "ref_area": 2440.64
+   }
+  },
+  "TH-15": {
+   "name_ja": "アーントーン",
+   "area_km2": 968.372,
+   "area_rank": 72,
+   "population": 266923,
+   "population_rank": 71,
+   "density": 275.6,
+   "density_rank": 12,
+   "jp": {
+    "text": "日本の山口市（山口県）とほぼ同じ広さ",
+    "ref": "山口市（山口県）",
+    "ref_area": 1023.18
+   }
+  },
+  "TH-16": {
+   "name_ja": "ロッブリー",
+   "area_km2": 6199.753,
+   "area_rank": 36,
+   "population": 721560,
+   "population_rank": 35,
+   "density": 116.4,
+   "density_rank": 44,
+   "jp": {
+    "text": "日本の山口県とほぼ同じ広さ",
+    "ref": "山口県",
+    "ref_area": 6112.89
+   }
+  },
+  "TH-17": {
+   "name_ja": "シンブリー",
+   "area_km2": 822.478,
+   "area_rank": 74,
+   "population": 198024,
+   "population_rank": 75,
+   "density": 240.8,
+   "density_rank": 13,
+   "jp": {
+    "text": "日本の青森市（青森県）とほぼ同じ広さ",
+    "ref": "青森市（青森県）",
+    "ref_area": 824.66
+   }
+  },
+  "TH-18": {
+   "name_ja": "チャイナート",
+   "area_km2": 2469.746,
+   "area_rank": 65,
+   "population": 311674,
+   "population_rank": 69,
+   "density": 126.2,
+   "density_rank": 37,
+   "jp": {
+    "text": "日本の佐賀県とほぼ同じ広さ",
+    "ref": "佐賀県",
+    "ref_area": 2440.64
+   }
+  },
+  "TH-19": {
+   "name_ja": "サラブリー",
+   "area_km2": 3576.486,
+   "area_rank": 56,
+   "population": 638477,
+   "population_rank": 40,
+   "density": 178.5,
+   "density_rank": 17,
+   "jp": {
+    "text": "日本の鳥取県とほぼ同じ広さ",
+    "ref": "鳥取県",
+    "ref_area": 3507.0
+   }
+  },
+  "TH-20": {
+   "name_ja": "チョンブリー",
+   "area_km2": 4363.0,
+   "area_rank": 50,
+   "population": 1645985,
+   "population_rank": 6,
+   "density": 377.3,
+   "density_rank": 10,
+   "jp": {
+    "text": "日本の山梨県とほぼ同じ広さ",
+    "ref": "山梨県",
+    "ref_area": 4465.27
+   }
+  },
+  "TH-21": {
+   "name_ja": "ラヨーン",
+   "area_km2": 3552.0,
+   "area_rank": 57,
+   "population": 789730,
+   "population_rank": 32,
+   "density": 222.3,
+   "density_rank": 14,
+   "jp": {
+    "text": "日本の鳥取県とほぼ同じ広さ",
+    "ref": "鳥取県",
+    "ref_area": 3507.0
+   }
+  },
+  "TH-22": {
+   "name_ja": "チャンタブリー",
+   "area_km2": 6338.0,
+   "area_rank": 34,
+   "population": 535563,
+   "population_rank": 48,
+   "density": 84.5,
+   "density_rank": 56,
+   "jp": {
+    "text": "日本の大分県とほぼ同じ広さ",
+    "ref": "大分県",
+    "ref_area": 6339.91
+   }
+  },
+  "TH-23": {
+   "name_ja": "トラート",
+   "area_km2": 2819.0,
+   "area_rank": 62,
+   "population": 225591,
+   "population_rank": 74,
+   "density": 80.0,
+   "density_rank": 61,
+   "jp": {
+    "text": "日本の佐賀県の約1.2倍の広さ",
+    "ref": "佐賀県",
+    "ref_area": 2440.64
+   }
+  },
+  "TH-24": {
+   "name_ja": "チャチューンサオ",
+   "area_km2": 5351.0,
+   "area_rank": 40,
+   "population": 733400,
+   "population_rank": 34,
+   "density": 137.1,
+   "density_rank": 30,
+   "jp": {
+    "text": "日本の愛知県とほぼ同じ広さ",
+    "ref": "愛知県",
+    "ref_area": 5173.26
+   }
+  },
+  "TH-25": {
+   "name_ja": "プラーチーンブリー",
+   "area_km2": 4762.362,
+   "area_rank": 44,
+   "population": 501954,
+   "population_rank": 55,
+   "density": 105.4,
+   "density_rank": 47,
+   "jp": {
+    "text": "日本の和歌山県とほぼ同じ広さ",
+    "ref": "和歌山県",
+    "ref_area": 4724.65
+   }
+  },
+  "TH-26": {
+   "name_ja": "ナコーンナーヨック",
+   "area_km2": 2122.0,
+   "area_rank": 67,
+   "population": 259683,
+   "population_rank": 73,
+   "density": 122.4,
+   "density_rank": 40,
+   "jp": {
+    "text": "日本の東京都とほぼ同じ広さ",
+    "ref": "東京都",
+    "ref_area": 2199.94
+   }
+  },
+  "TH-27": {
+   "name_ja": "サケーオ",
+   "area_km2": 7195.138,
+   "area_rank": 27,
+   "population": 560847,
+   "population_rank": 45,
+   "density": 77.9,
+   "density_rank": 62,
+   "jp": {
+    "text": "日本の岡山県とほぼ同じ広さ",
+    "ref": "岡山県",
+    "ref_area": 7114.44
+   }
+  },
+  "TH-30": {
+   "name_ja": "ナコーンラーチャシーマー",
+   "area_km2": 20493.964,
+   "area_rank": 1,
+   "population": 2613432,
+   "population_rank": 2,
+   "density": 127.5,
+   "density_rank": 36,
+   "jp": {
+    "text": "日本の岩手県の約1.3倍の広さ",
+    "ref": "岩手県",
+    "ref_area": 15273.78
+   }
+  },
+  "TH-31": {
+   "name_ja": "ブリーラム",
+   "area_km2": 10322.885,
+   "area_rank": 17,
+   "population": 1560279,
+   "population_rank": 7,
+   "density": 151.1,
+   "density_rank": 28,
+   "jp": {
+    "text": "日本の岐阜県とほぼ同じ広さ",
+    "ref": "岐阜県",
+    "ref_area": 10621.29
+   }
+  },
+  "TH-32": {
+   "name_ja": "スリン",
+   "area_km2": 8124.056,
+   "area_rank": 24,
+   "population": 1354477,
+   "population_rank": 13,
+   "density": 166.7,
+   "density_rank": 20,
+   "jp": {
+    "text": "日本の兵庫県とほぼ同じ広さ",
+    "ref": "兵庫県",
+    "ref_area": 8400.83
+   }
+  },
+  "TH-33": {
+   "name_ja": "シーサケート",
+   "area_km2": 8839.976,
+   "area_rank": 21,
+   "population": 1436741,
+   "population_rank": 10,
+   "density": 162.5,
+   "density_rank": 22,
+   "jp": {
+    "text": "日本の鹿児島県とほぼ同じ広さ",
+    "ref": "鹿児島県",
+    "ref_area": 9185.91
+   }
+  },
+  "TH-34": {
+   "name_ja": "ウボンラーチャターニー",
+   "area_km2": 15744.85,
+   "area_rank": 5,
+   "population": 1865501,
+   "population_rank": 3,
+   "density": 118.5,
+   "density_rank": 41,
+   "jp": {
+    "text": "日本の岩手県とほぼ同じ広さ",
+    "ref": "岩手県",
+    "ref_area": 15273.78
+   }
+  },
+  "TH-35": {
+   "name_ja": "ヤソートーン",
+   "area_km2": 4161.664,
+   "area_rank": 54,
+   "population": 522819,
+   "population_rank": 49,
+   "density": 125.6,
+   "density_rank": 38,
+   "jp": {
+    "text": "日本の徳島県とほぼ同じ広さ",
+    "ref": "徳島県",
+    "ref_area": 4146.81
+   }
+  },
+  "TH-36": {
+   "name_ja": "チャイヤプーム",
+   "area_km2": 12778.287,
+   "area_rank": 7,
+   "population": 1100647,
+   "population_rank": 19,
+   "density": 86.1,
+   "density_rank": 55,
+   "jp": {
+    "text": "日本の新潟県とほぼ同じ広さ",
+    "ref": "新潟県",
+    "ref_area": 12583.8
+   }
+  },
+  "TH-37": {
+   "name_ja": "アムナートチャルーン",
+   "area_km2": 3161.248,
+   "area_rank": 60,
+   "population": 370677,
+   "population_rank": 65,
+   "density": 117.3,
+   "density_rank": 43,
+   "jp": {
+    "text": "日本の鳥取県とほぼ同じ広さ",
+    "ref": "鳥取県",
+    "ref_area": 3507.0
+   }
+  },
+  "TH-38": {
+   "name_ja": "ブンカーン",
+   "area_km2": 4305.746,
+   "area_rank": 52,
+   "population": 417907,
+   "population_rank": 62,
+   "density": 97.1,
+   "density_rank": 50,
+   "jp": {
+    "text": "日本の富山県とほぼ同じ広さ",
+    "ref": "富山県",
+    "ref_area": 4247.48
+   }
+  },
+  "TH-39": {
+   "name_ja": "ノーンブアランプー",
+   "area_km2": 3859.086,
+   "area_rank": 55,
+   "population": 502088,
+   "population_rank": 54,
+   "density": 130.1,
+   "density_rank": 33,
+   "jp": {
+    "text": "日本の埼玉県とほぼ同じ広さ",
+    "ref": "埼玉県",
+    "ref_area": 3797.75
+   }
+  },
+  "TH-40": {
+   "name_ja": "コーンケーン",
+   "area_km2": 10885.991,
+   "area_rank": 15,
+   "population": 1765967,
+   "population_rank": 5,
+   "density": 162.2,
+   "density_rank": 23,
+   "jp": {
+    "text": "日本の岐阜県とほぼ同じ広さ",
+    "ref": "岐阜県",
+    "ref_area": 10621.29
+   }
+  },
+  "TH-41": {
+   "name_ja": "ウドーンターニー",
+   "area_km2": 11730.302,
+   "area_rank": 11,
+   "population": 1546737,
+   "population_rank": 8,
+   "density": 131.9,
+   "density_rank": 31,
+   "jp": {
+    "text": "日本の秋田県とほぼ同じ広さ",
+    "ref": "秋田県",
+    "ref_area": 11637.92
+   }
+  },
+  "TH-42": {
+   "name_ja": "ルーイ",
+   "area_km2": 11424.612,
+   "area_rank": 14,
+   "population": 629377,
+   "population_rank": 42,
+   "density": 55.1,
+   "density_rank": 72,
+   "jp": {
+    "text": "日本の秋田県とほぼ同じ広さ",
+    "ref": "秋田県",
+    "ref_area": 11637.92
+   }
+  },
+  "TH-43": {
+   "name_ja": "ノーンカーイ",
+   "area_km2": 3026.534,
+   "area_rank": 61,
+   "population": 510189,
+   "population_rank": 52,
+   "density": 168.6,
+   "density_rank": 19,
+   "jp": {
+    "text": "日本の鳥取県の約9割の広さ",
+    "ref": "鳥取県",
+    "ref_area": 3507.0
+   }
+  },
+  "TH-44": {
+   "name_ja": "マハーサーラカーム",
+   "area_km2": 5291.683,
+   "area_rank": 41,
+   "population": 924124,
+   "population_rank": 25,
+   "density": 174.6,
+   "density_rank": 18,
+   "jp": {
+    "text": "日本の愛知県とほぼ同じ広さ",
+    "ref": "愛知県",
+    "ref_area": 5173.26
+   }
+  },
+  "TH-45": {
+   "name_ja": "ローイエット",
+   "area_km2": 8299.449,
+   "area_rank": 23,
+   "population": 1269448,
+   "population_rank": 16,
+   "density": 153.0,
+   "density_rank": 25,
+   "jp": {
+    "text": "日本の兵庫県とほぼ同じ広さ",
+    "ref": "兵庫県",
+    "ref_area": 8400.83
+   }
+  },
+  "TH-46": {
+   "name_ja": "カーラシン",
+   "area_km2": 6946.746,
+   "area_rank": 28,
+   "population": 957421,
+   "population_rank": 22,
+   "density": 137.8,
+   "density_rank": 29,
+   "jp": {
+    "text": "日本の高知県とほぼ同じ広さ",
+    "ref": "高知県",
+    "ref_area": 7102.28
+   }
+  },
+  "TH-47": {
+   "name_ja": "サコンナコーン",
+   "area_km2": 9605.764,
+   "area_rank": 19,
+   "population": 1134091,
+   "population_rank": 18,
+   "density": 118.1,
+   "density_rank": 42,
+   "jp": {
+    "text": "日本の青森県とほぼ同じ広さ",
+    "ref": "青森県",
+    "ref_area": 9645.16
+   }
+  },
+  "TH-48": {
+   "name_ja": "ナコーンパノム",
+   "area_km2": 5512.668,
+   "area_rank": 38,
+   "population": 708265,
+   "population_rank": 36,
+   "density": 128.5,
+   "density_rank": 35,
+   "jp": {
+    "text": "日本の愛媛県とほぼ同じ広さ",
+    "ref": "愛媛県",
+    "ref_area": 5675.69
+   }
+  },
+  "TH-49": {
+   "name_ja": "ムクダーハーン",
+   "area_km2": 4339.83,
+   "area_rank": 51,
+   "population": 349618,
+   "population_rank": 66,
+   "density": 80.6,
+   "density_rank": 60,
+   "jp": {
+    "text": "日本の富山県とほぼ同じ広さ",
+    "ref": "富山県",
+    "ref_area": 4247.48
+   }
+  },
+  "TH-50": {
+   "name_ja": "チェンマイ",
+   "area_km2": 20107.057,
+   "area_rank": 2,
+   "population": 1798588,
+   "population_rank": 4,
+   "density": 89.5,
+   "density_rank": 51,
+   "jp": {
+    "text": "日本の岩手県の約1.3倍の広さ",
+    "ref": "岩手県",
+    "ref_area": 15273.78
+   }
+  },
+  "TH-51": {
+   "name_ja": "ラムプーン",
+   "area_km2": 4505.882,
+   "area_rank": 48,
+   "population": 394944,
+   "population_rank": 64,
+   "density": 87.7,
+   "density_rank": 52,
+   "jp": {
+    "text": "日本の山梨県とほぼ同じ広さ",
+    "ref": "山梨県",
+    "ref_area": 4465.27
+   }
+  },
+  "TH-52": {
+   "name_ja": "ランパーン",
+   "area_km2": 12533.961,
+   "area_rank": 10,
+   "population": 697679,
+   "population_rank": 38,
+   "density": 55.7,
+   "density_rank": 70,
+   "jp": {
+    "text": "日本の新潟県とほぼ同じ広さ",
+    "ref": "新潟県",
+    "ref_area": 12583.8
+   }
+  },
+  "TH-53": {
+   "name_ja": "ウッタラディット",
+   "area_km2": 7838.592,
+   "area_rank": 25,
+   "population": 433275,
+   "population_rank": 60,
+   "density": 55.3,
+   "density_rank": 71,
+   "jp": {
+    "text": "日本の静岡県とほぼ同じ広さ",
+    "ref": "静岡県",
+    "ref_area": 7776.6
+   }
+  },
+  "TH-54": {
+   "name_ja": "プレー",
+   "area_km2": 6538.598,
+   "area_rank": 31,
+   "population": 417480,
+   "population_rank": 63,
+   "density": 63.8,
+   "density_rank": 67,
+   "jp": {
+    "text": "日本の栃木県とほぼ同じ広さ",
+    "ref": "栃木県",
+    "ref_area": 6408.09
+   }
+  },
+  "TH-55": {
+   "name_ja": "ナーン",
+   "area_km2": 11472.072,
+   "area_rank": 13,
+   "population": 468368,
+   "population_rank": 58,
+   "density": 40.8,
+   "density_rank": 76,
+   "jp": {
+    "text": "日本の秋田県とほぼ同じ広さ",
+    "ref": "秋田県",
+    "ref_area": 11637.92
+   }
+  },
+  "TH-56": {
+   "name_ja": "パヤオ",
+   "area_km2": 6355.06,
+   "area_rank": 33,
+   "population": 451964,
+   "population_rank": 59,
+   "density": 71.1,
+   "density_rank": 66,
+   "jp": {
+    "text": "日本の群馬県とほぼ同じ広さ",
+    "ref": "群馬県",
+    "ref_area": 6362.28
+   }
+  },
+  "TH-57": {
+   "name_ja": "チェンライ",
+   "area_km2": 11678.369,
+   "area_rank": 12,
+   "population": 1295922,
+   "population_rank": 15,
+   "density": 111.0,
+   "density_rank": 46,
+   "jp": {
+    "text": "日本の秋田県とほぼ同じ広さ",
+    "ref": "秋田県",
+    "ref_area": 11637.92
+   }
+  },
+  "TH-58": {
+   "name_ja": "メーホンソーン",
+   "area_km2": 12681.259,
+   "area_rank": 8,
+   "population": 288757,
+   "population_rank": 70,
+   "density": 22.8,
+   "density_rank": 77,
+   "jp": {
+    "text": "日本の新潟県とほぼ同じ広さ",
+    "ref": "新潟県",
+    "ref_area": 12583.8
+   }
+  },
+  "TH-60": {
+   "name_ja": "ナコーンサワン",
+   "area_km2": 9597.677,
+   "area_rank": 20,
+   "population": 1008362,
+   "population_rank": 21,
+   "density": 105.1,
+   "density_rank": 48,
+   "jp": {
+    "text": "日本の青森県とほぼ同じ広さ",
+    "ref": "青森県",
+    "ref_area": 9645.16
+   }
+  },
+  "TH-61": {
+   "name_ja": "ウタイターニー",
+   "area_km2": 6730.246,
+   "area_rank": 29,
+   "population": 318968,
+   "population_rank": 68,
+   "density": 47.4,
+   "density_rank": 73,
+   "jp": {
+    "text": "日本の島根県とほぼ同じ広さ",
+    "ref": "島根県",
+    "ref_area": 6707.75
+   }
+  },
+  "TH-62": {
+   "name_ja": "カムペーンペット",
+   "area_km2": 8607.49,
+   "area_rank": 22,
+   "population": 696972,
+   "population_rank": 39,
+   "density": 81.0,
+   "density_rank": 59,
+   "jp": {
+    "text": "日本の広島県とほぼ同じ広さ",
+    "ref": "広島県",
+    "ref_area": 8478.17
+   }
+  },
+  "TH-63": {
+   "name_ja": "ターク",
+   "area_km2": 16406.65,
+   "area_rank": 4,
+   "population": 704494,
+   "population_rank": 37,
+   "density": 42.9,
+   "density_rank": 75,
+   "jp": {
+    "text": "日本の岩手県とほぼ同じ広さ",
+    "ref": "岩手県",
+    "ref_area": 15273.78
+   }
+  },
+  "TH-64": {
+   "name_ja": "スコータイ",
+   "area_km2": 6596.092,
+   "area_rank": 30,
+   "population": 569262,
+   "population_rank": 44,
+   "density": 86.3,
+   "density_rank": 54,
+   "jp": {
+    "text": "日本の島根県とほぼ同じ広さ",
+    "ref": "島根県",
+    "ref_area": 6707.75
+   }
+  },
+  "TH-65": {
+   "name_ja": "ピッサヌローク",
+   "area_km2": 10815.854,
+   "area_rank": 16,
+   "population": 835480,
+   "population_rank": 28,
+   "density": 77.2,
+   "density_rank": 64,
+   "jp": {
+    "text": "日本の岐阜県とほぼ同じ広さ",
+    "ref": "岐阜県",
+    "ref_area": 10621.29
+   }
+  },
+  "TH-66": {
+   "name_ja": "ピチット",
+   "area_km2": 4531.013,
+   "area_rank": 46,
+   "population": 513150,
+   "population_rank": 51,
+   "density": 113.3,
+   "density_rank": 45,
+   "jp": {
+    "text": "日本の山梨県とほぼ同じ広さ",
+    "ref": "山梨県",
+    "ref_area": 4465.27
+   }
+  },
+  "TH-67": {
+   "name_ja": "ペッチャブーン",
+   "area_km2": 12668.416,
+   "area_rank": 9,
+   "population": 954417,
+   "population_rank": 23,
+   "density": 75.3,
+   "density_rank": 65,
+   "jp": {
+    "text": "日本の新潟県とほぼ同じ広さ",
+    "ref": "新潟県",
+    "ref_area": 12583.8
+   }
+  },
+  "TH-70": {
+   "name_ja": "ラーチャブリー",
+   "area_km2": 5196.462,
+   "area_rank": 42,
+   "population": 861879,
+   "population_rank": 27,
+   "density": 165.9,
+   "density_rank": 21,
+   "jp": {
+    "text": "日本の愛知県とほぼ同じ広さ",
+    "ref": "愛知県",
+    "ref_area": 5173.26
+   }
+  },
+  "TH-71": {
+   "name_ja": "カンチャナブリー",
+   "area_km2": 19483.148,
+   "area_rank": 3,
+   "population": 896673,
+   "population_rank": 26,
+   "density": 46.0,
+   "density_rank": 74,
+   "jp": {
+    "text": "日本の岩手県の約1.3倍の広さ",
+    "ref": "岩手県",
+    "ref_area": 15273.78
+   }
+  },
+  "TH-72": {
+   "name_ja": "スパンブリー",
+   "area_km2": 5358.008,
+   "area_rank": 39,
+   "population": 817849,
+   "population_rank": 31,
+   "density": 152.6,
+   "density_rank": 26,
+   "jp": {
+    "text": "日本の愛知県とほぼ同じ広さ",
+    "ref": "愛知県",
+    "ref_area": 5173.26
+   }
+  },
+  "TH-73": {
+   "name_ja": "ナコーンパトム",
+   "area_km2": 2168.327,
+   "area_rank": 66,
+   "population": 926318,
+   "population_rank": 24,
+   "density": 427.2,
+   "density_rank": 8,
+   "jp": {
+    "text": "日本の東京都とほぼ同じ広さ",
+    "ref": "東京都",
+    "ref_area": 2199.94
+   }
+  },
+  "TH-74": {
+   "name_ja": "サムットサーコーン",
+   "area_km2": 872.347,
+   "area_rank": 73,
+   "population": 587367,
+   "population_rank": 43,
+   "density": 673.3,
+   "density_rank": 6,
+   "jp": {
+    "text": "日本の盛岡市（岩手県）とほぼ同じ広さ",
+    "ref": "盛岡市（岩手県）",
+    "ref_area": 886.47
+   }
+  },
+  "TH-75": {
+   "name_ja": "サムットソンクラーム",
+   "area_km2": 416.707,
+   "area_rank": 77,
+   "population": 185281,
+   "population_rank": 77,
+   "density": 444.6,
+   "density_rank": 7,
+   "jp": {
+    "text": "日本の宇都宮市（栃木県）とほぼ同じ広さ",
+    "ref": "宇都宮市（栃木県）",
+    "ref_area": 416.85
+   }
+  },
+  "TH-76": {
+   "name_ja": "ペッチャブリー",
+   "area_km2": 6225.138,
+   "area_rank": 35,
+   "population": 484127,
+   "population_rank": 57,
+   "density": 77.8,
+   "density_rank": 63,
+   "jp": {
+    "text": "日本の山口県とほぼ同じ広さ",
+    "ref": "山口県",
+    "ref_area": 6112.89
+   }
+  },
+  "TH-77": {
+   "name_ja": "プラチュアップキーリーカン",
+   "area_km2": 6367.62,
+   "area_rank": 32,
+   "population": 551443,
+   "population_rank": 47,
+   "density": 86.6,
+   "density_rank": 53,
+   "jp": {
+    "text": "日本の群馬県とほぼ同じ広さ",
+    "ref": "群馬県",
+    "ref_area": 6362.28
+   }
+  },
+  "TH-80": {
+   "name_ja": "ナコーンシータンマラート",
+   "area_km2": 9942.502,
+   "area_rank": 18,
+   "population": 1530435,
+   "population_rank": 9,
+   "density": 153.9,
+   "density_rank": 24,
+   "jp": {
+    "text": "日本の青森県とほぼ同じ広さ",
+    "ref": "青森県",
+    "ref_area": 9645.16
+   }
+  },
+  "TH-81": {
+   "name_ja": "クラビー",
+   "area_km2": 4708.512,
+   "area_rank": 45,
+   "population": 484796,
+   "population_rank": 56,
+   "density": 103.0,
+   "density_rank": 49,
+   "jp": {
+    "text": "日本の和歌山県とほぼ同じ広さ",
+    "ref": "和歌山県",
+    "ref_area": 4724.65
+   }
+  },
+  "TH-82": {
+   "name_ja": "パンガー",
+   "area_km2": 4170.895,
+   "area_rank": 53,
+   "population": 265653,
+   "population_rank": 72,
+   "density": 63.7,
+   "density_rank": 68,
+   "jp": {
+    "text": "日本の福井県とほぼ同じ広さ",
+    "ref": "福井県",
+    "ref_area": 4190.56
+   }
+  },
+  "TH-83": {
+   "name_ja": "プーケット",
+   "area_km2": 543.034,
+   "area_rank": 76,
+   "population": 432464,
+   "population_rank": 61,
+   "density": 796.4,
+   "density_rank": 5,
+   "jp": {
+    "text": "日本の鹿児島市（鹿児島県）とほぼ同じ広さ",
+    "ref": "鹿児島市（鹿児島県）",
+    "ref_area": 547.77
+   }
+  },
+  "TH-84": {
+   "name_ja": "スラートターニー",
+   "area_km2": 12891.469,
+   "area_rank": 6,
+   "population": 1075977,
+   "population_rank": 20,
+   "density": 83.5,
+   "density_rank": 58,
+   "jp": {
+    "text": "日本の新潟県とほぼ同じ広さ",
+    "ref": "新潟県",
+    "ref_area": 12583.8
+   }
+  },
+  "TH-85": {
+   "name_ja": "ラノーン",
+   "area_km2": 3298.045,
+   "area_rank": 59,
+   "population": 192487,
+   "population_rank": 76,
+   "density": 58.4,
+   "density_rank": 69,
+   "jp": {
+    "text": "日本の鳥取県とほぼ同じ広さ",
+    "ref": "鳥取県",
+    "ref_area": 3507.0
+   }
+  },
+  "TH-86": {
+   "name_ja": "チュンポーン",
+   "area_km2": 6009.008,
+   "area_rank": 37,
+   "population": 506856,
+   "population_rank": 53,
+   "density": 84.3,
+   "density_rank": 57,
+   "jp": {
+    "text": "日本の茨城県とほぼ同じ広さ",
+    "ref": "茨城県",
+    "ref_area": 6098.22
+   }
+  },
+  "TH-90": {
+   "name_ja": "ソンクラー",
+   "area_km2": 7393.889,
+   "area_rank": 26,
+   "population": 1429125,
+   "population_rank": 11,
+   "density": 193.3,
+   "density_rank": 15,
+   "jp": {
+    "text": "日本の熊本県とほぼ同じ広さ",
+    "ref": "熊本県",
+    "ref_area": 7409.13
+   }
+  },
+  "TH-91": {
+   "name_ja": "サトゥーン",
+   "area_km2": 2478.977,
+   "area_rank": 64,
+   "population": 324560,
+   "population_rank": 67,
+   "density": 130.9,
+   "density_rank": 32,
+   "jp": {
+    "text": "日本の佐賀県とほぼ同じ広さ",
+    "ref": "佐賀県",
+    "ref_area": 2440.64
+   }
+  },
+  "TH-92": {
+   "name_ja": "トラン",
+   "area_km2": 4917.519,
+   "area_rank": 43,
+   "population": 633416,
+   "population_rank": 41,
+   "density": 128.8,
+   "density_rank": 34,
+   "jp": {
+    "text": "日本の福岡県とほぼ同じ広さ",
+    "ref": "福岡県",
+    "ref_area": 4987.24
+   }
+  },
+  "TH-93": {
+   "name_ja": "パッタルン",
+   "area_km2": 3424.473,
+   "area_rank": 58,
+   "population": 518066,
+   "population_rank": 50,
+   "density": 151.3,
+   "density_rank": 27,
+   "jp": {
+    "text": "日本の鳥取県とほぼ同じ広さ",
+    "ref": "鳥取県",
+    "ref_area": 3507.0
+   }
+  },
+  "TH-94": {
+   "name_ja": "パッタニー",
+   "area_km2": 1940.356,
+   "area_rank": 68,
+   "population": 744971,
+   "population_rank": 33,
+   "density": 383.9,
+   "density_rank": 9,
+   "jp": {
+    "text": "日本の大阪府とほぼ同じ広さ",
+    "ref": "大阪府",
+    "ref_area": 1905.26
+   }
+  },
+  "TH-95": {
+   "name_ja": "ヤラー",
+   "area_km2": 4521.078,
+   "area_rank": 47,
+   "population": 556087,
+   "population_rank": 46,
+   "density": 123.0,
+   "density_rank": 39,
+   "jp": {
+    "text": "日本の山梨県とほぼ同じ広さ",
+    "ref": "山梨県",
+    "ref_area": 4465.27
+   }
+  },
+  "TH-96": {
+   "name_ja": "ナラーティワート",
+   "area_km2": 4475.43,
+   "area_rank": 49,
+   "population": 828346,
+   "population_rank": 29,
+   "density": 185.1,
+   "density_rank": 16,
+   "jp": {
+    "text": "日本の山梨県とほぼ同じ広さ",
+    "ref": "山梨県",
+    "ref_area": 4465.27
+   }
+  }
+ }
+}

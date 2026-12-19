@@ -46,6 +46,15 @@ python3 tools/build_guide.py  tools/master/takatobi_guide_master.xlsx   # Excel 
 - 県ごとの観測所は `tools/make_climate_data.py` の表で決めている（県内に観測所があれば県都にいちばん近いもの、無ければ県都にいちばん近いもの）。県都から15kmを超える場合はページに距離を出す
 - 平年値は10年ごとにしか変わらないので、普段は作り直さなくてよい。新しい地域を公開する時は、その地域の県と観測所の対応が妥当かだけ確認する
 
+## 面積・人口データ（県ページの「基本データ」）
+- `tools/stats/thailand_province_stats.json` を使って、面積・人口・人口密度（77都県中の順位つき）と「日本の◯◯県とほぼ同じ広さ」を出す
+- 元データは `tools/stats/raw/` に公式ファイルを加工せずに置いている
+  - `T_1.23_2026.csv`：タイ国家統計局 Statistical Yearbook Thailand 2026 表1.23（県別の面積、2025年12月31日時点）
+  - `T_1.5_2026.csv`：同 表1.5（県別の住民登録人口、2025年）
+  - `R8_10_mencho.csv`：国土地理院「全国都道府県市区町村別面積調」（令和8年10月1日時点の列を使う）
+- 新しい統計年鑑や面積調が出たら、raw のファイルを差し替えて `python3 tools/make_stats_data.py` → `build_guide.py` の順に実行する（ファイル名や使う列が変わったら make_stats_data.py の先頭の設定を直す）
+- 日本との比べ方：いちばん近い都道府県と±10%以内なら「◯◯県とほぼ同じ」、だめなら県庁所在地・政令指定都市・東京23区と±10%以内なら「◯◯市とほぼ同じ」、どちらでもなければ近い都道府県の何倍か
+
 ## 写真の配信元を変える時
 `tools/build_guide.py` の `IMAGE_BASE` を変えるだけ（例：Cloudflare R2 のURL）。
 検索エンジンに載せる時は `NOINDEX = False` にして再生成。

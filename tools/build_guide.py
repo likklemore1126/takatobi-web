@@ -526,6 +526,27 @@ def svg_region_map(M, provs, region):
 # ===== 気候（月別の平均気温・降水量） ==============================
 # データは tools/make_climate_data.py で作る（WMO気候平年値 1991〜2020年＝タイ気象局の公式値）
 CLIMATE_JSON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "climate", "thailand_climate_normals.json")
+# 面積・人口のデータは tools/make_stats_data.py で作る（タイ国家統計局の統計年鑑2026・国土地理院の面積調）
+STATS_JSON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "stats", "thailand_province_stats.json")
+
+
+def stats_html(p, ST):
+    """県ページの「基本データ」：面積・人口・人口密度（全77都県中の順位、日本との広さ比べ）。"""
+    d = ST["provinces"].get(p["id"])
+    if not d:
+        raise SystemExit(f"{p['id']}（{p['name_ja']}）の面積・人口データがありません。tools/make_stats_data.py を確認してください")
+    n, src = ST["count"], ST["sources"]
+    man = d["population"] / 10000
+    tiles = [
+        ("面積", f'{d["area_km2"]:,.0f}<small>km²</small>', f'{n}都県中{d["area_rank"]}位<br>{E(d["jp"]["text"])}'),
+        ("人口", f'{man:,.1f}<small>万人</small>', f'{d["population"]:,}人<br>{n}都県中{d["population_rank"]}位'),
+        ("人口密度", f'{d["density"]:,.0f}<small>人/km²</small>', f'{n}都県中{d["density_rank"]}位'),
+    ]
+    cells = "".join(f'<div class="g-stat"><p class="g-stat-k">{k}</p><p class="g-stat-v">{v}</p><p class="g-stat-s">{s}</p></div>' for k, v, s in tiles)
+    a, pp, jp = src["area"], src["population"], src["japan"]
+    return (f'<section class="g-sec"><h2 class="g-h2">基本データ</h2><div class="g-stats">{cells}</div>'
+            f'<p class="g-stat-src">面積：{E(a["as_of"])}／人口：{E(pp["as_of"])}。出典：<a href="{E(a["url"])}" target="_blank" rel="noopener">{E(a["publisher"])}「Statistical Yearbook Thailand 2026」</a>（表1.23・表1.5）。'
+            f'人口密度は人口÷面積。日本の面積は<a href="{E(jp["url"])}" target="_blank" rel="noopener">{E(jp["publisher"])}「{E(jp["title"])}」</a>（{E(jp["as_of"])}）。</p></section>')
 # 「おすすめ時期」のうち、どの県にも同じことを書いている定型文。気候グラフで置き換えるため表示しない
 GENERIC_SEASON = re.compile(r"^訪問時期は目的地.*出発前に最新の天候・施設情報を確認してください。$")
 DRY_MM = 60          # 月の降水量がこれ未満なら「雨が少ない月」（熱帯の乾季の目安とされる値）
@@ -629,6 +650,7 @@ def build_pages(data, site, footer_html):
     PV = {p["id"]: p for p in provs}
     M = json.load(open(MAP_JSON, encoding="utf-8"))
     C = json.load(open(CLIMATE_JSON, encoding="utf-8"))
+    ST = json.load(open(STATS_JSON, encoding="utf-8"))
     region_names = [r["name"] for r in data["regions"]]
     for r in region_names:
         if r not in REGION_INFO or r not in M["regions"]:
@@ -752,6 +774,7 @@ def build_pages(data, site, footer_html):
 <div class="g-wrap">
 <section class="g-sec"><h2 class="g-h2">観光スポット</h2><div class="g-scards">{"".join(cards)}</div></section>
 <section class="g-sec"><h2 class="g-h2">{E(p["name_ja"])}を知る</h2><div class="g-infos">{info_html}</div></section>
+{stats_html(p, ST)}
 {climate_html(p, C, PV)}
 {acc_html}{stay_html}{rel_html}
 <section class="g-sec g-srcs"><h2 class="g-h3">情報源</h2><ul class="g-list g-small">{src_list(p["source_ids"] + [i for a in p["access"] for i in a["source_ids"] if i not in p["source_ids"]], S)}</ul>
