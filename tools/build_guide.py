@@ -44,7 +44,9 @@ SHEETS = {
     "master": "01_77県マスター", "regions": "02_地域区分", "intro": "03_県別紹介",
     "spots": "04_観光スポット", "access": "05_アクセス", "stay": "06_宿泊・予約導線",
     "sources": "07_情報源台帳", "content": "08_公開・制作管理", "photos": "10_写真素材台帳",
+    "events": "13_イベント", "booking": "14_予約リンク",
 }
+OPTIONAL_SHEETS = {"events", "booking"}   # 無くても動くシート
 
 # ===== Excel 読み込み ===========================================
 def s(v):
@@ -117,7 +119,7 @@ def license_short(v):
 # ===== データ整形（→ JSON） =====================================
 def build_data(xlsx, site):
     wb = openpyxl.load_workbook(xlsx, data_only=True)
-    T = {k: read_sheet(wb, v) for k, v in SHEETS.items()}
+    T = {k: (read_sheet(wb, v) if v in wb.sheetnames or k not in OPTIONAL_SHEETS else []) for k, v in SHEETS.items()}
     warnings = []
 
     sources = {r["ソースID"]: {"id": r["ソースID"], "publisher": r["発行元"], "title": r["資料名"],
@@ -222,8 +224,9 @@ def build_data(xlsx, site):
     regions = [{"name": r["地域区分"], "units": r["想定単位数"]} for r in T["regions"]
                if r["地域区分"] != "合計" and re.match(r"^\d+$", r["想定単位数"] or "")]
 
+    booking, events = build_events(T, provinces, sources, {x["id"] for x in spots}, warnings)
     data = {"provinces": provinces, "spots": spots, "photos": photos,
-            "sources": list(sources.values()), "regions": regions}
+            "sources": list(sources.values()), "regions": regions, "events": events, "booking": booking}
     return data, warnings
 
 # ===== HTML 部品 ================================================
@@ -237,7 +240,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          'family=Kanit:wght@400&amp;family=Shippori+Mincho:wght@600;800&amp;'
          'family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap" rel="stylesheet">')
 
-MENU = [("/#apps", "アプリ"), ("/#books", "Kindle本"), ("/#photos", "タイの写真"), ("/#about", "TakaTobiとは"),
+MENU = [("/thailand/events/", "タイのイベントカレンダー"), ("/#apps", "アプリ"), ("/#books", "Kindle本"), ("/#photos", "タイの写真"), ("/#about", "TakaTobiとは"),
         ("https://kankoutaishi.hatenablog.com/", "旅ブログ「勝手に観光大使w」"),
         ("https://www.instagram.com/likklemore_taka/", "Instagram"),
         ("https://www.threads.com/@takatobi_thailand", "Threads")]
@@ -314,6 +317,7 @@ document.querySelectorAll('.g-pbtn[data-pid]').forEach(function(b){{
   b.addEventListener('focus',on);b.addEventListener('blur',off);
 }});
 </script>
+<script>{EVENTS_JS}{EVENTS_PAGE_JS}{PROV_EVENTS_JS}</script>
 </body>
 </html>
 '''
@@ -637,6 +641,354 @@ def climate_html(p, C, PV):
             f'<p class="g-clim-src">観測地点：{where}<br>1991〜2020年の平年値（<a href="https://www.tmd.go.th/" target="_blank" rel="noopener">タイ気象局</a>が世界気象機関（WMO）に提出した公式値）。年によって大きく変わるため、目安としてご覧ください。</p>'
             f'</div></div></section>')
 
+# ===== イベント・予約リンク ==========================================
+# 13_イベント：1行1イベント。終わったイベントは、見る人の日付（タイ時間）に合わせてJSで隠す（作り直し不要）
+# 14_予約リンク：県ごとのホテル・ツアー・移動の予約先（アフィリエイト）。表示＝「表示」の行だけ使う
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+WD = "月火水木金土日"
+KIND_ORDER = {"ホテル": 0, "ツアー": 1, "移動": 2}
+
+def build_events(T, provinces, sources, spot_ids, warnings):
+    PVID = {p["id"]: p for p in provinces}
+    booking, seen = [], set()
+    for r in T["booking"]:
+        if r.get("表示") != "表示" or not r.get("URL", "").startswith("http"):
+            continue
+        pid = r.get("県ID（空欄は全国）", "")
+        if pid and pid not in PVID:
+            warnings.append(f"予約リンク: 県ID {pid} が77県マスターにありません"); continue
+        key = (pid, r["サービス"], r["表示名"])
+        if key in seen:      # 同じ県・同じサービス・同じ名前は1つだけ
+            continue
+        seen.add(key)
+        booking.append({"province_id": pid, "kind": r["種別"], "service": r["サービス"], "name": r["表示名"],
+                        "url": r["URL"], "ad": r.get("広告（アフィリエイト）") == "はい"})
+    events = []
+    for r in T["events"]:
+        if r.get("公開") != "公開":
+            continue
+        eid = r["イベントID"]
+        st, en = r["開始日"][:10], (r["終了日"] or r["開始日"])[:10]
+        if not (DATE_RE.match(st) and DATE_RE.match(en)) or en < st:
+            warnings.append(f"非公開: {eid}（開始日・終了日を YYYY-MM-DD で、終了日≧開始日に）"); continue
+        pv = r["県ID（全国は「全国」）"]
+        pids = [] if pv in ("", "全国") else split_ids(pv)
+        bad = [x for x in pids if x not in PVID]
+        if bad:
+            warnings.append(f"非公開: {eid}（県ID {bad} が77県マスターにありません）"); continue
+        srcs = split_ids(r["情報源ID"])
+        for x in srcs:
+            if x not in sources:
+                warnings.append(f"{eid}: 情報源ID {x} が07_情報源台帳にありません")
+        sps = [x for x in split_ids(r["関連スポットID"]) if x in spot_ids]
+        events.append({
+            "id": eid, "name_ja": r["イベント名（日本語）"], "name_official": r["正式名称（英語/タイ語）"],
+            "province_ids": pids, "place": r["開催地（表示）"], "venue": r["会場"], "start": st, "end": en,
+            "date_label": r["日程の表示（任意）"], "certainty": r["日程の確度"] or "確定", "type": r["種別"],
+            "summary": r["概要（確認事実）"], "tips": r["旅のヒント（編集）"], "spot_ids": sps,
+            "official_url": r["公式URL"] if r["公式URL"].startswith("http") else "",
+            "source_ids": srcs, "checked": r["確認日"],
+        })
+    events.sort(key=lambda e: (e["start"], e["end"], e["id"]))
+    return booking, events
+
+def jdate(d, year=True):
+    t = datetime.date.fromisoformat(d)
+    return (f"{t.year}年" if year else "") + f"{t.month}月{t.day}日（{WD[t.weekday()]}）"
+
+def date_range(e):
+    a, b = datetime.date.fromisoformat(e["start"]), datetime.date.fromisoformat(e["end"])
+    if a == b:
+        return jdate(e["start"])
+    if a.year != b.year:
+        return f'{jdate(e["start"])}〜{jdate(e["end"])}'
+    if a.month != b.month:
+        return f'{jdate(e["start"])}〜{jdate(e["end"], year=False)}'
+    return f'{jdate(e["start"])}〜{b.day}日（{WD[b.weekday()]}）'
+
+def ev_when(e):
+    """見出しの日付。日程未発表（例年）は「1月第3週末（例年）」のような表示を優先"""
+    if e["certainty"] == "例年" and e["date_label"]:
+        return E(e["date_label"])
+    w = E(date_range(e))
+    if e["date_label"]:
+        w += f'<small>{E(e["date_label"])}</small>'
+    return w
+
+def cert_note(e):
+    if e["certainty"] == "例年":
+        return '<span class="ev-cert">日程未発表・例年の時期</span>'
+    if e["certainty"] != "確定":
+        return f'<span class="ev-cert">{E(e["certainty"])}</span>'
+    return ""
+
+def book_buttons(rows, cls="g-bk"):
+    """予約ボタン。広告（アフィリエイト）には rel=sponsored"""
+    out = []
+    for b in rows:
+        rel = "sponsored noopener" if b["ad"] else "noopener"
+        out.append(f'<a class="{cls} {cls}-{slugify(b["service"])}" href="{E(b["url"])}" target="_blank" rel="{rel}">'
+                   f'<b>{E(b["service"])}</b><span>{E(b["name"])}</span></a>')
+    return "".join(out)
+
+AD_NOTE = '<p class="g-note">予約サイトへのリンクの一部は広告（アフィリエイトリンク）です。リンク先で予約されると、TakaTobiに紹介料が支払われることがあります。料金や条件は予約サイトでご確認ください。</p>'
+
+def interleave(rows):
+    """サービスが偏らないよう、サービスごとに1件ずつ交互に並べる（Klook→GetYourGuide→Klook…）"""
+    by = {}
+    for b in rows:
+        by.setdefault(b["service"], []).append(b)
+    out, qs = [], list(by.values())
+    while any(qs):
+        for q in qs:
+            if q: out.append(q.pop(0))
+    return out
+
+def booking_html(p, booking):
+    """県ページの「ホテル・ツアー・移動の予約」"""
+    mine = [b for b in booking if b["province_id"] == p["id"]]
+    if not mine:
+        return ""
+    hotels = [b for b in mine if b["kind"] == "ホテル"]
+    tours = interleave([b for b in mine if b["kind"] == "ツアー"])
+    moves = [b for b in mine if b["kind"] == "移動"] + [b for b in booking if not b["province_id"] and b["kind"] == "移動"]
+    parts = []
+    if hotels:
+        parts.append(f'<div class="g-bkg"><h3>ホテルを探す</h3><div class="g-bks">{book_buttons(hotels)}</div></div>')
+    if tours:
+        first, rest = tours[:6], tours[6:]
+        more = (f'<details class="g-bkmore"><summary>ほかのツアー・体験（{len(rest)}件）</summary><div class="g-bks g-bks-1">{book_buttons(rest)}</div></details>'
+                if rest else "")
+        parts.append(f'<div class="g-bkg"><h3>ツアー・体験</h3><div class="g-bks g-bks-1">{book_buttons(first)}</div>{more}</div>')
+    if moves:
+        parts.append(f'<div class="g-bkg"><h3>移動（バス・列車・フェリー）</h3><div class="g-bks">{book_buttons(moves)}</div></div>')
+    return (f'<section class="g-sec" id="booking"><h2 class="g-h2">ホテル・ツアー・移動の予約<span class="g-adlbl">広告を含みます</span></h2>'
+            + "".join(parts) + AD_NOTE + '</section>')
+
+def ev_card(e, PV, booking, S, events_url):
+    regions = sorted({PV[x]["region"] for x in e["province_ids"]})
+    guides = []
+    for x in e["province_ids"]:
+        p = PV[x]
+        if p["has_page"]:
+            guides.append(f'<a class="ev-guide" href="/{GUIDE_ROOT}/{p["slug"]}/">{E(p["name_ja"])}の観光ガイド ›</a>')
+        else:
+            guides.append(f'<span class="ev-guide is-off">{E(p["name_ja"])}の観光ガイド（準備中）</span>')
+    off = f'<a class="ev-off-l" href="{E(e["official_url"])}" target="_blank" rel="noopener">公式・詳しい情報 ↗</a>' if e["official_url"] else ""
+    bk = []
+    for x in e["province_ids"]:
+        mine = [b for b in booking if b["province_id"] == x]
+        hotels = [b for b in mine if b["kind"] == "ホテル"][:4]
+        moves = [b for b in mine if b["kind"] == "移動"][:2]
+        tours = interleave([b for b in mine if b["kind"] == "ツアー"])
+        if not (hotels or moves or tours):
+            continue
+        p = PV[x]
+        tour_link = ""
+        if tours:
+            if p["has_page"]:
+                tour_link = f'<a class="ev-tours" href="/{GUIDE_ROOT}/{p["slug"]}/#booking">{E(p["name_ja"])}のツアー・体験（{len(tours)}件）›</a>'
+            else:
+                hotels = hotels + tours[:2]
+        bk.append(f'<div class="ev-bk"><p class="ev-bk-h">{E(p["name_ja"])}の宿・ツアー・移動<span class="g-adlbl">広告</span></p>'
+                  f'<div class="g-bks">{book_buttons(hotels + moves)}</div>{tour_link}</div>')
+    srcs = ", ".join(f'<a href="{E(S[i]["url"])}" target="_blank" rel="noopener">{E(S[i]["publisher"])}</a>' for i in e["source_ids"] if i in S and S[i]["url"])
+    venue = "・".join(v for v in (e["place"], e["venue"]) if v)
+    return f'''<article class="ev-card" id="{e["id"].lower()}" data-start="{e["start"]}" data-end="{e["end"]}" data-est="{1 if e["certainty"] == "例年" else 0}" data-pids="{" ".join(e["province_ids"])}" data-regions="{E(" ".join(r.replace("（イサーン）", "") for r in regions) or "全国")}">
+<p class="ev-date"><span class="ev-when">{ev_when(e)}</span><span class="ev-badge" hidden></span>{cert_note(e)}</p>
+<h3 class="ev-name">{E(e["name_ja"])}</h3>
+<p class="ev-offn">{E(e["name_official"])}</p>
+<p class="ev-place"><span class="g-tag">{E(e["type"])}</span>{E(venue)}</p>
+<p class="ev-sum">{nl(e["summary"])}</p>
+{f'<p class="ev-tip"><b>旅のヒント</b>{nl(e["tips"])}</p>' if e["tips"] else ""}
+<div class="ev-links">{"".join(guides)}{off}</div>
+{"".join(bk)}
+{f'<p class="ev-src">情報源：{srcs}（{E(e["checked"])}確認）</p>' if srcs else ""}
+</article>'''
+
+def svg_event_map(M, PV, events):
+    """イベントページの地図：イベントのある県を明るくし、県の中心に件数の丸を置く。丸を押すとその県で絞り込む"""
+    cnt = {}
+    for e in events:
+        for x in e["province_ids"]:
+            cnt.setdefault(x, []).append(e["id"].lower())
+    s = []
+    for pid, g in M["provinces"].items():
+        on = pid in cnt
+        s.append(f'<path class="mp-pv{" is-ev" if on else ""}" data-pid="{pid}" d="{g["d_lo"]}"/>')
+    for r in REGION_INFO:
+        if r in M["regions"]:
+            s.append(f'<path class="mp-rg" d="{M["regions"][r]["d"]}"/>')
+    for pid, ids in sorted(cnt.items(), key=lambda kv: -M["provinces"][kv[0]]["rep"][1]):
+        x, y = M["provinces"][pid]["rep"]
+        name = PV[pid]["name_ja"]
+        s.append(f'<g class="ev-mk" data-pid="{pid}" data-ids="{" ".join(ids)}" role="button" tabindex="0" aria-label="{E(name)}のイベントで絞り込む">'
+                 f'<title>{E(name)}</title><circle cx="{x}" cy="{y}" r="17"/><text x="{x}" y="{y + 6}">{len(ids)}</text></g>')
+    return (f'<svg class="mp mp-ev" viewBox="0 0 {M["vw"]} {M["vh"]}" role="img" aria-label="イベントの開催地の地図">'
+            + "".join(s) + "</svg>")
+
+EVENTS_JS = r"""
+(function(){
+  // タイ時間の今日（YYYY-MM-DD）
+  var today=new Date(Date.now()+7*3600e3).toISOString().slice(0,10);
+  function days(a,b){return Math.round((Date.parse(b)-Date.parse(a))/864e5);}
+  function md(d){return (+d.slice(5,7))+'/'+(+d.slice(8,10));}
+  window.tkEvBadge=function(c){
+    var st=c.getAttribute('data-start'),en=c.getAttribute('data-end'),est=c.getAttribute('data-est')==='1',b=c.querySelector('.ev-badge');
+    if(!b)return;
+    var t='',cls='';
+    if(st<=today){ if(est){t='例年この時期';cls='is-est';} else {t=(en===today?'今日まで':'開催中・'+md(en)+'まで');cls='is-now';} }
+    else { var n=days(today,st); if(est){return;} else {t=(n===1?'明日から':'あと'+n+'日');cls=n<=14?'is-soon':'';} }
+    b.textContent=t;b.className='ev-badge '+cls;b.hidden=false;
+  };
+  window.tkToday=today;
+})();
+"""
+
+EVENTS_PAGE_JS = r"""
+(function(){
+  var list=document.getElementById('evList');if(!list)return;
+  var today=window.tkToday,cards=[].slice.call(list.querySelectorAll('.ev-card'));
+  cards=cards.filter(function(c){if(c.getAttribute('data-end')<today){c.remove();return false;}return true;});
+  cards.forEach(window.tkEvBadge);
+  // 開催中 → 月ごと に並べ直す
+  var groups={},order=[];
+  cards.forEach(function(c){
+    var st=c.getAttribute('data-start'),k=st<=today?'now':st.slice(0,7);
+    if(!groups[k]){groups[k]=[];order.push(k);}groups[k].push(c);
+  });
+  order.sort(function(a,b){return a==='now'?-1:b==='now'?1:a<b?-1:1;});
+  if(groups.now)groups.now.sort(function(a,b){return a.getAttribute('data-end')<b.getAttribute('data-end')?-1:1;});   // 開催中は終わりが近い順
+  list.innerHTML='';
+  order.forEach(function(k){
+    var sec=document.createElement('section');sec.className='ev-grp';
+    var h=document.createElement('h2');h.className='ev-grp-h';
+    h.textContent=k==='now'?'開催中':(+k.slice(0,4))+'年'+(+k.slice(5,7))+'月';
+    sec.appendChild(h);groups[k].forEach(function(c){sec.appendChild(c);});list.appendChild(sec);
+  });
+  if(!cards.length)list.innerHTML='<p class="g-lead">これから開催のイベントは準備中です。</p>';
+  // 地図：終わったイベントだけの県は消す
+  var live={};cards.forEach(function(c){live[c.id]=1;});
+  document.querySelectorAll('.ev-mk').forEach(function(m){
+    var ids=m.getAttribute('data-ids').split(' ').filter(function(i){return live[i];});
+    if(!ids.length){m.remove();var pv=document.querySelector('.mp-ev .mp-pv[data-pid="'+m.getAttribute('data-pid')+'"]');pv&&pv.classList.remove('is-ev');return;}
+    m.querySelector('text').textContent=ids.length;
+  });
+  // 絞り込み（地域ボタン・地図の丸）
+  var chips=[].slice.call(document.querySelectorAll('.ev-chip')),info=document.getElementById('evFilter');
+  function apply(kind,val,label){
+    cards.forEach(function(c){
+      var ok=!val||(kind==='region'?(' '+c.getAttribute('data-regions')+' ').indexOf(' '+val+' ')>=0:(' '+c.getAttribute('data-pids')+' ').indexOf(' '+val+' ')>=0);
+      c.hidden=!ok;
+    });
+    list.querySelectorAll('.ev-grp').forEach(function(g){g.hidden=!g.querySelector('.ev-card:not([hidden])');});
+    chips.forEach(function(b){b.classList.toggle('is-on',kind==='region'?b.getAttribute('data-region')===(val||''):!val&&!b.getAttribute('data-region'));});
+    document.querySelectorAll('.ev-mk').forEach(function(m){m.classList.toggle('is-on',kind==='pid'&&m.getAttribute('data-pid')===val);});
+    if(info){info.hidden=kind!=='pid'||!val;if(kind==='pid'&&val)info.querySelector('span').textContent=label+'のイベント';}
+  }
+  chips.forEach(function(b){b.addEventListener('click',function(){apply('region',b.getAttribute('data-region'));});});
+  info&&info.querySelector('button').addEventListener('click',function(){apply('region','');});
+  document.querySelectorAll('.ev-mk').forEach(function(m){
+    function go(){apply('pid',m.getAttribute('data-pid'),m.querySelector('title').textContent);document.getElementById('evTop').scrollIntoView({behavior:'smooth'});}
+    m.addEventListener('click',go);
+    m.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});
+  });
+  // #ev-xxxx で来た時はそのイベントへ
+  if(location.hash){var t=document.getElementById(location.hash.slice(1));if(t){t.classList.add('is-hl');setTimeout(function(){t.scrollIntoView();},0);}}
+})();
+"""
+
+# 県ページの「この県のイベント」：終わったものはJSで隠し、1件も残らなければ見出しごと隠す
+PROV_EVENTS_JS = r"""
+(function(){
+  var sec=document.getElementById('pvEvents');if(!sec)return;
+  sec.querySelectorAll('.ev-mini').forEach(function(c){if(c.getAttribute('data-end')<window.tkToday)c.remove();else window.tkEvBadge(c);});
+  if(!sec.querySelector('.ev-mini'))sec.remove();
+})();
+"""
+
+def prov_events_html(p, events):
+    mine = [e for e in events if p["id"] in e["province_ids"]]
+    if not mine:
+        return ""
+    lis = "".join(f'<a class="ev-mini" href="/{GUIDE_ROOT}/events/#{e["id"].lower()}" data-start="{e["start"]}" data-end="{e["end"]}" data-est="{1 if e["certainty"] == "例年" else 0}">'
+                  f'<span class="ev-when">{ev_when(e)}</span><span class="ev-badge" hidden></span>'
+                  f'<b>{E(e["name_ja"])}</b><span class="ev-mini-p">{E(e["venue"] or e["place"])}</span></a>' for e in mine)
+    return (f'<section class="g-sec" id="pvEvents"><h2 class="g-h2">{E(p["name_ja"])}のイベント</h2><div class="ev-minis">{lis}</div>'
+            f'<p class="g-back"><a href="/{GUIDE_ROOT}/events/">タイのイベントカレンダーを見る ›</a></p></section>')
+
+# ----- TakaTobi トップ（/index.html）の「もうすぐ開催」 -----
+# トップは手書きのページなので、印の間だけを毎回作り直す（印が無ければ #apps の前に入れる）
+TOP_START = "<!-- TAKATOBI-EVENTS:START（tools/build_guide.py が自動で作る部分。ここは手で直さない） -->"
+TOP_END = "<!-- TAKATOBI-EVENTS:END -->"
+TOP_MAX = 12   # トップに埋め込む候補の数（終わったものはJSで隠すので多めに）
+
+def top_events_block(events, PV):
+    today = datetime.date.today().isoformat()
+    cand = [e for e in events if e["end"] >= today][:TOP_MAX]
+    cards = []
+    for e in cand:
+        place = e["place"] or "・".join(PV[x]["name_ja"] for x in e["province_ids"]) or "全国"
+        cards.append(f'<a class="te-card" href="/{GUIDE_ROOT}/events/#{e["id"].lower()}" data-start="{e["start"]}" data-end="{e["end"]}" data-est="{1 if e["certainty"] == "例年" else 0}" hidden>'
+                     f'<span class="ev-badge" hidden></span><span class="te-when">{ev_when(e)}</span>'
+                     f'<b class="te-name">{E(e["name_ja"])}</b><span class="te-place">{E(place)}</span></a>')
+    css = """<style>
+.te{max-width:820px;margin:0 auto;padding:56px 24px 8px;box-sizing:border-box}
+.te-lbl{margin:0 0 12px;font-size:13px;letter-spacing:.4em;color:#D9B26A}
+.te-h{margin:0 0 20px;font-family:'Shippori Mincho',serif;font-weight:800;font-size:36px;line-height:1.4}
+.te-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.te-card{display:flex;flex-direction:column;gap:4px;padding:16px 18px;background:#151D33;border:1px solid rgba(217,178,106,.35);border-radius:14px;text-decoration:none;color:#F5EBDD;transition:transform .2s}
+.te-card[hidden],.te [hidden]{display:none}
+.te-card:hover{transform:translateY(-3px);color:#F5EBDD;border-color:#D9B26A}
+.te-card.is-next{grid-column:1/-1;border-color:#D9B26A;background:linear-gradient(135deg,#1E2744,#151D33);padding:20px 22px}
+.te-card.is-next .te-name{font-size:24px}
+.te-when{font-size:13px;color:#D9B26A}.te-when small{margin-left:6px;color:#CFC6B8}
+.te-name{font-family:'Shippori Mincho',serif;font-weight:800;font-size:18px;line-height:1.45}
+.te-place{font-size:12px;color:#CFC6B8}
+.te .ev-badge{align-self:flex-start;font-size:11px;font-weight:700;padding:2px 10px;border-radius:999px;background:rgba(217,178,106,.18);color:#D9B26A}
+.te .ev-badge.is-now{background:#D9B26A;color:#0E1424}.te .ev-badge.is-soon{background:#C0563F;color:#fff}.te .ev-badge.is-est{background:transparent;border:1px dashed rgba(217,178,106,.5)}
+.te-more{display:inline-block;margin-top:18px;padding:10px 22px;border:1px solid #D9B26A;border-radius:999px;color:#D9B26A;text-decoration:none;font-size:14px}
+.te-more:hover{background:#D9B26A;color:#0E1424}
+@media (max-width:640px){.te{padding:40px 20px 0}.te-h{font-size:27px}.te-list{grid-template-columns:1fr;gap:8px}.te-card{padding:14px 16px}.te-card.is-next .te-name{font-size:21px}}
+</style>"""
+    js = "<script>" + EVENTS_JS + r"""
+(function(){
+  var today=window.tkToday,cs=[].slice.call(document.querySelectorAll('.te-card')).filter(function(c){return c.getAttribute('data-end')>=today;});
+  // いちばん近い「これから始まる」イベント（日程が決まっているもの優先）を大きく、その次に開催中・これからを並べる
+  var up=cs.filter(function(c){return c.getAttribute('data-start')>today;});
+  var next=up.filter(function(c){return c.getAttribute('data-est')!=='1';})[0]||up[0];
+  var now=cs.filter(function(c){return c.getAttribute('data-start')<=today&&c.getAttribute('data-est')!=='1';});
+  now.sort(function(a,b){return a.getAttribute('data-end')<b.getAttribute('data-end')?-1:1;});   // 終わりが近い順
+  var pick=[];if(next)pick.push(next);
+  now.concat(up).forEach(function(c){if(pick.length<5&&pick.indexOf(c)<0)pick.push(c);});
+  var box=document.querySelector('.te-list');
+  pick.forEach(function(c,i){c.hidden=false;if(i===0&&c===next)c.classList.add('is-next');window.tkEvBadge(c);box.appendChild(c);});
+  if(!pick.length)document.getElementById('events').hidden=true;
+})();
+</script>"""
+    return (f'{TOP_START}\n{css}\n<section id="events" class="te">\n'
+            f'<p class="te-lbl">EVENTS IN THAILAND</p>\n<h2 class="te-h">もうすぐ開催の<br class="e-brm">タイのイベント</h2>\n'
+            f'<div class="te-list">{"".join(cards)}</div>\n'
+            f'<a class="te-more" href="/{GUIDE_ROOT}/events/">イベントカレンダー（一覧・地図）を見る ›</a>\n</section>\n{js}\n{TOP_END}')
+
+def update_top_page(site, events, PV):
+    path = os.path.join(site, "index.html")
+    src = open(path, encoding="utf-8").read()
+    block = top_events_block(events, PV)
+    if TOP_START in src and TOP_END in src:
+        a = src.index(TOP_START); b = src.index(TOP_END) + len(TOP_END)
+        new = src[:a] + block + src[b:]
+    else:
+        m = re.search(r'\n(\s*)<section id="apps"', src)
+        if not m:
+            raise SystemExit("トップページ（index.html）に <section id=\"apps\"> が見つかりません")
+        new = src[:m.start()] + "\n\n" + block + "\n" + src[m.start():]
+    if new != src:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(new)
+        return True
+    return False
+
 # ===== ページ生成 ===============================================
 def build_pages(data, site, footer_html):
     P = {p["id"]: p for p in data["photos"]}
@@ -695,6 +1047,7 @@ def build_pages(data, site, footer_html):
   <p class="g-lbl">THAILAND TRAVEL GUIDE</p>
   <h1 class="g-h1">タイ77都県<br class="g-brm">観光ガイド</h1>
   <p class="g-lead">北部・東北部・中部・東部・西部・南部。地図で地域を選ぶか、下の県名から選んでください。</p>
+  <a class="g-btn" href="/{GUIDE_ROOT}/events/">タイのイベントカレンダーを見る ›</a>
 </section>
 <div class="g-wrap g-top"><div class="g-map">{svg_top_map(M, PV, region_pages)}</div><div class="g-tregs">{"".join(regs)}</div></div>
 <div class="g-wrap">{pend_html}</div>'''
@@ -731,6 +1084,39 @@ def build_pages(data, site, footer_html):
 <p class="g-back"><a href="/{GUIDE_ROOT}/">‹ タイ観光ガイド（地図）へ戻る</a></p></div>'''
         write(f"{slug}/index.html", page(f"{r}の観光ガイド（{len(members)}都県）｜TakaTobi", f"タイ{r}の{len(members)}都県を地図から選べる観光ガイド。",
                                          body, [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), (None, r)], footer_html))
+
+    # --- イベントカレンダー（/thailand/events/）：地図＋一覧 ---
+    evs = data["events"]
+    if evs:
+        regs_ev = []
+        for r in REGION_INFO:
+            n = r.replace("（イサーン）", "")
+            if any(PV[x]["region"] == r for e in evs for x in e["province_ids"]):
+                regs_ev.append(n)
+        if any(not e["province_ids"] for e in evs):
+            regs_ev.append("全国")
+        chips = '<button type="button" class="ev-chip is-on" data-region="">すべて</button>' + "".join(
+            f'<button type="button" class="ev-chip" data-region="{E(n)}">{E(n)}</button>' for n in regs_ev)
+        cards = "".join(ev_card(e, PV, data["booking"], S, None) for e in evs)
+        trav = [b for b in data["booking"] if not b["province_id"]]
+        body = f'''<section class="g-wrap g-intro">
+  <p class="g-lbl">EVENTS IN THAILAND</p>
+  <h1 class="g-h1">タイの<br class="g-brm">イベントカレンダー</h1>
+  <p class="g-lead">タイ各地の祭り・フェス・アートイベントを、開催の近い順にまとめています。地図の丸を押すと、その県のイベントだけを表示します。県名から観光ガイドや宿・ツアー・移動の予約にも進めます。</p>
+</section>
+<div class="g-wrap ev-top" id="evTop">
+<div class="g-map ev-map">{svg_event_map(M, PV, evs)}</div>
+<div class="ev-main">
+<div class="ev-chips" role="group" aria-label="地域で絞り込む">{chips}</div>
+<p class="ev-filter" id="evFilter" hidden><span></span><button type="button">すべて表示</button></p>
+<div id="evList">{cards}</div>
+<p class="g-note">日程・内容は主催者の発表で変わることがあります。「日程未発表・例年の時期」は前年までの実績からの目安です。お出かけ前に公式情報をご確認ください。</p>
+{AD_NOTE}
+{f'<section class="g-sec ev-trav"><h2 class="g-h3">タイ国内の移動（公式予約）</h2><div class="g-bks">{book_buttons(trav)}</div></section>' if trav else ""}
+</div></div>'''
+        write("events/index.html", page("タイのイベントカレンダー（祭り・フェス）｜TakaTobi",
+                                        "タイ各地の祭り・フェス・アートイベントを開催の近い順に。地図と一覧で探して、県の観光ガイドや宿・ツアーの予約へ。",
+                                        body, [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), (None, "イベントカレンダー")], footer_html))
 
     def rcrumb(p):   # パンくずの地域（地域ページがある時だけ）
         return [(f"/{GUIDE_ROOT}/{REGION_INFO[p['region']][0]}/", p["region"])] if p["region"] in region_pages else []
@@ -783,10 +1169,11 @@ def build_pages(data, site, footer_html):
 </section>
 <div class="g-wrap">
 <section class="g-sec"><h2 class="g-h2">観光スポット</h2><div class="g-scards">{"".join(cards)}</div></section>
+{prov_events_html(p, data["events"])}
 <section class="g-sec"><h2 class="g-h2">{E(p["name_ja"])}を知る</h2><div class="g-infos">{info_html}</div></section>
 {stats_html(p, ST)}
 {climate_html(p, C, PV)}
-{acc_html}{stay_html}{rel_html}
+{acc_html}{stay_html}{booking_html(p, data["booking"])}{rel_html}
 <section class="g-sec g-srcs"><h2 class="g-h3">情報源</h2><ul class="g-list g-small">{src_list(p["source_ids"] + [i for a in p["access"] for i in a["source_ids"] if i not in p["source_ids"]], S)}</ul>
 {f'<p class="g-muted g-small">最終更新：{E(p["updated"])}</p>' if p["updated"] else ""}</section>
 </div>'''
@@ -837,10 +1224,12 @@ def main():
 
     data, warnings = build_data(a.xlsx, site)
     os.makedirs(os.path.join(site, "data"), exist_ok=True)
-    for k in ("provinces", "spots", "photos", "sources", "regions"):
+    for k in ("provinces", "spots", "photos", "sources", "regions", "events", "booking"):
         with open(os.path.join(site, "data", f"{k}.json"), "w", encoding="utf-8") as f:
             json.dump(data[k], f, ensure_ascii=False, indent=1)
 
+    if update_top_page(site, data["events"], {p["id"]: p for p in data["provinces"]}):
+        print("トップページ（index.html）の「もうすぐ開催のタイのイベント」を更新")
     # フッターはトップページ（index.html）と同じものを毎回そのまま使う（デザインの二重管理を防ぐ）
     with open(os.path.join(site, "index.html"), encoding="utf-8") as f:
         m = re.search(r"<footer[\s\S]*?</footer>", f.read())

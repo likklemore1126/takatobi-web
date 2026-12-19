@@ -1,0 +1,416 @@
+[
+ {
+  "id": "EV-2026-005",
+  "name_ja": "バンコク・アート・ビエンナーレ2026",
+  "name_official": "Bangkok Art Biennale 2026 \"Angels & Mara\"",
+  "province_ids": [
+   "TH-10"
+  ],
+  "place": "バンコク",
+  "venue": "ワット・アルン、ワット・ポー、BACCなど市内11会場",
+  "start": "2026-10-29",
+  "end": "2027-02-28",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "アート",
+  "summary": "5回目となる国際芸術祭で、テーマは「天使と魔（Angels & Mara）」です。寺院や美術館など、市内の11会場に作品が展示されます。",
+  "tips": "会場ごとに公開日や時間が違う場合があります。寺院の会場では肩やひざを覆う服装で。",
+  "spot_ids": [],
+  "official_url": "https://thailand.go.th/event-detail/bangkok-art-biennale-2026-bab-2026",
+  "source_ids": [
+   "SRC-EV-05"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2026-002",
+  "name_ja": "チャーミング・チェンマイ（冬の花の祭り）",
+  "name_official": "CHARMING Chiang Mai Flowers Festival",
+  "province_ids": [
+   "TH-50"
+  ],
+  "place": "チェンマイ",
+  "venue": "チェンマイ県自治体の庭園（PAO Garden）",
+  "start": "2026-11-27",
+  "end": "2027-01-03",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "花・自然",
+  "summary": "冬の花で彩られる、チェンマイの年末の花の祭りです。入場無料と報じられています。",
+  "tips": "北部は朝晩冷えるので、上着があると安心です。",
+  "spot_ids": [],
+  "official_url": "https://thailand.go.th/event-detail/charming-chiang-mai-flowers-festival",
+  "source_ids": [
+   "SRC-EV-02"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2026-003",
+  "name_ja": "ドイトゥンの冬の祭り（カラーズ・オブ・ドイトゥン）",
+  "name_official": "Colors of Doi Tung",
+  "province_ids": [
+   "TH-57"
+  ],
+  "place": "チェンライ（ドイトゥン）",
+  "venue": "ドイトゥン",
+  "start": "2026-12-02",
+  "end": "2027-01-31",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "祭り・文化",
+  "summary": "13回目を迎えるドイトゥンの冬の祭りです。主な催しは土曜・日曜・祝日に行われます。",
+  "tips": "主な催しは土日・祝日だけなので、平日に行く場合は内容を確認しましょう。",
+  "spot_ids": [],
+  "official_url": "https://thailand.go.th/event-detail/colors-of-doi-tung",
+  "source_ids": [
+   "SRC-EV-03"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2026-001",
+  "name_ja": "EDC Thailand 2026",
+  "name_official": "EDC Thailand 2026",
+  "province_ids": [
+   "TH-83"
+  ],
+  "place": "プーケット",
+  "venue": "リズム・パーク（Rhythm Park）",
+  "start": "2026-12-18",
+  "end": "2026-12-20",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "音楽フェス",
+  "summary": "世界的なダンスミュージックの祭典EDCのタイ版で、2026年2回目の開催です。会場はプーケットのリズム・パークです。",
+  "tips": "20歳以上が対象と案内されています。チケットは主催者の公式サイトで確認しましょう。",
+  "spot_ids": [],
+  "official_url": "https://www.insomniac.com/events/festivals/phuket-thailand/20/",
+  "source_ids": [
+   "SRC-EV-01"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2026-004",
+  "name_ja": "チェンライ花の祭り",
+  "name_official": "Chiang Rai Flower Festival",
+  "province_ids": [
+   "TH-57"
+  ],
+  "place": "チェンライ",
+  "venue": "ハートナコーン・チェンライ公園（コック川沿い）",
+  "start": "2026-12-29",
+  "end": "2027-02-15",
+  "date_label": "",
+  "certainty": "要確認",
+  "type": "花・自然",
+  "summary": "23回目の花の祭りで、コック川沿いの公園に100万本以上の冬の花が植えられると報じられています。",
+  "tips": "日程は情報源によって異なるため、出発前に最新情報を確認しましょう。",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-04"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-001",
+  "name_ja": "ボーサーンの傘祭り",
+  "name_official": "Bo Sang Umbrella Festival",
+  "province_ids": [
+   "TH-50"
+  ],
+  "place": "チェンマイ（ボーサーン）",
+  "venue": "サンカムペーン郡ボーサーン",
+  "start": "2027-01-15",
+  "end": "2027-01-17",
+  "date_label": "1月第3週末（例年）",
+  "certainty": "例年",
+  "type": "祭り・伝統工芸",
+  "summary": "傘づくりで知られるボーサーン村の祭りで、例年1月の第3週末に開かれます。2026年は1月16〜18日でした。",
+  "tips": "チェンマイ市街から日帰りで行けます。日程は主催者の発表を確認しましょう。",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-06"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-002",
+  "name_ja": "赤十字フェア",
+  "name_official": "Red Cross Fair",
+  "province_ids": [
+   "TH-10"
+  ],
+  "place": "バンコク",
+  "venue": "ルンピニー公園",
+  "start": "2027-01-18",
+  "end": "2027-01-31",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "祭り",
+  "summary": "タイ赤十字社の慈善フェアで、2027年はルンピニー公園で14日間開かれると報じられています。入場無料と報じられています。",
+  "tips": "夕方から夜にかけて混み合います。",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-07"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-003",
+  "name_ja": "春節（中国正月）",
+  "name_official": "Chinese New Year",
+  "province_ids": [
+   "TH-10"
+  ],
+  "place": "バンコク（ヤワラート）",
+  "venue": "ヤワラート（中華街）",
+  "start": "2027-02-05",
+  "end": "2027-02-07",
+  "date_label": "2/6（土）が元日",
+  "certainty": "要確認",
+  "type": "祭り",
+  "summary": "タイでも中国正月が祝われ、バンコクでは中華街ヤワラートが祝いの中心になります。2027年の元日は2月6日です。",
+  "tips": "通りでの催しの内容は直前に発表されます。ヤワラート周辺の宿は早めに埋まりやすいので注意。",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-08"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-004",
+  "name_ja": "チェンマイ・フラワーフェスティバル",
+  "name_official": "Chiang Mai Flower Festival",
+  "province_ids": [
+   "TH-50"
+  ],
+  "place": "チェンマイ",
+  "venue": "チェンマイ市内",
+  "start": "2027-02-05",
+  "end": "2027-02-07",
+  "date_label": "2月第1週末（例年）",
+  "certainty": "例年",
+  "type": "花・自然",
+  "summary": "花で飾った山車のパレードで知られるチェンマイの花祭りで、例年2月の第1週末に開かれます。",
+  "tips": "日程はチェンマイ市が1月ごろに発表します。",
+  "spot_ids": [],
+  "official_url": "https://thailand.go.th/event-detail/chiang-mai-flower-festival-2026",
+  "source_ids": [
+   "SRC-EV-09"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-005",
+  "name_ja": "プラナコーンキーリー祭り",
+  "name_official": "Phra Nakhon Khiri – Mueang Phet Festival",
+  "province_ids": [
+   "TH-76"
+  ],
+  "place": "ペッチャブリー",
+  "venue": "プラナコーンキーリー歴史公園（カオワン）周辺",
+  "start": "2027-02-19",
+  "end": "2027-02-28",
+  "date_label": "2月下旬〜3月上旬（例年）",
+  "certainty": "例年",
+  "type": "祭り・伝統",
+  "summary": "丘の上の宮殿プラナコーンキーリーを中心に開かれるペッチャブリーの祭りで、2026年は2月20日〜3月1日に39回目が開かれました。",
+  "tips": "宮殿の見学とあわせて、夜の催しも楽しめます。日程は県の発表を確認しましょう。",
+  "spot_ids": [
+   "TH-76-SP-01"
+  ],
+  "official_url": "https://thailand.go.th/event-detail/39th-phra-nakhon-khiri--mueang-phet-fair-2026",
+  "source_ids": [
+   "SRC-EV-10"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-006",
+  "name_ja": "ソンクラーン（タイ正月）",
+  "name_official": "Songkran Festival",
+  "province_ids": [],
+  "place": "全国",
+  "venue": "",
+  "start": "2027-04-13",
+  "end": "2027-04-15",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "祭り・伝統",
+  "summary": "4月13日から15日のタイの伝統的な正月です。家族が集まり、年長者を敬い、仏像を清める行事が行われ、各地で水かけ祭りが開かれます。",
+  "tips": "前後は帰省や旅行で交通機関や宿が混み合います。早めの予約がおすすめです。",
+  "spot_ids": [],
+  "official_url": "https://www.tatnews.org/songkran-festival/",
+  "source_ids": [
+   "SRC-EV-11"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-007",
+  "name_ja": "ヤソートーンのロケット祭り",
+  "name_official": "Yasothon Rocket Festival (Bun Bang Fai)",
+  "province_ids": [
+   "TH-35"
+  ],
+  "place": "ヤソートーン",
+  "venue": "ヤソートーン市内",
+  "start": "2027-05-14",
+  "end": "2027-05-16",
+  "date_label": "5月中旬の週末（例年）",
+  "certainty": "例年",
+  "type": "祭り・伝統",
+  "summary": "手作りのロケットを打ち上げる東北部の祭りで、2026年は5月8日〜10日に開かれ、最終日が打ち上げの日でした。",
+  "tips": "日程は県の発表を確認しましょう。",
+  "spot_ids": [],
+  "official_url": "https://thailand.go.th/event-detail/yasothon-rocket-festival-2026",
+  "source_ids": [
+   "SRC-EV-12"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-008",
+  "name_ja": "ピーターコーン（ブン・ルアン祭り）",
+  "name_official": "Bun Luang and Phi Ta Khon Festival",
+  "province_ids": [
+   "TH-42"
+  ],
+  "place": "ルーイ（ダーンサーイ）",
+  "venue": "ダーンサーイ郡役所・ワット・ポンチャイ",
+  "start": "2027-06-01",
+  "end": "2027-07-31",
+  "date_label": "6〜7月（例年）",
+  "certainty": "例年",
+  "type": "祭り・伝統",
+  "summary": "ダーンサーイ郡で毎年開かれる祭りで、仮面をつけたピーターコーンの行列で知られます。2026年は6月20日〜22日に開かれ、行列は21日でした。",
+  "tips": "日程は毎年変わるため、郡・県の発表を確認しましょう。",
+  "spot_ids": [],
+  "official_url": "https://thailand.go.th/event-detail/bun-luang-festival-and-phi-ta-khon-festival-2026",
+  "source_ids": [
+   "SRC-EV-13"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-009",
+  "name_ja": "ウボンラーチャターニーのろうそく祭り",
+  "name_official": "Ubon Ratchathani Candle Festival",
+  "province_ids": [
+   "TH-34"
+  ],
+  "place": "ウボンラーチャターニー",
+  "venue": "トゥンシームアン",
+  "start": "2027-07-01",
+  "end": "2027-07-31",
+  "date_label": "7月（例年）",
+  "certainty": "例年",
+  "type": "祭り・伝統",
+  "summary": "大きなろうそくの彫刻が町を練り歩く祭りで、2026年は7月28日〜30日にトゥンシームアンを会場に開かれました。",
+  "tips": "日程は仏教の暦で決まるため、毎年変わります。",
+  "spot_ids": [],
+  "official_url": "https://www.thailand.go.th/event-detail/ubon-ratchathani-candle-festival-2026",
+  "source_ids": [
+   "SRC-EV-14"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-010",
+  "name_ja": "プーケットのベジタリアン・フェスティバル",
+  "name_official": "Phuket Vegetarian Festival",
+  "province_ids": [
+   "TH-83"
+  ],
+  "place": "プーケット",
+  "venue": "プーケット県内",
+  "start": "2027-09-29",
+  "end": "2027-10-09",
+  "date_label": "9月下旬〜10月上旬ごろ（例年）",
+  "certainty": "例年",
+  "type": "祭り・伝統",
+  "summary": "中国暦9月の初めの9日間に行われる菜食の祭りです。2026年は10月10日〜18日に開かれました。",
+  "tips": "日程は中国暦で決まるため、毎年変わります。",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-15"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-011",
+  "name_ja": "ナーガの火の玉",
+  "name_official": "Naga Fireballs",
+  "province_ids": [
+   "TH-43"
+  ],
+  "place": "ノーンカーイ",
+  "venue": "メコン川沿い（ポンピサイ郡など）",
+  "start": "2027-10-01",
+  "end": "2027-10-31",
+  "date_label": "10月の出安居の夜（例年）",
+  "certainty": "例年",
+  "type": "祭り・自然",
+  "summary": "出安居（オークパンサー）の満月の夜、メコン川から光の玉が上がると言われ、多くの人が川沿いに集まります。2026年は10月26日でした。",
+  "tips": "日程は仏教の暦で決まるため、毎年変わります。",
+  "spot_ids": [],
+  "official_url": "https://thailand.go.th/event-detail/naga-fireball-miracle-of-faith",
+  "source_ids": [
+   "SRC-EV-16"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-012",
+  "name_ja": "ロイクラトン",
+  "name_official": "Loy Krathong",
+  "province_ids": [],
+  "place": "全国",
+  "venue": "",
+  "start": "2027-11-13",
+  "end": "2027-11-14",
+  "date_label": "11月中旬の満月の夜（例年）",
+  "certainty": "例年",
+  "type": "祭り・伝統",
+  "summary": "旧暦12月の満月の夜に、川や池に灯籠（クラトン）を流す祭りです。2026年は11月24日でした。",
+  "tips": "日付は旧暦で決まるため、毎年変わります。",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-17"
+  ],
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "EV-2027-013",
+  "name_ja": "クウェー川鉄橋週間",
+  "name_official": "River Kwai Bridge Week",
+  "province_ids": [
+   "TH-71"
+  ],
+  "place": "カンチャナブリー",
+  "venue": "クウェー川鉄橋周辺",
+  "start": "2027-11-26",
+  "end": "2027-12-06",
+  "date_label": "11月下旬〜12月上旬（例年）",
+  "certainty": "例年",
+  "type": "祭り・歴史",
+  "summary": "毎年11月下旬から12月上旬に開かれる催しで、展示や民俗芸能、市場が楽しめます。",
+  "tips": "鉄橋や戦争の歴史を伝える博物館とあわせて訪れるのがおすすめです。",
+  "spot_ids": [
+   "TH-71-SP-01"
+  ],
+  "official_url": "https://www.tourismthailand.org/Attraction/bridge-over-the-river-kwai",
+  "source_ids": [
+   "SRC-TH-71-02"
+  ],
+  "checked": "2026-12-19"
+ }
+]

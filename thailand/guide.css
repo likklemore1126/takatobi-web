@@ -261,3 +261,77 @@ a.g-pbtn:hover{border-color:#D9B26A;color:#D9B26A}
  .g-clim{grid-template-columns:1fr;padding:14px 14px}
  .g-clim-svg .cx{font-size:10px}
 }
+/* ===== イベントカレンダー（/thailand/events/） ===== */
+.ev-top{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:36px;align-items:start;margin-bottom:56px}
+.ev-map{max-width:none;margin:0;position:sticky;top:16px}
+.mp-ev .mp-pv.is-ev{fill:#2B3A63;stroke-opacity:.6}
+.mp-ev .mp-rg{stroke-opacity:.35;stroke-width:1}
+.ev-mk{cursor:pointer;-webkit-tap-highlight-color:rgba(0,0,0,0)}
+.ev-mk circle{fill:#D9B26A;stroke:#0E1424;stroke-width:3px;transition:fill .15s}
+.ev-mk text{font-size:19px;font-weight:700;fill:#0E1424;text-anchor:middle;pointer-events:none}
+.ev-mk:hover circle,.ev-mk:focus-visible circle,.ev-mk.is-on circle{fill:#F5EBDD}
+.ev-mk:focus{outline:none}
+.ev-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+.ev-chip{font:inherit;font-size:13px;padding:7px 14px;border-radius:999px;border:1px solid rgba(217,178,106,.4);background:#151D33;color:#F5EBDD;cursor:pointer}
+.ev-chip.is-on{background:#D9B26A;color:#0E1424;border-color:#D9B26A;font-weight:700}
+.ev-filter{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:14px;color:#D9B26A}
+.ev-filter button{font:inherit;font-size:12px;padding:4px 12px;border-radius:999px;border:1px solid rgba(217,178,106,.5);background:transparent;color:#F5EBDD;cursor:pointer}
+.ev-grp{margin:0 0 28px}
+.ev-grp-h{margin:0 0 12px;font-family:'Shippori Mincho',serif;font-weight:800;font-size:22px;border-bottom:1px solid rgba(217,178,106,.35);padding-bottom:6px}
+.ev-card{background:#151D33;border:1px solid rgba(217,178,106,.3);border-radius:14px;padding:18px 20px;margin:0 0 12px;scroll-margin-top:16px}
+.ev-card.is-hl{border-color:#D9B26A;box-shadow:0 0 0 2px rgba(217,178,106,.35)}
+.ev-card p{margin:0}
+.ev-date{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px;color:#D9B26A}
+.ev-when small{margin-left:8px;font-size:12px;color:#CFC6B8}
+.ev-badge{font-size:11px;font-weight:700;padding:2px 10px;border-radius:999px;background:rgba(217,178,106,.18);color:#D9B26A}
+.ev-badge.is-now{background:#D9B26A;color:#0E1424}
+.ev-badge.is-soon{background:#C0563F;color:#fff}
+.ev-badge.is-est{background:transparent;border:1px dashed rgba(217,178,106,.5)}
+.ev-cert{font-size:11px;color:#CFC6B8;border:1px solid rgba(207,198,184,.35);border-radius:999px;padding:1px 9px}
+.ev-name{margin:8px 0 2px;font-family:'Shippori Mincho',serif;font-weight:800;font-size:21px;line-height:1.45}
+.ev-offn{font-size:12px;color:#9AA0B4}
+.ev-place{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:8px 0 0!important;font-size:13px;color:#CFC6B8}
+.ev-sum{margin:10px 0 0!important;font-size:14px;line-height:1.9;color:#EDE3D3}
+.ev-tip{margin:10px 0 0!important;padding:10px 12px;border-radius:10px;background:rgba(217,178,106,.07);font-size:13px;line-height:1.85;color:#EDE3D3}
+.ev-tip b{display:block;font-size:12px;font-weight:500;letter-spacing:.1em;color:#D9B26A}
+.ev-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:14px}
+.ev-guide{color:#D9B26A;text-decoration:none;font-weight:700}
+.ev-guide.is-off{color:#8A91A6;font-weight:400}
+.ev-off-l{color:#EDE3D3;text-decoration:none}.ev-off-l:hover,.ev-guide:hover{text-decoration:underline}
+.ev-bk{margin-top:14px;padding-top:12px;border-top:1px dashed rgba(217,178,106,.25)}
+.ev-bk-h{display:flex;align-items:center;gap:8px;font-size:12px;color:#CFC6B8;margin-bottom:8px!important}
+.ev-tours{display:inline-block;margin-top:8px;font-size:13px;color:#D9B26A;text-decoration:none}
+.ev-src{margin-top:12px!important;font-size:11px;line-height:1.7;color:#8A91A6}
+.ev-src a{color:#CFC6B8}
+.ev-trav{margin-top:28px}
+@media (max-width:760px){
+ .ev-top{grid-template-columns:1fr;gap:16px}
+ .ev-map{position:static;width:100%;max-width:230px;margin:0 auto}
+}
+@media (max-width:640px){
+ .ev-card{padding:14px 14px}
+ .ev-name{font-size:18px}
+ .ev-grp-h{font-size:19px}
+}
+/* ===== 予約ボタン（県ページ・イベント） ===== */
+.g-adlbl{display:inline-block;margin-left:10px;vertical-align:middle;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:400;font-size:10px;letter-spacing:.05em;color:#CFC6B8;border:1px solid rgba(207,198,184,.4);border-radius:4px;padding:0 6px}
+.ev-bk-h .g-adlbl{margin-left:0}
+.g-bkg{margin:0 0 18px}
+.g-bkg h3{margin:0 0 8px;font-size:14px;letter-spacing:.12em;color:#D9B26A;font-weight:500}
+.g-bks{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.g-bks-1{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.g-bk{display:flex;flex-direction:column;gap:2px;padding:10px 14px;border-radius:10px;border:1px solid rgba(217,178,106,.4);background:#1A2340;text-decoration:none;color:#F5EBDD;font-size:13px;line-height:1.5;transition:border-color .15s}
+.g-bk:hover{border-color:#D9B26A;color:#F5EBDD}
+.g-bk b{font-size:11px;font-weight:700;letter-spacing:.04em;color:#D9B26A}
+.g-bk span::after{content:" ↗";color:#D9B26A}
+.g-bkmore{margin-top:10px;font-size:13px}
+.g-bkmore summary{cursor:pointer;color:#D9B26A;margin-bottom:8px}
+/* 県ページ：この県のイベント */
+.ev-minis{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.ev-mini{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:14px 16px;background:#151D33;border:1px solid rgba(217,178,106,.35);border-radius:12px;text-decoration:none;color:#F5EBDD}
+.ev-mini:hover{border-color:#D9B26A;color:#F5EBDD}
+.ev-mini .ev-when{font-size:13px;color:#D9B26A}
+.ev-mini b{font-family:'Shippori Mincho',serif;font-weight:800;font-size:17px;line-height:1.45}
+.ev-mini-p{font-size:12px;color:#CFC6B8}
+@media (max-width:640px){.g-bks,.g-bks-1{grid-template-columns:1fr}}
+.ev-filter[hidden],.ev-grp[hidden],.ev-card[hidden]{display:none}

@@ -101,7 +101,7 @@ img{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;-webkit-use
         <button type="button" id="menuBtn" aria-label="メニュー" aria-expanded="false" aria-controls="siteMenu" style="width: 48px; height: 48px; border-radius: 50%; border: 1px solid #D9B26A; background: rgba(14,20,36,0.55); color: #D9B26A; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;">
           <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path id="menuIcon" d="M4 7h16M4 12h16M4 17h16"></path></svg>
         </button>
-        <nav id="siteMenu" aria-label="メニュー" style="display: none; position: absolute; top: 58px; right: 0; width: 260px; background: #151D33; border: 1px solid rgba(217,178,106,0.5); border-radius: 16px; overflow: hidden; box-shadow: 0 16px 40px rgba(0,0,0,0.45); z-index: 20;"><a href="#apps" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">アプリ</a><a href="#books" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">Kindle本</a><a href="#photos" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">タイの写真</a><a href="#about" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">TakaTobiとは</a><a href="https://kankoutaishi.hatenablog.com/" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">旅ブログ「勝手に観光大使w」</a><a href="https://www.instagram.com/likklemore_taka/" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">Instagram</a><a href="https://www.threads.com/@takatobi_thailand" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none;">Threads</a></nav>
+        <nav id="siteMenu" aria-label="メニュー" style="display: none; position: absolute; top: 58px; right: 0; width: 260px; background: #151D33; border: 1px solid rgba(217,178,106,0.5); border-radius: 16px; overflow: hidden; box-shadow: 0 16px 40px rgba(0,0,0,0.45); z-index: 20;"><a href="#events" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">タイのイベント</a><a href="#apps" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">アプリ</a><a href="#books" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">Kindle本</a><a href="#photos" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">タイの写真</a><a href="#about" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">TakaTobiとは</a><a href="https://kankoutaishi.hatenablog.com/" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">旅ブログ「勝手に観光大使w」</a><a href="https://www.instagram.com/likklemore_taka/" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(217,178,106,0.18);">Instagram</a><a href="https://www.threads.com/@takatobi_thailand" class="menu-link" style="display: block; padding: 14px 20px; font-size: 15px; text-decoration: none;">Threads</a></nav>
       </div>
     </header>
 
@@ -145,6 +145,66 @@ img{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;-webkit-use
       </div>
     </div>
   </section>
+
+<!-- TAKATOBI-EVENTS:START（tools/build_guide.py が自動で作る部分。ここは手で直さない） -->
+<style>
+.te{max-width:820px;margin:0 auto;padding:56px 24px 8px;box-sizing:border-box}
+.te-lbl{margin:0 0 12px;font-size:13px;letter-spacing:.4em;color:#D9B26A}
+.te-h{margin:0 0 20px;font-family:'Shippori Mincho',serif;font-weight:800;font-size:36px;line-height:1.4}
+.te-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.te-card{display:flex;flex-direction:column;gap:4px;padding:16px 18px;background:#151D33;border:1px solid rgba(217,178,106,.35);border-radius:14px;text-decoration:none;color:#F5EBDD;transition:transform .2s}
+.te-card[hidden],.te [hidden]{display:none}
+.te-card:hover{transform:translateY(-3px);color:#F5EBDD;border-color:#D9B26A}
+.te-card.is-next{grid-column:1/-1;border-color:#D9B26A;background:linear-gradient(135deg,#1E2744,#151D33);padding:20px 22px}
+.te-card.is-next .te-name{font-size:24px}
+.te-when{font-size:13px;color:#D9B26A}.te-when small{margin-left:6px;color:#CFC6B8}
+.te-name{font-family:'Shippori Mincho',serif;font-weight:800;font-size:18px;line-height:1.45}
+.te-place{font-size:12px;color:#CFC6B8}
+.te .ev-badge{align-self:flex-start;font-size:11px;font-weight:700;padding:2px 10px;border-radius:999px;background:rgba(217,178,106,.18);color:#D9B26A}
+.te .ev-badge.is-now{background:#D9B26A;color:#0E1424}.te .ev-badge.is-soon{background:#C0563F;color:#fff}.te .ev-badge.is-est{background:transparent;border:1px dashed rgba(217,178,106,.5)}
+.te-more{display:inline-block;margin-top:18px;padding:10px 22px;border:1px solid #D9B26A;border-radius:999px;color:#D9B26A;text-decoration:none;font-size:14px}
+.te-more:hover{background:#D9B26A;color:#0E1424}
+@media (max-width:640px){.te{padding:40px 20px 0}.te-h{font-size:27px}.te-list{grid-template-columns:1fr;gap:8px}.te-card{padding:14px 16px}.te-card.is-next .te-name{font-size:21px}}
+</style>
+<section id="events" class="te">
+<p class="te-lbl">EVENTS IN THAILAND</p>
+<h2 class="te-h">もうすぐ開催の<br class="e-brm">タイのイベント</h2>
+<div class="te-list"><a class="te-card" href="/thailand/events/#ev-2026-005" data-start="2026-10-29" data-end="2027-02-28" data-est="0" hidden><span class="ev-badge" hidden></span><span class="te-when">2026年10月29日（木）〜2027年2月28日（日）</span><b class="te-name">バンコク・アート・ビエンナーレ2026</b><span class="te-place">バンコク</span></a><a class="te-card" href="/thailand/events/#ev-2026-002" data-start="2026-11-27" data-end="2027-01-03" data-est="0" hidden><span class="ev-badge" hidden></span><span class="te-when">2026年11月27日（金）〜2027年1月3日（日）</span><b class="te-name">チャーミング・チェンマイ（冬の花の祭り）</b><span class="te-place">チェンマイ</span></a><a class="te-card" href="/thailand/events/#ev-2026-003" data-start="2026-12-02" data-end="2027-01-31" data-est="0" hidden><span class="ev-badge" hidden></span><span class="te-when">2026年12月2日（水）〜2027年1月31日（日）</span><b class="te-name">ドイトゥンの冬の祭り（カラーズ・オブ・ドイトゥン）</b><span class="te-place">チェンライ（ドイトゥン）</span></a><a class="te-card" href="/thailand/events/#ev-2026-001" data-start="2026-12-18" data-end="2026-12-20" data-est="0" hidden><span class="ev-badge" hidden></span><span class="te-when">2026年12月18日（金）〜20日（日）</span><b class="te-name">EDC Thailand 2026</b><span class="te-place">プーケット</span></a><a class="te-card" href="/thailand/events/#ev-2026-004" data-start="2026-12-29" data-end="2027-02-15" data-est="0" hidden><span class="ev-badge" hidden></span><span class="te-when">2026年12月29日（火）〜2027年2月15日（月）</span><b class="te-name">チェンライ花の祭り</b><span class="te-place">チェンライ</span></a><a class="te-card" href="/thailand/events/#ev-2027-001" data-start="2027-01-15" data-end="2027-01-17" data-est="1" hidden><span class="ev-badge" hidden></span><span class="te-when">1月第3週末（例年）</span><b class="te-name">ボーサーンの傘祭り</b><span class="te-place">チェンマイ（ボーサーン）</span></a><a class="te-card" href="/thailand/events/#ev-2027-002" data-start="2027-01-18" data-end="2027-01-31" data-est="0" hidden><span class="ev-badge" hidden></span><span class="te-when">2027年1月18日（月）〜31日（日）</span><b class="te-name">赤十字フェア</b><span class="te-place">バンコク</span></a><a class="te-card" href="/thailand/events/#ev-2027-003" data-start="2027-02-05" data-end="2027-02-07" data-est="0" hidden><span class="ev-badge" hidden></span><span class="te-when">2027年2月5日（金）〜7日（日）<small>2/6（土）が元日</small></span><b class="te-name">春節（中国正月）</b><span class="te-place">バンコク（ヤワラート）</span></a><a class="te-card" href="/thailand/events/#ev-2027-004" data-start="2027-02-05" data-end="2027-02-07" data-est="1" hidden><span class="ev-badge" hidden></span><span class="te-when">2月第1週末（例年）</span><b class="te-name">チェンマイ・フラワーフェスティバル</b><span class="te-place">チェンマイ</span></a><a class="te-card" href="/thailand/events/#ev-2027-005" data-start="2027-02-19" data-end="2027-02-28" data-est="1" hidden><span class="ev-badge" hidden></span><span class="te-when">2月下旬〜3月上旬（例年）</span><b class="te-name">プラナコーンキーリー祭り</b><span class="te-place">ペッチャブリー</span></a><a class="te-card" href="/thailand/events/#ev-2027-006" data-start="2027-04-13" data-end="2027-04-15" data-est="0" hidden><span class="ev-badge" hidden></span><span class="te-when">2027年4月13日（火）〜15日（木）</span><b class="te-name">ソンクラーン（タイ正月）</b><span class="te-place">全国</span></a><a class="te-card" href="/thailand/events/#ev-2027-007" data-start="2027-05-14" data-end="2027-05-16" data-est="1" hidden><span class="ev-badge" hidden></span><span class="te-when">5月中旬の週末（例年）</span><b class="te-name">ヤソートーンのロケット祭り</b><span class="te-place">ヤソートーン</span></a></div>
+<a class="te-more" href="/thailand/events/">イベントカレンダー（一覧・地図）を見る ›</a>
+</section>
+<script>
+(function(){
+  // タイ時間の今日（YYYY-MM-DD）
+  var today=new Date(Date.now()+7*3600e3).toISOString().slice(0,10);
+  function days(a,b){return Math.round((Date.parse(b)-Date.parse(a))/864e5);}
+  function md(d){return (+d.slice(5,7))+'/'+(+d.slice(8,10));}
+  window.tkEvBadge=function(c){
+    var st=c.getAttribute('data-start'),en=c.getAttribute('data-end'),est=c.getAttribute('data-est')==='1',b=c.querySelector('.ev-badge');
+    if(!b)return;
+    var t='',cls='';
+    if(st<=today){ if(est){t='例年この時期';cls='is-est';} else {t=(en===today?'今日まで':'開催中・'+md(en)+'まで');cls='is-now';} }
+    else { var n=days(today,st); if(est){return;} else {t=(n===1?'明日から':'あと'+n+'日');cls=n<=14?'is-soon':'';} }
+    b.textContent=t;b.className='ev-badge '+cls;b.hidden=false;
+  };
+  window.tkToday=today;
+})();
+
+(function(){
+  var today=window.tkToday,cs=[].slice.call(document.querySelectorAll('.te-card')).filter(function(c){return c.getAttribute('data-end')>=today;});
+  // いちばん近い「これから始まる」イベント（日程が決まっているもの優先）を大きく、その次に開催中・これからを並べる
+  var up=cs.filter(function(c){return c.getAttribute('data-start')>today;});
+  var next=up.filter(function(c){return c.getAttribute('data-est')!=='1';})[0]||up[0];
+  var now=cs.filter(function(c){return c.getAttribute('data-start')<=today&&c.getAttribute('data-est')!=='1';});
+  now.sort(function(a,b){return a.getAttribute('data-end')<b.getAttribute('data-end')?-1:1;});   // 終わりが近い順
+  var pick=[];if(next)pick.push(next);
+  now.concat(up).forEach(function(c){if(pick.length<5&&pick.indexOf(c)<0)pick.push(c);});
+  var box=document.querySelector('.te-list');
+  pick.forEach(function(c,i){c.hidden=false;if(i===0&&c===next)c.classList.add('is-next');window.tkEvBadge(c);box.appendChild(c);});
+  if(!pick.length)document.getElementById('events').hidden=true;
+})();
+</script>
+<!-- TAKATOBI-EVENTS:END -->
+
 
   <section id="apps" style="position: relative; margin-top: 48px; padding: 72px 24px; background: radial-gradient(ellipse at 50% 0%, #1E2744 0%, #0E1424 65%); border-top: 1px solid rgba(217,178,106,0.25); border-bottom: 1px solid rgba(217,178,106,0.25);">
     <div style="max-width: 1200px; margin: 0 auto;">

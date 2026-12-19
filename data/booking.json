@@ -1,0 +1,2058 @@
+[
+ {
+  "province_id": "",
+  "kind": "移動",
+  "service": "タイ国鉄（SRT）",
+  "name": "タイ国鉄の公式予約（D-Ticket）",
+  "url": "https://dticket.railway.co.th/",
+  "ad": false
+ },
+ {
+  "province_id": "",
+  "kind": "移動",
+  "service": "Transport Co.",
+  "name": "国営長距離バス Transport Co.",
+  "url": "https://transport.co.th/home/en/home-en/",
+  "ad": false
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "バンコクのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=9395",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "バンコクのホテルを探す",
+  "url": "https://www.trip.com/t/i0v8ACOLyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコクホワイトオーキッド・チャオプラヤ・ディナークルーズ ビール無料サービス",
+  "url": "https://gyg.me/rNQWbr39",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコクアジアティーク・スカイ・エントリー・チケット",
+  "url": "https://gyg.me/yrlDjM0k",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク：屋台の食べ物とドリンクも楽しめるカオサンのナイトライフツアー",
+  "url": "https://gyg.me/aUDzN0DM",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク古代寺院とクロン・ラット・マヨム・マーケット・ツアー。",
+  "url": "https://gyg.me/q4eJ6W5V",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク発：王宮、ダムヌン水上マーケット、メークロン線路市場",
+  "url": "https://gyg.me/ukDTDAxJ",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコクカリプソ・キャバレー・ショーとタイ・セット・ディナー",
+  "url": "https://gyg.me/pVdc2mmQ",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク：サイアムアメージングパークのチケット（移動サービスとランチ付き）",
+  "url": "https://gyg.me/TLzM5vMR",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ムエタイ観戦チケット(バンコク／Rajadamnern Stadium提供)",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F92826-muay-thai-rajadamnern-stadium-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "王宮とエメラルド寺院 半日ガイド付きツアー（バンコク発）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F22759-bangkok-grand-palace-emerald-buddha-tour&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "王宮・エメラルド寺院・ワットポー・ワットアルン 日帰りツアー（バンコク発）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F3021-bangkok-must-visit-landmarks-day-tour&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バンコク寺院ツアー MyProGuide提供(ワット・パクナム／ピンクガネーシャ／ワット・サマン)",
+  "url": "https://affiliate.klook.com/sl/5bvxoHv",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "サファリワールド チケット（バンコク）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F365-safari-world-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バンコクサファリワールド 送迎付きチケット（乗合／貸切）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F81157-safari-world-bangkok-shared-and-private-transfer&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バイヨークスカイホテル 展望台入場チケット（バンコク）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F36169-baiyoke-sky-hotel-observation-deck-ticket&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バイヨークスカイホテル 展望台入場チケット・レストランビュッフェ（バンコク）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F34701-baiyoke-sky-hotel-observation-deck-balcony-buffet-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "シーライフバンコクオーシャンワールド チケット",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F357-sea-life-bangkok-ocean-world-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "マハナコーンスカイウォーク チケット（バンコク）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F16870-king-power-mahanakhon-skywalk-ticket-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "スカイビーチ 利用チケット（バンコク）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F91872-sky-beach-at-mahanakhon-skywalk&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ドリームワールド 入園チケット（バンコク）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F363-dream-world-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "カリプソキャバレー ショーチケット（バンコク）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F361-calypso-cabaret-show-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "Saffron ディナークルーズ（バンコク / Banyan Tree提供）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F87874-saffron-cruise-banyan-tree&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バンコク・メリディアンディナークルーズ",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F29626-meridian-dinner-cruise-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "タイ料理教室体験（バンコク / Silom Thai Cooking School提供）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F3965-silom-thai-cooking-school-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バンコクエレファントケアプログラム 半日ツアー（バンコクエレファントパーク提供）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F122165-bangkok-elephant-care-program-at-bangkok-elephant-park&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "サイアムアメージングパーク 入園チケット（バンコク）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F1058-siam-park-city-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ソムポンタイ料理教室（バンコク）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F3286-sompong-thai-cooking-class-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "Sirimahannop 水上レストランダイニング体験（バンコク）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F97271-sirimahannop-voyage-of-culinary-discovery-luxury-dining-asiatique-the-riverfront-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "フローハウスバンコクでサーフィン体験",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F28557-surfing-experience-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バンコクのチャオプラヤ川2階建てホップオン・ホップオフ船",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F12514-chao-phraya-hop-on-hop-off-day-pass-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "チャオプラヤー・プリンセス・ディナークルーズ（バンコク）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F375-chao-phraya-princess-cruise-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ワオパーク科学博物館バンコク",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F146683-wow-park-science-museum-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-11",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "バンコクのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=9395",
+  "ad": true
+ },
+ {
+  "province_id": "TH-11",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "バンコクのホテルを探す",
+  "url": "https://www.trip.com/t/i0v8ACOLyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-11",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク エラワン美術館＆古代都市入場チケット（タイ人以外）",
+  "url": "https://gyg.me/vEw1BHss",
+  "ad": true
+ },
+ {
+  "province_id": "TH-11",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク：スワンナプーム空港ファストトラックサービス＆アシスタント",
+  "url": "https://gyg.me/F57ATI3h",
+  "ad": true
+ },
+ {
+  "province_id": "TH-11",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "コーラルエグゼクティブラウンジ スワンナプーム国際空港(BKK)",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F135611-the-coral-executive-lounge-suvarnabhumi-airport-bkk&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-12",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク - コー・クレット島リバーフロント・クラフトビール＆陶芸ワークショップ",
+  "url": "https://gyg.me/e0hEJ4A9",
+  "ad": true
+ },
+ {
+  "province_id": "TH-14",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "アユタヤのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=17704",
+  "ad": true
+ },
+ {
+  "province_id": "TH-14",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "アユタヤのホテルを探す",
+  "url": "https://www.trip.com/t/I7IIgOaAzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-14",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "アユタヤ：プライベート ツクトゥク＆ボート 多文化探訪",
+  "url": "https://gyg.me/Zhp8WxFo",
+  "ad": true
+ },
+ {
+  "province_id": "TH-14",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク：アユタヤのユネスコ世界遺産寺院＆チャオプラヤ川リバークルーズ",
+  "url": "https://gyg.me/X4Hdg4aQ",
+  "ad": true
+ },
+ {
+  "province_id": "TH-14",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "アユタヤ必見ツアー：離宮、水上マーケット＆寺院",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F391-ayutthaya-historical-park-day-tour-bang-pa-in-summer-palace-ayutthaya-temples-night-market&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-14",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "アユタヤ寺院日帰りツアー（バンコク発）",
+  "url": "https://affiliate.klook.com/sl/12gEsni",
+  "ad": true
+ },
+ {
+  "province_id": "TH-14",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バンコク水上マーケット＆アユタヤユネスコプライベート終日ツアー",
+  "url": "https://affiliate.klook.com/sl/kZHAhJb",
+  "ad": true
+ },
+ {
+  "province_id": "TH-14",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "アユタヤ：貸切ロングテールボートツアー（寺院訪問オプション付き）",
+  "url": "https://affiliate.klook.com/sl/ZlwCWUd",
+  "ad": true
+ },
+ {
+  "province_id": "TH-14",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "アユタヤ歴史公園＆バーンパイン宮殿 1日ツアー",
+  "url": "https://affiliate.klook.com/sl/ddxWnTY",
+  "ad": true
+ },
+ {
+  "province_id": "TH-14",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → アユタヤ（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Ayutthaya/?z=16726565&sub_id=web_ayutthaya",
+  "ad": true
+ },
+ {
+  "province_id": "TH-16",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "ロッブリーのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=17762",
+  "ad": true
+ },
+ {
+  "province_id": "TH-16",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "ロッブリーのホテルを探す",
+  "url": "https://www.trip.com/t/XfoWBwsBzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-16",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ロッブリー（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Lopburi/?z=16726565&sub_id=web_lopburi",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "パタヤのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=8584",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "チョンブリーのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=17787",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "パタヤのホテルを探す",
+  "url": "https://www.trip.com/t/ag6vqWWLyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "チョンブリーのホテルを探す",
+  "url": "https://www.trip.com/t/ZKGD3RXLyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "パタヤ：カオシーチャン、ヴィハーン・シエン、水上マーケット",
+  "url": "https://gyg.me/9xzpnFrp",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク発：カオキアオ動物園（ムーデン）プライベート送迎サービス",
+  "url": "https://gyg.me/plbJ8gJZ",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "サンクチュアリーオブトゥルース 入場チケット（パタヤ）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F1109-the-sanctuary-of-truth-pattaya&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バンコク ノンヌット＆真実の聖域 終日市内ハイライトツアー",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F75565-bangkok-to-nong-nooch-garden-sanctyary-of-truth-and-more&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "パタヤ ラン島 半日アイランドホッピング&シュノーケリングツアー",
+  "url": "https://affiliate.klook.com/sl/HseqgS5",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ネイチャービーチでのアクティビティ＆ドローン撮影付き パタヤ島ツアー",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F87515-join-pattaya-island-tour-drone-photos-water-activities-beach-bar-chonburi&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "カオキアオ動物園 入園チケット（パタヤ）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F338-khao-kheow-open-zoo-pattaya&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ノンヌット トロピカルガーデン 入園チケット（パタヤ）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F335-nong-nooch-tropical-garden-pattaya&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "水上マーケット体験（パタヤ）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F2920-floating-market-pattaya&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "アンダーウォーターワールドパタヤ 入館チケット",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F1106-underwater-world-pattaya&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "コロンビアピクチャーズアクアバース 入園チケット（パタヤ）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F85772-columbia-pictures-aquaverse-admission-ticket&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "パタヤ 貸切チャーター（ドライバー付き / SST提供）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F36045-pattaya-private-car-charter&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バンコク発・パタヤ 貸切チャーター",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F3174-pattaya-private-charter-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "サマエサン島 日帰りツアー（パタヤ発 / ドローン写真撮影・昼食付き）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F99883-join-pattaya-nemo-island-experience-drone-photos-lunch-pattaya&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ニモの世界へ飛び込もう！パタヤ発シュノーケリング体験",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F17219-snorkeling-experience-chaung-chan-islands-pattaya&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "アート イン パラダイス パタヤ ミュージアム チケット",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F337-art-in-paradise-pattaya&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "タッピアフローティングカフェ体験（パタヤ）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F58264-tappia-floating-cafe-pattaya-pattaya&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "モンスターアクアリウムパタヤ 入館チケット",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F74887-monster-aquarium-pattaya&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ティファニーズショー 公演チケット（パタヤ）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F336-tiffanys-show-pattaya&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-20",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → パタヤ（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Pattaya/?z=16726565&sub_id=web_pattaya",
+  "ad": true
+ },
+ {
+  "province_id": "TH-21",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "サメット島のホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=17222",
+  "ad": true
+ },
+ {
+  "province_id": "TH-21",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "ラヨーンのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=217",
+  "ad": true
+ },
+ {
+  "province_id": "TH-21",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "サメット島のホテルを探す",
+  "url": "https://www.trip.com/t/6u07TGiMyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-21",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "ラヨーンのホテルを探す",
+  "url": "https://www.trip.com/t/ZF51DWuLyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-21",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "サメット島5島または6島シュノーケリングツアー（ランチオプション付き",
+  "url": "https://gyg.me/YZX06Btx",
+  "ad": true
+ },
+ {
+  "province_id": "TH-21",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "パタヤ発サメット島ツアー（ディナー＆ファイヤーショー付き）",
+  "url": "https://gyg.me/UXtjDA4M",
+  "ad": true
+ },
+ {
+  "province_id": "TH-21",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコクまたはパタヤ発のパタヤ専用車チャーター",
+  "url": "https://gyg.me/Rkq7G2QB",
+  "ad": true
+ },
+ {
+  "province_id": "TH-21",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → サメット島（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Samet/?z=16726565&sub_id=web_kohsamet",
+  "ad": true
+ },
+ {
+  "province_id": "TH-21",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ラヨーン（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Rayong/?z=16726565&sub_id=web_rayong",
+  "ad": true
+ },
+ {
+  "province_id": "TH-23",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "チャーン島のホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=17023",
+  "ad": true
+ },
+ {
+  "province_id": "TH-23",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "クッド島のホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=21676",
+  "ad": true
+ },
+ {
+  "province_id": "TH-23",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "チャーン島のホテルを探す",
+  "url": "https://www.trip.com/t/R1WBDmgAzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-23",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "クッド島のホテルを探す",
+  "url": "https://www.trip.com/t/Vxoo96sBzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-23",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "クッド島：バンコクからのバスとカタマラン船による移動",
+  "url": "https://gyg.me/EvA6rF21",
+  "ad": true
+ },
+ {
+  "province_id": "TH-23",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → トラート（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Trat/?z=16726565&sub_id=web_trat",
+  "ad": true
+ },
+ {
+  "province_id": "TH-24",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バンコク寺院ツアー MyProGuide提供(ワット・パクナム／ピンクガネーシャ／ワット・サマン)",
+  "url": "https://affiliate.klook.com/sl/5bvxoHv",
+  "ad": true
+ },
+ {
+  "province_id": "TH-30",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "ナコンラチャシマのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=702243",
+  "ad": true
+ },
+ {
+  "province_id": "TH-30",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "ナコンラチャシマのホテルを探す",
+  "url": "https://www.trip.com/t/LgQtwtBCzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-30",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク発：カオ ヤイ国立公園 日帰りツアー",
+  "url": "https://gyg.me/EIrcpZmJ",
+  "ad": true
+ },
+ {
+  "province_id": "TH-30",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バンコク発カオヤイ国立公園1日ツアー",
+  "url": "https://affiliate.klook.com/sl/2sH8AFg",
+  "ad": true
+ },
+ {
+  "province_id": "TH-30",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ナコンラチャシマ（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Nakhon-Ratchasima/?z=16726565&sub_id=web_nakhonratchasima",
+  "ad": true
+ },
+ {
+  "province_id": "TH-31",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "ブリーラムのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=105938",
+  "ad": true
+ },
+ {
+  "province_id": "TH-31",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "ブリーラムのホテルを探す",
+  "url": "https://www.trip.com/t/fk9qpsNCzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-34",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "ウボンラーチャターニーのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=6771",
+  "ad": true
+ },
+ {
+  "province_id": "TH-34",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "ウボンラーチャターニーのホテルを探す",
+  "url": "https://www.trip.com/t/wQlYH5NCzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-40",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "コンケーンのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=7233",
+  "ad": true
+ },
+ {
+  "province_id": "TH-40",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "コンケーンのホテルを探す",
+  "url": "https://www.trip.com/t/QMKG6n0CzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-41",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "ウドンターニーのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=10787",
+  "ad": true
+ },
+ {
+  "province_id": "TH-41",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "ウドンターニーのホテルを探す",
+  "url": "https://www.trip.com/t/krsaiByBzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-41",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "UTH ウドンターニー空港 コーラル エグゼクティブ ラウンジ アクセス",
+  "url": "https://gyg.me/RmeZSRTS",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "チェンマイのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=7401",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "チェンマイのホテルを探す",
+  "url": "https://www.trip.com/t/x2KUFrYLyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "チェンマイ：カラーレ ナイト バザール ムエタイ 入場チケット",
+  "url": "https://gyg.me/qasr8FdF",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "2026年ランナー ランタン フェスティバル（チェンマイ・ランプーン）（公式）",
+  "url": "https://gyg.me/r9GDylMb",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "チェンマイ：旧市街ガイド付きトゥクトゥクツアー＆市場訪問",
+  "url": "https://gyg.me/0eG0T02l",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "チェンマイ：モン・クウェン、温泉、メーカンポン・ツアー",
+  "url": "https://gyg.me/ILWZ49So",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "チェンマイ：メーカンポン村、温泉、ボーサンツアー",
+  "url": "https://gyg.me/iUm9eACO",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "チェンマイ空港：お出迎え付きプライベート送迎",
+  "url": "https://gyg.me/KtLAgSkx",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "チェンマイ・ナイトサファリ：柔軟なピックアップ、チケット、送迎",
+  "url": "https://gyg.me/Fq3KxFUU",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "チェンマイ：カントークディナー体験（ホテル送迎付き）",
+  "url": "https://gyg.me/P7XBaB7C",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "チェンマイ：エレファント ジャングル サンクチュアリ、ランチと送迎付き",
+  "url": "https://gyg.me/TAHCyNEQ",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ムエタイ観戦チケット(チェンマイ／Chiang Mai Boxing Stadium提供)",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F97717-chiang-mai-boxing-muay-thai-stadium&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ムエタイ観戦チケット(チェンマイ／Kalare Boxing Stadium提供)",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F80769-chiangmai-kalare-night-bazaar-boxing-stadium-muay-thai&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ロイクラトン＆ランタンフェスティバル2026（ホライズンビレッジ チェンマイ）",
+  "url": "https://affiliate.klook.com/sl/1Zzey75",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "チェンマイ バン・オージャオ タイ伝統衣装体験＆写真撮影",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F28566-traditional-thai-costume-photography-experience-chiang-mai&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "カーチョーエレファントエコパーク 日帰りツアー（チェンマイ発）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F15060-chiang-mai-kerchor-elephant-eco-park-tour-chiang-mai&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "エレファントサンクチュアリ 半日or1日ツアー（チェンマイ / Elephant Dream Project提供）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F90394-1-day-join-elephant-sanctuary-chiang-mai&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "チェンマイ ナイト サファリ",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F1112-night-safari-park-chiang-mai&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "「カントークディナー＆カルチャーショー」チケット（チェンマイ）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F1180-khantoke-dinner-cultural-show-chiang-mai&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "エレファントジャングルサンクチュアリ 半日ツアー（チェンマイ）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F3631-elephant-jungle-sanctuary-chiang-mai&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-50",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → チェンマイ（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Chiang-Mai/?z=16726565&sub_id=web_chiangmai",
+  "ad": true
+ },
+ {
+  "province_id": "TH-57",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "チェンライのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=4234",
+  "ad": true
+ },
+ {
+  "province_id": "TH-57",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "チェンライのホテルを探す",
+  "url": "https://www.trip.com/t/7uhbNmdAzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-57",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "チェンマイ発：チェンライ寺院・ゴールデントライアングル＆ボートツアー",
+  "url": "https://gyg.me/S5TtOaPZ",
+  "ad": true
+ },
+ {
+  "province_id": "TH-57",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "チェンライ ホワイトテンプル・ブラックテンプル・ブルーテンプル 1日ツアー（チェンマイ発）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F80270-chiangrai-white-blue-black-temple-series-fullday-tour-from-chiangmai&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-57",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "チェンライ ホワイト寺院 & ブルー寺院 & ブラックハウスミュージアム & 温泉ツアー",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F73501-chiangrai-white-blue-black-temple-series-fullday-tour-from-chiangmai&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-57",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → チェンライ（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Chiang-Rai/?z=16726565&sub_id=web_chiangrai",
+  "ad": true
+ },
+ {
+  "province_id": "TH-58",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "パーイのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=78905",
+  "ad": true
+ },
+ {
+  "province_id": "TH-58",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "メーホンソーンのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=15395",
+  "ad": true
+ },
+ {
+  "province_id": "TH-58",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "パーイのホテルを探す",
+  "url": "https://www.trip.com/t/zDj4qGeAzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-58",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "メーホンソーンのホテルを探す",
+  "url": "https://www.trip.com/t/FYblt2nBzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-64",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "スコータイのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=12546",
+  "ad": true
+ },
+ {
+  "province_id": "TH-64",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "スコータイのホテルを探す",
+  "url": "https://www.trip.com/t/WMwBJOlBzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-64",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "スコータイ：ユネスコ世界遺産の半日プライベートツアーをご案内いたします",
+  "url": "https://gyg.me/R6CN7bwQ",
+  "ad": true
+ },
+ {
+  "province_id": "TH-64",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "スコータイ：スコータイ＆シーサッチャナライのプライベート日帰りツアー",
+  "url": "https://gyg.me/eY2vaCsk",
+  "ad": true
+ },
+ {
+  "province_id": "TH-64",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "シー サッチャナライ＆ランプーン経由のチェンマイ移動サービス",
+  "url": "https://gyg.me/ryUqxjs1",
+  "ad": true
+ },
+ {
+  "province_id": "TH-64",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "スコータイ：昼食付きの終日歴史公園サイクリング ツアー",
+  "url": "https://gyg.me/zAaWmjMx",
+  "ad": true
+ },
+ {
+  "province_id": "TH-64",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "プライベート送迎：スコータイホテルからスコータイ空港まで",
+  "url": "https://gyg.me/Tuv7pAgC",
+  "ad": true
+ },
+ {
+  "province_id": "TH-64",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → スコータイ（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Sukhothai/?z=16726565&sub_id=web_sukhothai",
+  "ad": true
+ },
+ {
+  "province_id": "TH-70",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコクダムヌン・サドゥアクとメークロン市場",
+  "url": "https://gyg.me/epX8u3m9",
+  "ad": true
+ },
+ {
+  "province_id": "TH-70",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ダムヌンサドゥアック水上マーケット・メークローン鉄道市場ツアー",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F3020-floating-markets-day-tour-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "カンチャナブリーのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=16223",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "カンチャナブリーのホテルを探す",
+  "url": "https://www.trip.com/t/ZOoOeBlLyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク発：クウェー川への歴史的な1日ツアー",
+  "url": "https://gyg.me/FndxNOQ4",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク発：カンチャナブリの線路市場と水上マーケットを訪問",
+  "url": "https://gyg.me/xWX4pd70",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "カンチャナブリ：エラワン滝＆見どころプライベートツアー",
+  "url": "https://gyg.me/GknxA33a",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "カンチャナブリ発：エラワン、ヘルファイア・パス、鉄道乗車",
+  "url": "https://gyg.me/587t5wpR",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク発：デス・レールウェイ&ヘルファイア・パスツアー（ランチ付き）",
+  "url": "https://gyg.me/4koEzEhe",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "カンチャナブリ：サイヨーク滝＆虎の洞窟寺（プライベート）",
+  "url": "https://gyg.me/5bq8jQdc",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク発：カンチャナブリ日帰りツアー（列車に乗車）",
+  "url": "https://gyg.me/q16SheiF",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "バンコク発：カンチャナブリー＆エラワン国立公園日帰りツアー",
+  "url": "https://gyg.me/hm9qaS2T",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "カンチャナブリー サファリパーク・クウェー川鉄橋 日帰りツアー",
+  "url": "https://affiliate.klook.com/sl/22JmQTi",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "エレファントサンクチュアリ・エラワン滝 1日ツアー",
+  "url": "https://affiliate.klook.com/sl/1LlmKkn",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "エラワン国立公園 滝・クウェー川 1日ツアー（カンチャナブリー）",
+  "url": "https://affiliate.klook.com/sl/139Nk3q",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バンコク リバークウェー橋 歴史マルチデイツアー",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F143843-full-day-kanchanaburi-with-death-railway-river-kwai&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "複数日 カンチャナブリー プライベートカスタムツアー（バンコク発）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F25876-kanchanaburi-multiple-days-private-custom-tour-bangkok&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "カンチャナブリー サファリパーク・クウェー川鉄橋 日帰りツアー（バンコク発）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F73965-kanchanaburi-safari-park-from-bangkok-by-ak-travel&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-71",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → カンチャナブリー（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Kanchanaburi/?z=16726565&sub_id=web_kanchanaburi",
+  "ad": true
+ },
+ {
+  "province_id": "TH-75",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ダムヌンサドゥアック水上マーケット・メークローン鉄道市場ツアー",
+  "url": "https://affiliate.klook.com/sl/2lesvZn",
+  "ad": true
+ },
+ {
+  "province_id": "TH-75",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "バンコク発 アンパワー・ホタル鑑賞ナイトツアー＆タイ衣装体験",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F135111-meet-up-with-firefly-on-boat-thai-costume-wearing-in-amphawa&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-75",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "アユタヤ・アンパワー プライベート日帰りツアー（バンコク）",
+  "url": "https://affiliate.klook.com/sl/1o5ZCUC",
+  "ad": true
+ },
+ {
+  "province_id": "TH-76",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "ホアヒン：歴史観光＆ペッチャブリーのグルメツアーをお楽しみください",
+  "url": "https://gyg.me/4SAZLGSj",
+  "ad": true
+ },
+ {
+  "province_id": "TH-76",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ペッチャブリー（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Phetchaburi/?z=16726565&sub_id=web_phetchaburi",
+  "ad": true
+ },
+ {
+  "province_id": "TH-77",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "ホアヒンのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=17019",
+  "ad": true
+ },
+ {
+  "province_id": "TH-77",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "ホアヒンのホテルを探す",
+  "url": "https://www.trip.com/t/3VYmpJjLyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-77",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ブラックマウンテンウォーターパーク 入園チケット（ホアヒン）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F3970-black-mountain-water-park-day-pass-hua-hin&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-77",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ホアヒン（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Hua-Hin/?z=16726565&sub_id=web_huahin",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "クラビのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=14865",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "ピピ島のホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=15878",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "クラビのホテルを探す",
+  "url": "https://www.trip.com/t/WmHA7ltLyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "ピピ島のホテルを探す",
+  "url": "https://www.trip.com/t/CsJhaGhMyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "クラビタイガーケーブ寺院、エメラルドプール、温泉ツアー",
+  "url": "https://gyg.me/okOoRsN5",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "クラビ：ロングテールボートツアー＆虎の洞窟寺＆サンセット",
+  "url": "https://gyg.me/I04ptEzV",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "クラビ：タイガーケーブ、温泉、エメラルドプールジャングルツアー",
+  "url": "https://gyg.me/q4IY3ABX",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "クラビのプライベートエスケープ：エメラルドオアシスと隠れた塩の泉",
+  "url": "https://gyg.me/k0yyQOsK",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "クラビ発：プライベートラグジュアリーロングテールボート",
+  "url": "https://gyg.me/Ikn3TPkx",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "クラビ：美しい自然を巡る 1 時間の ATV アドベンチャー",
+  "url": "https://gyg.me/qufdXmj6",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "クラビ：クラビ国際空港（KBV）プライベート送迎サービスをご利用ください",
+  "url": "https://gyg.me/cwRBlBf7",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "クラビ：アオ・タラネ・マングローブ林をカヤックで探検",
+  "url": "https://gyg.me/1jVJbz0I",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "クラビ：ロングテール ボートで行く 4 島めぐりプレミアム日帰りツアー（ランチ付き）",
+  "url": "https://gyg.me/ZsoPkVBH",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ライレイビーチ ロッククライミング体験（King Climbers提供）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F25995-rock-climbing-courses-railay-beach&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "クラビ発ホン島日帰りツアー",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F1434-koh-hong-day-tour-krabi-speedboat-longtail-boat-krabi&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "【プーケット発】ジェームズ・ボンド島、パンガー湾、ホン島ツアー",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F3227-james-bond-day-tour-big-boat-longtail-speedboat&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "フェリー乗船チケット（プーケット⇔ピピ島⇔クラビ / Andaman Wave Master提供）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F6626-andaman-wave-master-one-way-ticket-phuket-phi-phi-island&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "エメラルドプール・ワレラックホットスプリング 日帰りツアー（クラビ発）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F83154-join-krabi-outback-explorer-emerald-pool-wareerak-hotspring-krabi&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ピピ島、マヤ島、バンブー島 スピードボート日帰りツアー",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F6556-phi-phi-island-snorkeling-day-trip-phuket&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "プーケット：プレミアム・スピード・カタマランで行くピピ島、マヤ湾、バンブー島、マイトン島ツアー",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F138073-phuket-phi-phi-island-day-tour-by-speedboat-catamaran&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "クラビ 貸切チャーター（TTD Global提供）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F23313-private-car-charter-krabi&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → クラビ（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Krabi/?z=16726565&sub_id=web_krabi",
+  "ad": true
+ },
+ {
+  "province_id": "TH-82",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "プーケット：ジェームズボンド島の豪華サンセットクルーズ",
+  "url": "https://gyg.me/8svkyjNs",
+  "ad": true
+ },
+ {
+  "province_id": "TH-82",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "プーケット発：パンガー湾、ジェームズ・ボンド島、シーカヌー日帰りツアー",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F76625-join-in-james-bond-by-chic-chic&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "プーケットのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=16056",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "プーケットのホテルを探す",
+  "url": "https://www.trip.com/t/yxTMMdZLyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "プーケット：スリンビーチでのカップル写真撮影",
+  "url": "https://gyg.me/PWqJp2td",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "プーケット：コーラル島＆ラチャ島 カタマラン船ツアー ランチ付き",
+  "url": "https://gyg.me/pW0LkKhR",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "プーケット：カーニバル マジック チケット（ディナーと送迎付き）",
+  "url": "https://gyg.me/9f1mDmyZ",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "サイアムニラミット 鑑賞チケット（プーケット）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F295-siam-niramit-phuket&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "アクアリアプーケット 入館チケット",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F26631-aquaria-phuket-ticket&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ヨナビーチクラブ体験（プーケット）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F85999-yona-beach-club-phuket-thailand&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "プーケット半日市内ツアー",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F60029-phuket-city-join-half-day-tour&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "アンダマンダプーケット ウォーターパーク チケット（プーケット）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F71806-andamanda-phuket-admission-phuket&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "カーニバルマジックプーケット 入園チケット",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F76919-carnival-magic-phuket-ticket&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "サイモンキャバレー 公演チケット（プーケット パトン）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F292-simon-cabaret-show-phuket&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "Travstoreオリジナル プーケット島探検ツアー",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F25055-phuket-half-day-tour&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "ハヌマンワールド ジップラインアドベンチャー（プーケット）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F3732-zipline-adventure-hanuman-world-phuket-skywalk&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-83",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → プーケット（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Phuket/?z=16726565&sub_id=web_phuket",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "タオ島のホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=17389",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "サムイ島のホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=17198",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "パンガン島のホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=17402",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "タオ島のホテルを探す",
+  "url": "https://www.trip.com/t/mIFH4SbAzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "サムイ島のホテルを探す",
+  "url": "https://www.trip.com/t/grFLHPvLyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "パンガン島のホテルを探す",
+  "url": "https://www.trip.com/t/ybYURFcAzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "カオソック：チャオラン湖でのプライベート ロングテール ボート ツアー",
+  "url": "https://gyg.me/XPWRJm0a",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "サムイ島：展望スポット、象、ピッグアイランド、シュノーケリング＆ランチ",
+  "url": "https://gyg.me/xZX8LWsr",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "サムイ島国際空港（USM）：島内のプライベート移動サービスをご利用ください",
+  "url": "https://gyg.me/CURxFrqs",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "サムイ空港送迎",
+  "url": "https://gyg.me/YT51iHFP",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "URT空港から：コサムイ/コパンガンへの共有送迎サービス",
+  "url": "https://gyg.me/Rqvvj3Nb",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "サムイ島：オーバーラップストーン、タン島、ピッグアイランドの日帰りツアー（昼食付き）",
+  "url": "https://gyg.me/KYS50LfY",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "サムイ島：スラータニーへの移動サービス",
+  "url": "https://gyg.me/QidMdtna",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "スラータニー発：サムイ島行きの片道フェリー",
+  "url": "https://gyg.me/WoBq7wt6",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "コー・サムイ：半日クルーズ（昼食つき）",
+  "url": "https://gyg.me/gUZ8Z5K7",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "サムイ島：エレファント ホーム サンクチュアリ エシカル ツアー 送迎付き",
+  "url": "https://gyg.me/AIGJrcY1",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "タオ島・ナンユアン島・パガン島 日帰りアイランドホッピングツアー（サムイ発）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F73970-koh-tao-koh-nangyuan-koh-pha-ngan-from-samui&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "タオ島＆ナンユアン島半日ガイド付きシュノーケリング体験",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F82280-join-snorkel-tour-koh-nangyuan-hidden-bays-koh-tao-suratthani&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "サムイ島 貸切チャーター",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F75322-half-day-koh-samui-private-car-charter-charter&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "オフロードATVツアー（X-Quad Samui提供）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F4586-x-quad-off-road-experience-koh-samui&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "サムイ エレファント ホーム 餌やり体験",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F40866-elephant-feeding-experience-samui&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "ツアー",
+  "service": "Klook",
+  "name": "フルムーンパーティー スピードボート乗船チケット（サムイ島⇔パンガン島）",
+  "url": "https://affiliate.klook.com/redirect?aid=130894&_currency=JPY&k_site=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F84179-shared-transfer-full-moon-party-speedboat-ticket-samui-island-pha-ngan-island-surat-thani-province&aff_label1=blog",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → スラータニー（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Surat-Thani/?z=16726565&sub_id=web_suratthani",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → タオ島（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Tao/?z=16726565&sub_id=web_kohtao",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → サムイ島（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Samui/?z=16726565&sub_id=web_kohsamui",
+  "ad": true
+ },
+ {
+  "province_id": "TH-84",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → パンガン島（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Phangan/?z=16726565&sub_id=web_kohphangan",
+  "ad": true
+ },
+ {
+  "province_id": "TH-85",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "ラノーンのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=1037",
+  "ad": true
+ },
+ {
+  "province_id": "TH-85",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "ラノーンのホテルを探す",
+  "url": "https://www.trip.com/t/MwmxnLJCzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-86",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "チュンポンのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=17383",
+  "ad": true
+ },
+ {
+  "province_id": "TH-86",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "チュンポンのホテルを探す",
+  "url": "https://www.trip.com/t/w1c1IKACzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-90",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "ソンクラーのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=17392",
+  "ad": true
+ },
+ {
+  "province_id": "TH-90",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "ハートヤイ(ハジャイ)のホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=9312",
+  "ad": true
+ },
+ {
+  "province_id": "TH-90",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "ソンクラーのホテルを探す",
+  "url": "https://www.trip.com/t/7CRa1g4CzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-90",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "ハートヤイ(ハジャイ)のホテルを探す",
+  "url": "https://www.trip.com/t/WMAPxpsLyV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-90",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ハートヤイ（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Hat-Yai/?z=16726565&sub_id=web_hatyai",
+  "ad": true
+ },
+ {
+  "province_id": "TH-91",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "サトゥーンのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=17797",
+  "ad": true
+ },
+ {
+  "province_id": "TH-91",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "サトゥーンのホテルを探す",
+  "url": "https://www.trip.com/t/q2HMW2HCzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-91",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → リペ島（バス・列車・フェリー）",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Lipe-Immigration-point/?z=16726565&sub_id=web_kohlipe",
+  "ad": true
+ },
+ {
+  "province_id": "TH-92",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "トランのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=4682",
+  "ad": true
+ },
+ {
+  "province_id": "TH-92",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "トランのホテルを探す",
+  "url": "https://www.trip.com/t/U6k7vF3CzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-92",
+  "kind": "ツアー",
+  "service": "GetYourGuide",
+  "name": "トラン：クラダン島とチュエアク島へのフルデイ・ビッグボート・アドベンチャー",
+  "url": "https://gyg.me/4TBpWban",
+  "ad": true
+ },
+ {
+  "province_id": "TH-96",
+  "kind": "ホテル",
+  "service": "Agoda",
+  "name": "ナラーティワートのホテルを探す",
+  "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1886448&city=21529",
+  "ad": true
+ },
+ {
+  "province_id": "TH-96",
+  "kind": "ホテル",
+  "service": "Trip.com",
+  "name": "ナラーティワートのホテルを探す",
+  "url": "https://www.trip.com/t/rqKA5mPCzV2",
+  "ad": true
+ }
+]
