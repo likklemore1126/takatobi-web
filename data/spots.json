@@ -3252,5 +3252,1593 @@
   "photo_ids": [
    "IMG-PKN-003"
   ]
+ },
+ {
+  "id": "TH-30-SP-01",
+  "province_id": "TH-30",
+  "name_ja": "ピマーイ歴史公園",
+  "name_official": "Phimai Historical Park / อุทยานประวัติศาสตร์พิมาย",
+  "type": "遺跡",
+  "area": "ピマーイ郡",
+  "facts": "ピマーイ郡にある、クメール時代の大きく美しい遺跡です。多くのクメール遺跡が東を向くのに対し、ピマーイの遺跡は南を向いて建てられています。アンコール王朝の都から延びる道が、南からピマーイに入っていたためと考えられています。",
+  "highlights": "11世紀ごろ（スーリヤヴァルマン1世の時代）に建て始められたとされ、大乗仏教の寺院として造られました。ナーガ（蛇神）の欄干の橋や門などを見学できます。近くのピマーイ国立博物館とあわせて訪れるのがおすすめです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/อุทยานประวัติศาสตร์พิมาย",
+  "source_ids": [
+   "SRC-TH-30-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-NMA-001"
+  ]
+ },
+ {
+  "id": "TH-30-SP-02",
+  "province_id": "TH-30",
+  "name_ja": "ピマーイ国立博物館",
+  "name_official": "Phimai National Museum / พิพิธภัณฑสถานแห่งชาติ พิมาย",
+  "type": "博物館",
+  "area": "ピマーイ郡",
+  "facts": "ピマーイの遺跡の約300m手前、ターソンクラーン橋の近くにある博物館で、コラート市街からは約60kmです。東北部の南側で見つかった土器、古代の人骨、石や青銅の道具、ドヴァーラヴァティー様式の結界石、クメール様式のまぐさ石などを展示しています。",
+  "highlights": "ピマーイの遺跡の近くで見つかったジャヤヴァルマン7世の像が、この博物館のいちばんの見どころです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phimai-national-museum",
+  "source_ids": [
+   "SRC-TH-30-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-NMA-002"
+  ]
+ },
+ {
+  "id": "TH-30-SP-03",
+  "province_id": "TH-30",
+  "name_ja": "ターオ・スラナリー像",
+  "name_official": "Thao Suranari Monument / อนุสาวรีย์ท้าวสุรนารี",
+  "type": "記念像",
+  "area": "ムアン・ナコーンラーチャシーマー郡",
+  "facts": "ラーチャダムヌーン通りとチュムポン通りの間に立つ記念像で、1934年に完成しました。1826年、ヴィエンチャンの軍にコラートの人々が連れ去られようとしたとき、副知事の妻クンイン・モーが策を立て、人々とともに立ち向かったと伝えられています。",
+  "highlights": "のちにラーマ3世から「ターオ・スラナリー」の称号を授かりました。像は勇気と愛国心の象徴として、多くの人がお参りに訪れます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/thao-suranari-monument",
+  "source_ids": [
+   "SRC-TH-30-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-NMA-003"
+  ]
+ },
+ {
+  "id": "TH-30-SP-04",
+  "province_id": "TH-30",
+  "name_ja": "ワット・サーラーローイ",
+  "name_official": "Wat Sala Loi / วัดศาลาลอย",
+  "type": "寺院",
+  "area": "ムアン・ナコーンラーチャシーマー郡（旧市街の堀沿い）",
+  "facts": "旧市街の堀沿いの道にある寺で、1827年にターオ・スラナリーと夫の副知事が建てました。布薩堂は、波の上を進む中国のジャンク船をかたどった建物で、1973年にシャム建築家協会などから賞を受けています。",
+  "highlights": "正面はダーンクウィアン焼きのタイルで、仏が魔を降す場面が飾られています。扉には、ヴェッサンタラ・ジャータカの13の場面が浮き彫りの金属で表されています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-sala-loi",
+  "source_ids": [
+   "SRC-TH-30-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-NMA-004"
+  ]
+ },
+ {
+  "id": "TH-30-SP-05",
+  "province_id": "TH-30",
+  "name_ja": "カオヤイ国立公園",
+  "name_official": "Khao Yai National Park / อุทยานแห่งชาติเขาใหญ่",
+  "type": "国立公園",
+  "area": "パークチョン郡ほか（4県にまたがる）",
+  "facts": "ナコーンラーチャシーマー、プラーチーンブリー、ナコーンナーヨック、サラブリーの4県にまたがる国立公園で、1962年9月18日にタイで最初の国立公園に指定されました。ASEAN遺産公園で、2005年にはユネスコの世界遺産に登録されています。",
+  "highlights": "ゾウやシカ、ガウル（野牛）などの野生動物がよく見られます。コンケーオ滝やサイソーン貯水池などの見どころがあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khao-yai-national-park-2",
+  "source_ids": [
+   "SRC-TH-30-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-NMA-005"
+  ]
+ },
+ {
+  "id": "TH-31-SP-01",
+  "province_id": "TH-31",
+  "name_ja": "パノムルン歴史公園",
+  "name_official": "Phanom Rung Historical Park / อุทยานประวัติศาสตร์พนมรุ้ง",
+  "type": "遺跡",
+  "area": "チャルームプラキアット郡タペック地区",
+  "facts": "標高約350mの死火山の上に建つ、千年以上前のクメールの遺跡です。もとはヒンドゥー教のシヴァ神をまつる聖地で、のちに仏教の聖地になりました。「パノムルン」はクメール語で「大きな山」という意味です。",
+  "highlights": "山の上の祠堂は、シヴァ神の住まいとされるカイラス山を表しているとされます。太陽が祠堂の門の並びとまっすぐ重なる日の出・日の入りの名所としても知られています（見られる日は毎年の発表を確認）。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phanom-rung-historical-park",
+  "source_ids": [
+   "SRC-TH-31-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-BRM-001"
+  ]
+ },
+ {
+  "id": "TH-31-SP-02",
+  "province_id": "TH-31",
+  "name_ja": "ムアンタム遺跡",
+  "name_official": "Prasat Hin Mueang Tam / ปราสาทหินเมืองต่ำ",
+  "type": "遺跡",
+  "area": "プラコーンチャイ郡チョーラケーマーク地区",
+  "facts": "パノムルンから8kmにある、ヒンドゥー教の聖地として建てられたクメールの遺跡です。11〜12世紀ごろの建造と考えられ、レンガの塔5基が同じラテライトの基壇の上に2列に並んでいます。",
+  "highlights": "前列3基・後列2基の塔が互い違いに並ぶため、5基すべてを一度に見られます。ラテライトの塀や砂岩の門（ゴープラ）、回廊と塀の間の池も見どころです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ปราสาทหินเมืองต่ำ",
+  "source_ids": [
+   "SRC-TH-31-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-BRM-002"
+  ]
+ },
+ {
+  "id": "TH-31-SP-03",
+  "province_id": "TH-31",
+  "name_ja": "カオクラドーン",
+  "name_official": "Khao Kradong / เขากระโดง",
+  "type": "自然・寺院",
+  "area": "ムアン・ブリーラム郡サメット地区",
+  "facts": "標高265mの死火山で、火口の跡がはっきり見られます。名前は山の形から、クメール語で「亀の甲羅」を意味する言葉に由来します。",
+  "highlights": "山頂には金色の大仏プラ・スパッタラボピットが座り、ブリーラムの町を見渡せます。ふもとから297段のナーガの階段で上れます。火口には遊歩道と吊り橋があり、手前のクラドーン貯水池はのんびり過ごせる場所です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phukhaofai-kradong-non-hunting-area",
+  "source_ids": [
+   "SRC-TH-31-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-BRM-003"
+  ]
+ },
+ {
+  "id": "TH-31-SP-04",
+  "province_id": "TH-31",
+  "name_ja": "チャン・インターナショナル・サーキット",
+  "name_official": "Chang International Circuit",
+  "type": "サーキット",
+  "area": "ムアン・ブリーラム郡",
+  "facts": "国際自動車連盟（FIA）のグレード2の基準を満たすレース場で、F3やGTのレースを開催できます。国際モーターサイクリズム連盟（FIM）のグレードAの基準も満たし、MotoGPやスーパーバイク世界選手権を開催できます。",
+  "highlights": "レースが開かれる日は多くの観戦客でにぎわいます（開催日程は公式サイトで確認）。",
+  "official_url": "https://www.tourismthailand.org/Attraction/chang-international-circuit",
+  "source_ids": [
+   "SRC-TH-31-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-32-SP-01",
+  "province_id": "TH-32",
+  "name_ja": "タークラーン村（ゾウの村）",
+  "name_official": "Ban Ta Klang Elephant Village / หมู่บ้านช้างบ้านตากลาง",
+  "type": "村・ゾウ",
+  "area": "タートゥーム郡クラポー地区",
+  "facts": "タークラーン村は、野生のゾウを捕らえ、慣らし、育てる技にたけたスワイ（クイ）の人々の村です。村人はゾウを友として育て、同じ屋根の下で眠り、家族のように暮らしてきました。",
+  "highlights": "村の人々は今も、毎年の県のゾウ祭り（エレファント・ラウンドアップ）に向けてゾウを育て、訓練しています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/surin-elephant-village",
+  "source_ids": [
+   "SRC-TH-32-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-32-SP-02",
+  "province_id": "TH-32",
+  "name_ja": "シーコーラプーム遺跡",
+  "name_official": "Prasat Sikhoraphum / ปราสาทศีขรภูมิ",
+  "type": "遺跡",
+  "area": "シーコーラプーム郡ラガェーン地区",
+  "facts": "11〜12世紀のバプーオン様式からアンコール・ワット様式の美術を伝えるクメールの遺跡です。シヴァ派のヒンドゥー教の聖地として建てられ、17〜18世紀ごろに上座部仏教の寺になりました。",
+  "highlights": "同じラテライトの基壇の上に、中央の塔と四隅の塔の計5基のレンガの塔が並びます。中央の塔の入り口の上には、踊るシヴァ神（ナタラージャ）を彫った砂岩のまぐさ石があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/sikornpoom-castle",
+  "source_ids": [
+   "SRC-TH-32-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SRN-001"
+  ]
+ },
+ {
+  "id": "TH-32-SP-03",
+  "province_id": "TH-32",
+  "name_ja": "タームアン遺跡群",
+  "name_official": "Prasat Ta Muen Thom Archaeological Site / ปราสาทตาเมือนธม",
+  "type": "遺跡",
+  "area": "パノムドンラック郡タームアン地区（カンボジア国境）",
+  "facts": "カンボジアとの国境にあるクメールの遺跡で、3つの建物が近くに並んでいます。",
+  "highlights": "ジャヤヴァルマン7世が建てた旅人の宿18か所のひとつとされるプラーサート・タームアン、13世紀に建てられ地域の病院の祠だったタームアントート、そしてタームアントムから成ります。国境地帯のため、訪問前に立ち入りの可否を必ず確認しましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/prasat-ta-muen-thom-archaeological-site",
+  "source_ids": [
+   "SRC-TH-32-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SRN-002"
+  ]
+ },
+ {
+  "id": "TH-32-SP-04",
+  "province_id": "TH-32",
+  "name_ja": "ターサワーン村（ヨックトーンのシルク）",
+  "name_official": "Ancient Yok Thong Silk Weaving Village, Ban Tha Sawang",
+  "type": "村・シルク",
+  "area": "ムアン・スリン郡ターサワーン地区",
+  "facts": "昔のタイ王宮の高級な織物を守り、復元してきた織物グループ「チャンソマー」で知られる村です。宮廷の模様と村の織りの技を組み合わせた細かな模様の布は、世界的に知られています。",
+  "highlights": "細く軽いシルクの糸を、ラックの赤、植物の黄、藍の3色で自然に染めます。1,416本もの綜絖（そうこう）を使って模様を織り出します。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ancient-yok-thong-silk-weaving-village-ban-tha-sawang",
+  "source_ids": [
+   "SRC-TH-32-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-32-SP-05",
+  "province_id": "TH-32",
+  "name_ja": "スリン国立博物館",
+  "name_official": "Surin National Museum / พิพิธภัณฑสถานแห่งชาติ สุรินทร์",
+  "type": "博物館",
+  "area": "ムアン・スリン郡チャニアン地区",
+  "facts": "スリンの過去から現在までの歴史を紹介する博物館で、4つの建物がつながっています。",
+  "highlights": "県の自然や歴史、文化などを5つの展示に分けて紹介しています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/surin-national-museum",
+  "source_ids": [
+   "SRC-TH-32-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-33-SP-01",
+  "province_id": "TH-33",
+  "name_ja": "ワット・ラーンクアット（ガラス瓶の寺）",
+  "name_official": "Wat Pa Maha Chedi Kaeo (Wat Lan Khuat) / วัดป่ามหาเจดีย์แก้ว",
+  "type": "寺院",
+  "area": "クンハン郡",
+  "facts": "人々から寄付された100万本以上の色とりどりのガラス瓶で建物が造られた寺です。",
+  "highlights": "池の中に建つ布薩堂がとくに美しく、中には白い玉の仏像がまつられています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-pa-maha-chedi-kaeo-or-wat-lan-khuat",
+  "source_ids": [
+   "SRC-TH-33-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SSK-001"
+  ]
+ },
+ {
+  "id": "TH-33-SP-02",
+  "province_id": "TH-33",
+  "name_ja": "サカムペーンヤイ遺跡",
+  "name_official": "Prasat Sa Kamphaeng Yai / ปราสาทสระกำแพงใหญ่",
+  "type": "遺跡",
+  "area": "ウトゥムポンピサイ郡サカムペーンヤイ地区",
+  "facts": "ワット・サカムペーンヤイの境内にある、県で最も大きく完全な形のクメール遺跡です。同じ基壇の上に3つの塔が南北に並び、東を向いています。",
+  "highlights": "中央の塔の入り口の上には、エラワン象に乗るインドラ神を彫ったまぐさ石があります。北の建物には横たわるヴィシュヌ神、南の建物には牛のナンディンに座るシヴァ神とウマー神のまぐさ石があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/sa-kamphaeng-yai-khmer-ruins",
+  "source_ids": [
+   "SRC-TH-33-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SSK-002"
+  ]
+ },
+ {
+  "id": "TH-33-SP-03",
+  "province_id": "TH-33",
+  "name_ja": "サカムペーンノーイ遺跡",
+  "name_official": "Prasat Sa Kamphaeng Noi / ปราสาทสระกำแพงน้อย",
+  "type": "遺跡",
+  "area": "ムアン・シーサケート郡（市街から約8km）",
+  "facts": "ラテライトの塔と礼拝堂がラテライトの壁に囲まれた遺跡で、前には大きな池があります。市街から約8kmです。",
+  "highlights": "11世紀ごろに宗教施設として建てられ、のちのジャヤヴァルマン7世の時代に、地域の病院（アーローカヤサーラー）として使われたとされます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/sa-kamphaeng-noi-khmer-ruins",
+  "source_ids": [
+   "SRC-TH-33-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SSK-003"
+  ]
+ },
+ {
+  "id": "TH-33-SP-04",
+  "province_id": "TH-33",
+  "name_ja": "カオプラウィハーン国立公園（パーモーイーデーン）",
+  "name_official": "Khao Phra Wihan National Park / Pha Mo I-Daeng",
+  "type": "国立公園・展望地",
+  "area": "カンタララック郡（カンボジア国境）",
+  "facts": "タイとカンボジアの国境に沿って、ドンラック山脈の高い崖と森が広がる国立公園です。1998年3月20日に、タイで83番目の国立公園になりました。",
+  "highlights": "国境の崖パーモーイーデーンからは、カンボジアの広い森とプレアヴィヒア寺院を見渡せます。近くには、3体の神を彫った赤い砂岩の浮き彫りや2基の砂岩の仏塔があります。国境地帯のため、訪問前に開園状況を必ず確認しましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khao-phra-viharn-national-park",
+  "source_ids": [
+   "SRC-TH-33-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SSK-004"
+  ]
+ },
+ {
+  "id": "TH-34-SP-01",
+  "province_id": "TH-34",
+  "name_ja": "パーテム国立公園",
+  "name_official": "Pha Taem National Park / อุทยานแห่งชาติผาแต้ม",
+  "type": "国立公園",
+  "area": "コーンチアム郡ほか",
+  "facts": "コーンチアム郡などにまたがる約340km²の国立公園で、メコン川を境にラオスと接しています。高原と丘が広がり、地面が裂けてできた切り立った崖があります。",
+  "highlights": "崖に残る先史時代の壁画で知られています。公園の入り口の手前には奇岩サオチャリエンがあり、岩場には花が咲き、変わった形の砂岩が点在しています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/pha-taem-national-park",
+  "source_ids": [
+   "SRC-TH-34-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-UBN-001"
+  ]
+ },
+ {
+  "id": "TH-34-SP-02",
+  "province_id": "TH-34",
+  "name_ja": "サームパンボーク",
+  "name_official": "Kaeng Sam Phan Bok / แก่งสามพันโบก",
+  "type": "自然・川の岩場",
+  "area": "ポーサイ郡ソンコーン村",
+  "facts": "メコン川の中にある岩場です。増水期の渦巻く流れに削られて3,000以上の穴（ボーク）ができ、「メコンのグランドキャニオン」と呼ばれています。",
+  "highlights": "水位が下がる乾季に姿を現し、12月から5月が訪れるのに最もよい時期です。犬の頭のような形の岩もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/kaeng-sam-phan-bok",
+  "source_ids": [
+   "SRC-TH-34-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-UBN-002"
+  ]
+ },
+ {
+  "id": "TH-34-SP-03",
+  "province_id": "TH-34",
+  "name_ja": "ワット・シリントーン・ワララーム（プープラーオ）",
+  "name_official": "Wat Sirindhorn Wararam Phu Phrao / วัดสิรินธรวรารามภูพร้าว",
+  "type": "寺院・展望地",
+  "area": "シリントーン郡チョーンメック地区",
+  "facts": "プープラーオ山の上にある寺です。光る布薩堂の建築が美しく、裏側に描かれたピンクの花の木の絵が、夕暮れになると光って浮かび上がります。",
+  "highlights": "山の上にあるため、貯水池やチョーンメックの国境検問所を見渡す展望地にもなっています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-sirindhorn-wararam-phu-phrao",
+  "source_ids": [
+   "SRC-TH-34-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-UBN-003"
+  ]
+ },
+ {
+  "id": "TH-34-SP-04",
+  "province_id": "TH-34",
+  "name_ja": "ワット・ノーンパーポン",
+  "name_official": "Wat Nong Pa Phong / วัดหนองป่าพง",
+  "type": "寺院",
+  "area": "ワーリンチャムラープ郡ノンプン地区",
+  "facts": "1954年に高僧ルアンプー・チャー（アーチャン・チャー）が開いた森の寺です。",
+  "highlights": "ルアンプー・チャーの遺品やろう人形を展示する博物館と、荼毘に付された場所に建つ仏塔チェーディー・シー・ポーティヤーンがあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-nong-pa-phong",
+  "source_ids": [
+   "SRC-TH-34-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-UBN-004"
+  ]
+ },
+ {
+  "id": "TH-34-SP-05",
+  "province_id": "TH-34",
+  "name_ja": "ワット・トゥンシームアン",
+  "name_official": "Wat Thung Si Mueang / วัดทุ่งศรีเมือง",
+  "type": "寺院",
+  "area": "ムアン・ウボンラーチャターニー郡",
+  "facts": "ラーマ3世の時代（1824〜1851年）に、仏足跡の複製をまつるために建てられた寺です。",
+  "highlights": "見どころは池の中に高床で建つ木造の経蔵（ホー・トライ）で、経典をアリやシロアリから守るため水の上に建てられました。ラオスとラッタナコーシンの様式が混ざった建築です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-thung-si-mueang",
+  "source_ids": [
+   "SRC-TH-34-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-UBN-005"
+  ]
+ },
+ {
+  "id": "TH-35-SP-01",
+  "province_id": "TH-35",
+  "name_ja": "パヤーカンカーク博物館（カエルの博物館）",
+  "name_official": "Phaya Khan Khak Museum / พิพิธภัณฑ์พญาคันคาก",
+  "type": "博物館",
+  "area": "ムアン・ヤソートーン郡（ラムトゥアン貯水池のほとり）",
+  "facts": "ラムトゥアン貯水池のほとりにある、巨大なヒキガエルの形をした5階建ての建物です。",
+  "highlights": "ヒキガエルの王パヤーカンカークと天の神パヤーテーンの戦い（ロケット祭りの起こり）の物語、ヒキガエルの生態、イサーンの12の功徳の行事（ヒート・シップソーン）を展示しています。カエルの口の部分からは町や川を眺められます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phaya-khan-khak-museum",
+  "source_ids": [
+   "SRC-TH-35-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-YST-001"
+  ]
+ },
+ {
+  "id": "TH-35-SP-02",
+  "province_id": "TH-35",
+  "name_ja": "シータン村（キットまくらの村）",
+  "name_official": "Khit Pillow at Ban Si Than / บ้านศรีฐาน",
+  "type": "村・手工芸",
+  "area": "パーティウ郡（町から約20km）",
+  "facts": "長方形や三角形のタイ式のまくら（キットまくら）を作る村です。稲刈りのあとの農閑期に、農家の人々がまくらを作って収入の助けにしています。",
+  "highlights": "まくらを作る様子を見学したり、店で買い物をしたりできます。町からアムナートチャルーン方面へ約20kmです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khit-pillow-at-ban-sri-than",
+  "source_ids": [
+   "SRC-TH-35-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-35-SP-03",
+  "province_id": "TH-35",
+  "name_ja": "プラタート・ゴンカーオノーイ",
+  "name_official": "Phra That Kong Khao Noi / พระธาตุก่องข้าวน้อยฆ่าแม่",
+  "type": "仏塔",
+  "area": "ムアン・ヤソートーン郡タートトーン地区（町から約9km）",
+  "facts": "アユタヤ時代後期に建てられたとされる、四角いレンガの小さな仏塔です。田んぼの中に立ち、レンガの塀に囲まれています。",
+  "highlights": "弁当のもち米が少ないと怒って母をあやめてしまった若者が、食べきれないほど詰まっていたことに気づいて悔い、建てたという言い伝えが残ります。町から約9kmです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phra-that-kong-khao-noi",
+  "source_ids": [
+   "SRC-TH-35-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-YST-002"
+  ]
+ },
+ {
+  "id": "TH-35-SP-04",
+  "province_id": "TH-35",
+  "name_ja": "ワット・マハータート（プラタート・ヤソートーン）",
+  "name_official": "Wat Maha That Yasothon / วัดมหาธาตุ ยโสธร",
+  "type": "寺院",
+  "area": "ムアン・ヤソートーン郡",
+  "facts": "町の中心にある県の重要な寺です。四角い古い仏塔プラタート・ヤソートーン（プラタート・アノン）は、先端がナコーンパノムのプラタート・パノムに似た、ラオス様式の塔です。",
+  "highlights": "アーナンダの遺骨をまつるとされ、ヴィエンチャンから人々を率いてこの地に移り住んだ大臣が建てたと伝えられます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-maha-that-yasothorn",
+  "source_ids": [
+   "SRC-TH-35-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-YST-003"
+  ]
+ },
+ {
+  "id": "TH-36-SP-01",
+  "province_id": "TH-36",
+  "name_ja": "サイトーン国立公園",
+  "name_official": "Sai Thong National Park / อุทยานแห่งชาติไทรทอง",
+  "type": "国立公園・滝",
+  "area": "ノーンブアラウェー郡ほか",
+  "facts": "パンフーイ山脈の森を守る国立公園で、チー川の支流の源になっています。",
+  "highlights": "高さ5mのサイトーン滝の前には大きな滝つぼがあり、水遊びができます。滝から2kmの自然歩道を上ると、高さ20m・幅50mのチュアンチョム滝があります。6月から8月ごろには、クラチアオの花畑を歩いて見られます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/อุทยานแห่งชาติไทรทอง-13",
+  "source_ids": [
+   "SRC-TH-36-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-CPM-001"
+  ]
+ },
+ {
+  "id": "TH-36-SP-02",
+  "province_id": "TH-36",
+  "name_ja": "パーヒンガーム国立公園",
+  "name_official": "Pa Hin Ngam National Park / อุทยานแห่งชาติป่าหินงาม",
+  "type": "国立公園",
+  "area": "テープサティット郡",
+  "facts": "くぎや蛇の頭、古い城のような形の大きな岩が点在する国立公園です。",
+  "highlights": "7月ごろの雨季の初めには、クラチアオのピンクの花が一面に咲きます。崖のスットペンディンからは、東北部と中部をつなぐ広い景色を見渡せます。冬には岩の割れ目からランの花も咲きます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/pa-hin-ngam-national-park",
+  "source_ids": [
+   "SRC-TH-36-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-CPM-002"
+  ]
+ },
+ {
+  "id": "TH-36-SP-03",
+  "province_id": "TH-36",
+  "name_ja": "モーヒンカーオ",
+  "name_official": "Mo Hin Khao / มอหินขาว",
+  "type": "自然・奇岩",
+  "area": "ムアン・チャイヤプーム郡（プーレーンカー国立公園内）",
+  "facts": "プーレーンカー国立公園の中にある、白い砂岩の大きな岩が並ぶ場所で、「タイのストーンヘンジ」とも呼ばれています。仏日の夜に5つの岩から白い光が出るという話から、名前が付いたとされます。",
+  "highlights": "冬には、自然が造った岩の姿とあわせて野の花も楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/mo-hin-khao",
+  "source_ids": [
+   "SRC-TH-36-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-CPM-003"
+  ]
+ },
+ {
+  "id": "TH-36-SP-04",
+  "province_id": "TH-36",
+  "name_ja": "チャオポー・プラヤーレーの祠",
+  "name_official": "Chaopho Phraya Lae Shrine / ศาลเจ้าพ่อพญาแล",
+  "type": "祠・史跡",
+  "area": "ムアン・チャイヤプーム郡（町から3〜4km）",
+  "facts": "1826年の動乱のときにヴィエンチャンの兵と戦って亡くなった、地元の重要な人物プラヤー・パクディーチュムポン（レー）をまつる祠です。",
+  "highlights": "毎年、旧暦6月の仏誕節（ヴィサーカ・ブーチャー）の前に祭りが開かれます。町から3〜4kmです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/chaopho-phraya-lae-shrine",
+  "source_ids": [
+   "SRC-TH-36-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-36-SP-05",
+  "province_id": "TH-36",
+  "name_ja": "タートトン国立公園",
+  "name_official": "Tat Ton National Park / อุทยานแห่งชาติตาดโตน",
+  "type": "国立公園・滝",
+  "area": "ムアン・チャイヤプーム郡",
+  "facts": "プーレーンカー山脈の一部を含む国立公園です。名前になったタートトン滝は広い岩盤の上を水が流れ落ちる滝で、雨季の水量が多い時期は特に見事です。",
+  "highlights": "パーラン滝やタートファー滝などの滝もあります。町から国道2051号線で約21kmです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/tat-ton-national-park",
+  "source_ids": [
+   "SRC-TH-36-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-CPM-004"
+  ]
+ },
+ {
+  "id": "TH-37-SP-01",
+  "province_id": "TH-37",
+  "name_ja": "プッタ・ウッタヤーンとプラ・モンコン・ミンムアン",
+  "name_official": "Phuttha Utthayan and Phra Mongkhon Ming Mueang / พระมงคลมิ่งเมือง",
+  "type": "寺院・大仏",
+  "area": "ムアン・アムナートチャルーン郡（町から3km）",
+  "facts": "町から3kmのダーンプラバート山にある、自然の岩と木々を生かした「仏教公園」です。大仏プラ・モンコン・ミンムアン（プラヤイ）は、ひざの幅11m、地面から光背の炎の先まで20mの、魔を降す姿の仏像です。",
+  "highlights": "1965年に国民芸術家チット・ブアブットが、もとの仏像を覆う鉄筋コンクリートの像を造り、外側を金色のモザイクで飾りました。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phuttha-utthayan-and-phra-mongkhon-ming-mueang",
+  "source_ids": [
+   "SRC-TH-37-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-37-SP-02",
+  "province_id": "TH-37",
+  "name_ja": "ワット・タム・セーンペット",
+  "name_official": "Wat Tham Saeng Phet / วัดถ้ำแสงเพชร",
+  "type": "寺院・洞窟",
+  "area": "ムアン・アムナートチャルーン郡ノンマセーオ地区",
+  "facts": "山の上の礼拝堂、仏塔、美しい寝仏がある広い寺です。礼拝堂の北には、仏像をまつる大きな洞窟があります。",
+  "highlights": "日の光を受けた岩がダイヤモンド（ペット）のように輝くことから名前が付きました。アーチャン・チャーの流れをくむワット・ノーンパーポンの5番目の支部の瞑想道場です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-tham-saeng-phet",
+  "source_ids": [
+   "SRC-TH-37-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-37-SP-03",
+  "province_id": "TH-37",
+  "name_ja": "プラチャオヤイ・ルーチャイ（ワット・アムナート）",
+  "name_official": "Phrachao Yai Luechai (Wat Amnat) / พระเจ้าใหญ่ลือชัย",
+  "type": "寺院・仏像",
+  "area": "パトゥムラーチャウォンサー郡アムナート地区",
+  "facts": "ワット・アムナートの布薩堂にまつられる、ラーンサーン様式の仏像です。1855〜1861年にレンガとしっくいで造られ、漆と金箔で仕上げられました。",
+  "highlights": "かつてアムナートチャルーンの町があった場所の寺で、お参りすると成功や名声が得られ、困難を乗り越えられると信じられています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phrachao-yai-luechai-or-phra-rit-luechai",
+  "source_ids": [
+   "SRC-TH-37-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-38-SP-01",
+  "province_id": "TH-38",
+  "name_ja": "プートーク（ワット・プートーク）",
+  "name_official": "Phu Thok / Wat Chetiya Khiri Wihan (Wat Phu Thok)",
+  "type": "寺院・山",
+  "area": "シーウィライ郡ナーサベーン地区",
+  "facts": "遠くからでもよく見える砂岩の山で、「プートーク」はイサーンの言葉で「ぽつんと立つ山」という意味です。プートークヤイとプートークノーイの2つの峰があり、プートークノーイにワット・プートークがあります。",
+  "highlights": "寺から、切り立った山の周りをめぐる木の桟道を歩いて頂上を目指せます。桟道は僧や村人の信仰によって1969年から5年かけて造られました。今も瞑想の場なので、静かにふるまいましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phu-thok",
+  "source_ids": [
+   "SRC-TH-38-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-BKN-001"
+  ]
+ },
+ {
+  "id": "TH-38-SP-02",
+  "province_id": "TH-38",
+  "name_ja": "ブンコーンローン",
+  "name_official": "Bueng Khong Long Non-Hunting Area / บึงโขงหลง",
+  "type": "湿地・湖",
+  "area": "ブンコーンローン郡・セーカー郡",
+  "facts": "約11,000ライの三日月形の大きな湿地です。2001年にタイで2番目のラムサール条約登録湿地になりました。",
+  "highlights": "砂州には水生の動植物がすみ、冬には渡り鳥がやって来ます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/bueng-khong-long-non-hunting-area",
+  "source_ids": [
+   "SRC-TH-38-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-BKN-002"
+  ]
+ },
+ {
+  "id": "TH-38-SP-03",
+  "province_id": "TH-38",
+  "name_ja": "ワット・アーホン・シラーワート",
+  "name_official": "Wat Ahong Silawat / วัดอาฮงศิลาวาส",
+  "type": "寺院",
+  "area": "ムアン・ブンカーン郡カイシー地区（町から21km）",
+  "facts": "町から21kmのメコン川岸にある広い寺で、プラ・プッタチンナラートを写した青銅の仏像がまつられています。",
+  "highlights": "寺の前は「メコンのへそ」と呼ばれる川の最も深い場所とされ、雨季には渦が巻く様子が見られます。ナーガの火の玉が多く現れる神聖な場所とも伝えられています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-ahong-silawat",
+  "source_ids": [
+   "SRC-TH-38-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-38-SP-04",
+  "province_id": "TH-38",
+  "name_ja": "チェットシー滝",
+  "name_official": "Chet Si Waterfall / น้ำตกเจ็ดสี",
+  "type": "滝",
+  "area": "セーカー郡バーントーン地区（プーワ野生生物保護区）",
+  "facts": "高い砂岩の崖を幅広く流れ落ちる美しい滝で、県内で最も大きな滝です。",
+  "highlights": "日の光が水しぶきに当たると虹がかかることから「7色の滝」と名付けられました。特に雨季が見事です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/chet-si-waterfall",
+  "source_ids": [
+   "SRC-TH-38-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-39-SP-01",
+  "province_id": "TH-39",
+  "name_ja": "プーカオ・プーパンカム国立公園",
+  "name_official": "Phu Khao-Phu Phan Kham National Park",
+  "type": "国立公園",
+  "area": "ノーンサーン郡ほか（コーンケーン県にまたがる）",
+  "facts": "ノーンブアランプー県とコーンケーン県にまたがる、約201,250ライの国立公園です。",
+  "highlights": "プーカオは鍋のような形の砂岩の山で、野生動物が多く、遺跡もあります。プーパン山脈の一部であるプーパンカムの頂上からは、ウボンラット・ダムの貯水池がよく見えます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phu-khao-phu-phan-kham-national-park",
+  "source_ids": [
+   "SRC-TH-39-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-NBP-001"
+  ]
+ },
+ {
+  "id": "TH-39-SP-02",
+  "province_id": "TH-39",
+  "name_ja": "スワンナクーハー洞窟",
+  "name_official": "Tham Suwannakhuha / ถ้ำสุวรรณคูหา",
+  "type": "洞窟寺院",
+  "area": "スワンナクーハー郡ナーシー地区",
+  "facts": "ヴィエンチャンのチャイセーター王ゆかりの古い品や肖像がまつられた、洞窟の寺です。",
+  "highlights": "ナーシー地区のクーハーパッタナー村にあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/tham-suwannakhuha-cave",
+  "source_ids": [
+   "SRC-TH-39-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-39-SP-03",
+  "province_id": "TH-39",
+  "name_ja": "貝の化石の博物館",
+  "name_official": "Shell Fossil Museum / พิพิธภัณฑ์ซากหอยหิน 150 ล้านปี",
+  "type": "博物館",
+  "area": "ムアン・ノーンブアランプー郡ノーンターン地区",
+  "facts": "1億4,000万〜1億5,000万年前のジュラ紀の貝の化石を展示する博物館で、状態のよい二枚貝の化石が並びます。",
+  "highlights": "化石は近くの山の高さ50mの崖で見つかります。近くの地層からは恐竜の化石60点も見つかっています。ウドーンターニーへ向かう国道210号線の88.5km地点です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/shell-fossil-museum",
+  "source_ids": [
+   "SRC-TH-39-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-39-SP-04",
+  "province_id": "TH-39",
+  "name_ja": "ワット・チャルーンソンタムの木造のお堂",
+  "name_official": "Wooden Ubosot of Wat Charoen Songtham",
+  "type": "寺院",
+  "area": "ノーンブアランプー県（町から約30km）",
+  "facts": "小さな長方形の木造の布薩堂です。高い屋根で風が通り、ガルーダを彫った繊細な破風の彫刻が見事です。",
+  "highlights": "町から約30kmです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wooden-ubosoth-of-wat-chaoreon-songtham",
+  "source_ids": [
+   "SRC-TH-39-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-40-SP-01",
+  "province_id": "TH-40",
+  "name_ja": "プラマハータート・ケーンナコーン",
+  "name_official": "Phra Mahathat Kaen Nakhon (Wat Nong Waeng)",
+  "type": "寺院・仏塔",
+  "area": "ムアン・コーンケーン郡（ブンケーンナコーンのほとり）",
+  "facts": "ブンケーンナコーンのほとり、ワット・ノーンウェーンにある高さ80mの仏塔で、9層の建物になっています。",
+  "highlights": "1階には仏舎利がまつられ、窓や扉にはイサーンの物語が彫刻や絵で表されています。仏塔は7つの頭のナーガの塀に囲まれています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phra-mahathat-kaen-nakhon-phrathat-kao-chan",
+  "source_ids": [
+   "SRC-TH-40-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-40-SP-02",
+  "province_id": "TH-40",
+  "name_ja": "ブンケーンナコーン",
+  "name_official": "Bueng Kaen Nakhon / บึงแก่นนคร",
+  "type": "池・公園",
+  "area": "ムアン・コーンケーン郡",
+  "facts": "町の中心にある大きな池で、町の創始者チャオ・ピア・ムアンペーンの記念碑があります。",
+  "highlights": "池を一周する遊歩道や健康の庭があり、市民の憩いの場です。池を渡る橋や彫刻もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/bueng-kaen-nakhon",
+  "source_ids": [
+   "SRC-TH-40-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-40-SP-03",
+  "province_id": "TH-40",
+  "name_ja": "コーンケーン国立博物館",
+  "name_official": "Khon Kaen National Museum / พิพิธภัณฑสถานแห่งชาติ ขอนแก่น",
+  "type": "博物館",
+  "area": "ムアン・コーンケーン郡",
+  "facts": "先史時代から歴史時代までの古い品や美術品を展示する博物館です。バーンチエンで見つかった新石器時代の人骨や道具もあります。",
+  "highlights": "カーラシン県のファーデートソンヤーンで見つかった、仏陀の生涯を彫ったドヴァーラヴァティー時代の砂岩の結界石が見どころです。クメール遺跡のまぐさ石や、スコータイ・アユタヤ時代の美術品も並びます。休館日があるため、訪問前に確認しましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khon-kaen-national-museum",
+  "source_ids": [
+   "SRC-TH-40-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-40-SP-04",
+  "province_id": "TH-40",
+  "name_ja": "プーウィアン恐竜博物館",
+  "name_official": "Phu Wiang Dinosaur Museum",
+  "type": "博物館",
+  "area": "ウィアンカオ郡",
+  "facts": "恐竜の化石と自然史の博物館です。1976年にこの地で約30cmの骨のかけらが見つかり、長さ約15mの大型の草食恐竜の太ももの骨とわかったことが始まりです。",
+  "highlights": "その後、いろいろな種類の恐竜や、ワニの歯、カメの甲羅、古代魚の歯やうろこなども見つかりました。宇宙の誕生から生き物の進化、世界の恐竜までを展示しています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/the-dinosaur-research-centre-and-museum-or-phu-wiang-dinosaur-museum",
+  "source_ids": [
+   "SRC-TH-40-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-KKN-002"
+  ]
+ },
+ {
+  "id": "TH-40-SP-05",
+  "province_id": "TH-40",
+  "name_ja": "ウボンラット・ダム",
+  "name_official": "Ubolratana Dam / เขื่อนอุบลรัตน์",
+  "type": "ダム・湖",
+  "area": "ウボンラット郡（町から約50km）",
+  "facts": "ナムポーン川をせき止めて1964年に完成したダムで、発電や漁業、かんがい、洪水対策などに役立っています。",
+  "highlights": "ダム湖のほとりにはレストランや宿、公園、ボートの貸し出し、ゴルフ場があり、のんびり過ごせます。町から約50kmです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ubolratana-dam-or-phong-nip-dam",
+  "source_ids": [
+   "SRC-TH-40-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-KKN-001"
+  ]
+ },
+ {
+  "id": "TH-41-SP-01",
+  "province_id": "TH-41",
+  "name_ja": "バーンチエン国立博物館（世界遺産）",
+  "name_official": "Ban Chiang National Museum / Ban Chiang Archaeological Site",
+  "type": "博物館・遺跡",
+  "area": "ノーンハーン郡",
+  "facts": "世界遺産バーンチエン遺跡の博物館で、遺跡は1992年12月にユネスコの世界遺産に登録されました。",
+  "highlights": "4,000年以上前の道具や土器などの展示に加え、ワット・ポーシーナイの境内では、発掘された当時の様子を見られる屋外の展示があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ban-chiang-national-museum",
+  "source_ids": [
+   "SRC-TH-41-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-UDN-001"
+  ]
+ },
+ {
+  "id": "TH-41-SP-02",
+  "province_id": "TH-41",
+  "name_ja": "ノーンハーン・クムパワーピーの赤い睡蓮",
+  "name_official": "A Lake of Pink Water Lilies, Nong Han, Kumphawapi",
+  "type": "湖・自然",
+  "area": "クムパワーピー郡チエンウェー地区",
+  "facts": "22,500ライ以上の広さの天然の湖で、魚や鳥、水草が豊かです。12月から2月にピンク色の睡蓮が咲きます。",
+  "highlights": "花を見るなら朝6時から10時ごろがよいとされています。ワット・バーンディアムから観光ボートが出ています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/a-lake-of-pink-water-lilies-nong-han-kumphawapi",
+  "source_ids": [
+   "SRC-TH-41-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-UDN-002"
+  ]
+ },
+ {
+  "id": "TH-41-SP-03",
+  "province_id": "TH-41",
+  "name_ja": "プープラバート歴史公園",
+  "name_official": "Phu Phra Bat Historical Park / อุทยานประวัติศาสตร์ภูพระบาท",
+  "type": "遺跡・自然",
+  "area": "バーンプー郡（町から約67km）",
+  "facts": "森の中にドヴァーラヴァティー、ロッブリー、ラーンサーンの時代の遺跡や先史時代の遺物が多く残る史跡です。氷河の動きでできたとされる不思議な形の岩が並びます。",
+  "highlights": "岩を仏塔に見立てて飾ったものや足の形に彫った岩、先史時代の洞窟壁画などを見られます。1991年に芸術局が歴史公園に指定しました。町から約67kmです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phu-phra-bat-historical-park",
+  "source_ids": [
+   "SRC-TH-41-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-UDN-003"
+  ]
+ },
+ {
+  "id": "TH-41-SP-04",
+  "province_id": "TH-41",
+  "name_ja": "ノーンプラチャック公園",
+  "name_official": "Nong Prachak Public Park / สวนสาธารณะหนองประจักษ์",
+  "type": "公園",
+  "area": "ムアン・ウドーンターニー郡",
+  "facts": "町の西にある大きな池の公園です。町ができる前からあった池で、町を築いたプラチャック親王にちなんで名付けられました。",
+  "highlights": "池の中の島には花の庭があり、橋で岸とつながっています。噴水や時計塔、遊び場もある市民の憩いの場です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/nong-prachak-public-park",
+  "source_ids": [
+   "SRC-TH-41-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-UDN-001"
+  ]
+ },
+ {
+  "id": "TH-42-SP-01",
+  "province_id": "TH-42",
+  "name_ja": "チエンカーンのウォーキングストリート",
+  "name_official": "Chiang Khan Walking Street (Thanon Chai Khong)",
+  "type": "町並み・夜市",
+  "area": "チエンカーン郡",
+  "facts": "メコン川に沿って1,200m以上続く通りで、両側に2階建ての木造の家が並びます。家の一部は宿やレストラン、みやげ物店になっています。",
+  "highlights": "毎朝5時半から6時半ごろ、地元の人がもち米を僧に供える托鉢が行われます。参加したい場合は、宿や早朝の売り手でもち米を用意できます。通りは夕方からにぎわいます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/chiang-khan-walking-street-thanon-chai-khong",
+  "source_ids": [
+   "SRC-TH-42-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-LOE-001",
+   "IMG-OWN-LOE-002"
+  ]
+ },
+ {
+  "id": "TH-42-SP-02",
+  "province_id": "TH-42",
+  "name_ja": "プートーク（チエンカーンの展望地）",
+  "name_official": "Phu Thok, Chiang Khan / ภูทอก",
+  "type": "展望地",
+  "area": "チエンカーン郡",
+  "facts": "メコン川沿いの高い山で、早朝の雲海を眺める展望地がいくつもあります。",
+  "highlights": "山頂からはメコン川の流れとチエンカーンの村々を見下ろせ、日の出の名所でもあります。霧を見るなら10月から12月がよい時期です。ふもとの駐車場から、郡が運行するソンテオで上ります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phu-thok-2",
+  "source_ids": [
+   "SRC-TH-42-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-LEI-001"
+  ]
+ },
+ {
+  "id": "TH-42-SP-03",
+  "province_id": "TH-42",
+  "name_ja": "プークラドゥン国立公園",
+  "name_official": "Phu Kradueng National Park / อุทยานแห่งชาติภูกระดึง",
+  "type": "国立公園・山",
+  "area": "プークラドゥン郡シーターン地区",
+  "facts": "約348km²の国立公園で、1962年11月23日に指定されました。草原や松林、ジャングル、カエデの森など多様な自然があります。",
+  "highlights": "標高400〜1,200mのハート形の台地の上に、崖の展望地が点在します。頂上までは約9km（登り5km・平地4km）歩くので、体調を整えて準備しましょう。日の出のパーノックアン、夕日のパーロムサックが人気です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phu-kradueng-national-park",
+  "source_ids": [
+   "SRC-TH-42-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-LEI-002"
+  ]
+ },
+ {
+  "id": "TH-42-SP-04",
+  "province_id": "TH-42",
+  "name_ja": "プールア国立公園",
+  "name_official": "Phu Ruea National Park / อุทยานแห่งชาติภูเรือ",
+  "type": "国立公園・山",
+  "area": "プールア郡ほか",
+  "facts": "約121km²の国立公園です。松の木が並ぶ高い台地に、帆船の船首のような形の崖があり、「帆船の山」という名前の由来になっています。",
+  "highlights": "タイで最も涼しい国立公園とされ、10月から3月は特に冷え込み、山頂付近では霜が見られることもあります。キャンプ場まで車で行けるので、プークラドゥンより気軽に訪れられます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phu-ruea-national-park",
+  "source_ids": [
+   "SRC-TH-42-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-LEI-003"
+  ]
+ },
+ {
+  "id": "TH-42-SP-05",
+  "province_id": "TH-42",
+  "name_ja": "ピーターコーン博物館",
+  "name_official": "Phi Ta Khon Museum / พิพิธภัณฑ์ผีตาโขน",
+  "type": "博物館",
+  "area": "ダーンサーイ郡（ワット・ポンチャイ内）",
+  "facts": "ワット・ポンチャイにある博物館で、伝統行事「ピーターコーン」の歴史を展示しています。",
+  "highlights": "ピーターコーンは大きな功徳の祭り「ブン・ルアン」の一部で、仮面の精霊たちが行列を楽しませます。さまざまなピーターコーンの仮面や衣装を見られます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phi-ta-khon-museum",
+  "source_ids": [
+   "SRC-TH-42-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-LEI-004"
+  ]
+ },
+ {
+  "id": "TH-43-SP-01",
+  "province_id": "TH-43",
+  "name_ja": "サーラーケーオクー",
+  "name_official": "Sala Kaeo Ku (Wat Khaek) / ศาลาแก้วกู่",
+  "type": "彫刻公園・寺院",
+  "area": "ムアン・ノーンカーイ郡ワットタート地区",
+  "facts": "不思議なコンクリートの彫刻が並ぶ寺で、ワット・ケークとも呼ばれます。さまざまな宗教が調和すると考えた僧ルアンプー・ブンルアの願いで造られました。",
+  "highlights": "いろいろな姿の仏像と、バラモン教やヒンドゥー教の神々、ラーマーヤナの場面、地元の物語の登場人物が並びます。1978年に208体の像が建てられました。",
+  "official_url": "https://www.tourismthailand.org/Attraction/sala-kaeo-ku-wat-khaek",
+  "source_ids": [
+   "SRC-TH-43-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-NKI-001"
+  ]
+ },
+ {
+  "id": "TH-43-SP-02",
+  "province_id": "TH-43",
+  "name_ja": "ターサデット市場とメコン川の遊歩道",
+  "name_official": "Tha Sadet Market / ตลาดท่าเสด็จ",
+  "type": "市場・川辺",
+  "area": "ムアン・ノーンカーイ郡",
+  "facts": "メコン川岸にある市場で、かつては知事の家があり「知事の船着き場」と呼ばれていました。インドシナや東ヨーロッパの品、地元の品が並びます。",
+  "highlights": "川沿いには人気の遊歩道とサイクリングの道があり、メコン川の景色を楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ta-sadet-market",
+  "source_ids": [
+   "SRC-TH-43-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-NKI-001"
+  ]
+ },
+ {
+  "id": "TH-43-SP-03",
+  "province_id": "TH-43",
+  "name_ja": "ワット・ポーチャイ",
+  "name_official": "Wat Pho Chai / วัดโพธิ์ชัย",
+  "type": "寺院",
+  "area": "ムアン・ノーンカーイ郡（ポーチャイ通り）",
+  "facts": "王室寺院で、ノーンカーイ県のシンボルになっている金色の仏像プラ・サイがまつられています。",
+  "highlights": "ラーンサーンの王の3人の娘が造ったという3体の仏像の言い伝えがあり、プラ・サイはラーマ3世の時代にヴィエンチャンからメコン川を渡って運ばれました。毎年、旧暦7月（6月ごろ）の満月に祭りが開かれます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-pho-chai",
+  "source_ids": [
+   "SRC-TH-43-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-NKI-002"
+  ]
+ },
+ {
+  "id": "TH-43-SP-04",
+  "province_id": "TH-43",
+  "name_ja": "ワット・パータークスア・スカイウォーク",
+  "name_official": "Wat Pha Tak Suea Skywalk",
+  "type": "展望地",
+  "area": "サンコム郡パータン地区",
+  "facts": "プーパンノーイの山頂にある寺の展望台で、メコン川とタイ・ラオス両岸の景色を広く見渡せます。",
+  "highlights": "強化ガラスの床のテラスが崖から6m張り出しています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-pha-tak-suea-skywalk",
+  "source_ids": [
+   "SRC-TH-43-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-NKI-003"
+  ]
+ },
+ {
+  "id": "TH-43-SP-05",
+  "province_id": "TH-43",
+  "name_ja": "第1タイ・ラオス友好橋",
+  "name_official": "The 1st Thai–Lao Friendship Bridge",
+  "type": "橋・国境",
+  "area": "ムアン・ノーンカーイ郡",
+  "facts": "タイ、ラオス、オーストラリアの協力で造られた、メコン川にかかる橋です。1994年4月8日に開通し、長さは1,174mです。",
+  "highlights": "ノーンカーイの町とラオスのタードゥアを結び、ヴィエンチャンまでは約20kmです。橋には鉄道も通っています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/the-1st-thai-lao-friendship-bridge",
+  "source_ids": [
+   "SRC-TH-43-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-NKI-004"
+  ]
+ },
+ {
+  "id": "TH-44-SP-01",
+  "province_id": "TH-44",
+  "name_ja": "プラタート・ナードゥン",
+  "name_official": "Phrathat Na Dun / พระธาตุนาดูน",
+  "type": "仏塔・公園",
+  "area": "ナードゥン郡",
+  "facts": "古代の町チャンパーシーがあった場所に造られた、イサーンの仏教公園です。8〜10世紀ごろの小さな仏塔の中から、金・銀・青銅の箱に納められた仏舎利が見つかりました。",
+  "highlights": "見つかった小さな仏塔の形をもとに、高さ50mの仏塔が建てられました。周りにはチャンパーシーの文化を伝える博物館や公園、薬草園があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phrathat-na-dun",
+  "source_ids": [
+   "SRC-TH-44-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-44-SP-02",
+  "province_id": "TH-44",
+  "name_ja": "クー・サンタラット",
+  "name_official": "Ku Santarat / กู่สันตรัตน์",
+  "type": "遺跡",
+  "area": "ナードゥン郡",
+  "facts": "ジャヤヴァルマン7世の時代（12〜13世紀）にバイヨン様式で建てられたクメールの遺跡です。長方形のラテライトのブロックで造られています。",
+  "highlights": "長方形の塀の外に池があり、まぐさ石や彫刻の美しい門が残っています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ku-santarat",
+  "source_ids": [
+   "SRC-TH-44-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-44-SP-03",
+  "province_id": "TH-44",
+  "name_ja": "ドゥンラムパン非狩猟区",
+  "name_official": "Dun Lamphan No-Hunting Area (Chulabhon Forest Park)",
+  "type": "森・自然",
+  "area": "ナーチュアック郡（町から約60km）",
+  "facts": "フタバガキの落葉樹林と泥炭湿地林がある森で、珍しい固有の動植物が多い場所です。",
+  "highlights": "最も有名なのは、チュラポーン王女の名にちなむ固有のカニ「プー・タンクラモム」で、紫やオレンジ、黄、白の色鮮やかなカニです。保護動物に指定されています。野鳥観察にも向いています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/chulabhon-forest-park-or-dun-lamphan-no-hunting-ar",
+  "source_ids": [
+   "SRC-TH-44-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-45-SP-01",
+  "province_id": "TH-45",
+  "name_ja": "ワット・ブーラパーピラーム",
+  "name_official": "Wat Burapha Phiram / วัดบูรพาภิราม",
+  "type": "寺院・大仏",
+  "area": "ムアン・ローイエット郡",
+  "facts": "町の中心にある三級王室寺院で、とても大きな立像仏ルアンポーヤイ（プラ・プッタラッタナモンコン・マハームニー）があります。像の高さは台座を除いても約60mです。",
+  "highlights": "台座の部分には博物館があります。階段で仏像のひざの高さまで上れると紹介されています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-burapha-phiram",
+  "source_ids": [
+   "SRC-TH-45-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-RET-001"
+  ]
+ },
+ {
+  "id": "TH-45-SP-02",
+  "province_id": "TH-45",
+  "name_ja": "ブンプランチャイ",
+  "name_official": "Bueng Phlan Chai / บึงพลาญชัย",
+  "type": "湖・公園",
+  "area": "ムアン・ローイエット郡",
+  "facts": "町の中心にある湖で、ローイエットの象徴です。島には花の庭と大きな歩く姿の仏像があります。",
+  "highlights": "市の柱の祠や花時計、人工の滝もあり、県のお祭りの会場にもなります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/bueng-phlan-chai",
+  "source_ids": [
+   "SRC-TH-45-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-RET-002"
+  ]
+ },
+ {
+  "id": "TH-45-SP-03",
+  "province_id": "TH-45",
+  "name_ja": "パーナムヨーイ（プラ・マハーチェーディー・チャイモンコン）",
+  "name_official": "Pha Nam Yoi / Phra Maha Chedi Chai Mongkhon",
+  "type": "寺院・仏塔",
+  "area": "ノーンポック郡",
+  "facts": "高さ約200mの大きな岩の崖がある山で、古い仏教の遺跡があります。山の上の寺には、タイで最大級の仏塔プラ・マハーチェーディー・チャイモンコンがあります。",
+  "highlights": "芸術局が設計した白い仏塔は金色の模様で飾られ、周りの8方向に小さな仏塔が並びます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/pha-nam-yoi-isan-buddist-park",
+  "source_ids": [
+   "SRC-TH-45-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-RET-003"
+  ]
+ },
+ {
+  "id": "TH-45-SP-04",
+  "province_id": "TH-45",
+  "name_ja": "クー・カシン",
+  "name_official": "Ku Ka Sing / กู่กาสิงห์",
+  "type": "遺跡",
+  "area": "カセートウィサイ郡クー・カシン地区",
+  "facts": "ワット・ブーラパー・クー・カシンの中にあるクメールの遺跡で、1000年代初めのものと考えられています。同じラテライトの基壇の上に3つの塔が並びます。",
+  "highlights": "シヴァ神をまつる聖地だったとされ、中央の塔の中にはシヴァ・リンガがあります。エラワン象に乗るインドラ神を彫ったまぐさ石も見つかっています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ku-ka-sing",
+  "source_ids": [
+   "SRC-TH-45-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-RET-004"
+  ]
+ },
+ {
+  "id": "TH-46-SP-01",
+  "province_id": "TH-46",
+  "name_ja": "シリントーン博物館",
+  "name_official": "Sirindhorn Museum / พิพิธภัณฑ์สิรินธร",
+  "type": "博物館（恐竜）",
+  "area": "サハッサカン郡ノンブリー地区（プークムカーオ）",
+  "facts": "恐竜の博物館です。1970年に寺の境内で大きな骨が見つかり、1978年に恐竜の化石と確認されました。",
+  "highlights": "1994年からの発掘で、約1億3,000万年前の地層から700以上の骨が見つかり、少なくとも7頭の恐竜のものとされています。最も完全な化石はプーウィアンゴサウルス・シリントーンエで、横たわった姿のまま見つかりました。",
+  "official_url": "https://www.tourismthailand.org/Attraction/sirindhorn-museum",
+  "source_ids": [
+   "SRC-TH-46-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-46-SP-02",
+  "province_id": "TH-46",
+  "name_ja": "プッタサターン・プーシン",
+  "name_official": "Phutthasathan Phu Sing / พุทธสถานภูสิงห์",
+  "type": "寺院・大仏・展望地",
+  "area": "サハッサカン郡",
+  "facts": "プーシン山の上にある仏教の聖地で、ひざの幅10.5mの大きな仏像プラ・プロム・プーミパーローがあります。",
+  "highlights": "西側の曲がりくねった車道か、東側の654段以上の階段で上れます。木陰が多く、山の上からの眺めも楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phutthasathan-phu-sing",
+  "source_ids": [
+   "SRC-TH-46-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-46-SP-03",
+  "province_id": "TH-46",
+  "name_ja": "ファーデートソンヤーン古代都市",
+  "name_official": "Mueang Fa Daet Song Yang / เมืองฟ้าแดดสงยาง",
+  "type": "遺跡",
+  "area": "カマラーサイ郡ノンペーン地区",
+  "facts": "長さ約5kmの土塁に囲まれた古代の町です。先史時代から人が暮らし、8〜10世紀のドヴァーラヴァティー時代に発展しました。",
+  "highlights": "ジャータカや仏陀の生涯を浮き彫りにした砂岩の結界石が多く見つかり、一部はワット・ポーチャイセーマーラームに保管されています。町の内外には仏塔の遺跡も点在しています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/mueang-fa-daet-song-yang",
+  "source_ids": [
+   "SRC-TH-46-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-KSN-001"
+  ]
+ },
+ {
+  "id": "TH-46-SP-04",
+  "province_id": "TH-46",
+  "name_ja": "ラムパオ・ダム",
+  "name_official": "Lam Pao Dam / เขื่อนลำปาว",
+  "type": "ダム・湖",
+  "area": "ムアン・カーラシン郡ほか",
+  "facts": "パオ川とヤーン川をせき止めた高さ33mの土のダムで、1963年に着工し、1968年に完成しました。",
+  "highlights": "洪水対策や農業のために造られ、魚の繁殖地や市民の憩いの場にもなっています。ドークケート・ビーチなどで湖畔の時間を楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/lam-pao-dam",
+  "source_ids": [
+   "SRC-TH-46-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-46-SP-05",
+  "province_id": "TH-46",
+  "name_ja": "プータイ・コックコン文化観光村",
+  "name_official": "Phu Thai Khok Kong Cultural Tourism Village",
+  "type": "村・体験",
+  "area": "クチナーラーイ郡クットワー地区",
+  "facts": "山すそにある、プータイの人々が多く暮らす村で、文化観光の先駆けの村に選ばれました。",
+  "highlights": "ホームステイをしながら、魂を招く儀式「バーイシースークワン」や郷土料理の夕食、文化の踊り、薬草を学ぶトレッキングなどを体験できます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phu-thai-khok-kong-cultural-tourism-village",
+  "source_ids": [
+   "SRC-TH-46-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-47-SP-01",
+  "province_id": "TH-47",
+  "name_ja": "ワット・プラタート・チューンチュム",
+  "name_official": "Wat Phra That Choeng Chum Worawihan / วัดพระธาตุเชิงชุม",
+  "type": "寺院・仏塔",
+  "area": "ムアン・サコンナコーン郡",
+  "facts": "高さ24mの仏塔プラタート・チューンチュムがある寺で、仏塔はサコンナコーンを代表する信仰の対象です。",
+  "highlights": "隣のお堂には、県で最も神聖な仏像ルアンポー・オンセーンがまつられています。毎年1月に祭りが開かれます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-phra-that-choeng-chum",
+  "source_ids": [
+   "SRC-TH-47-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SNK-001"
+  ]
+ },
+ {
+  "id": "TH-47-SP-02",
+  "province_id": "TH-47",
+  "name_ja": "プラタート・ナーラーイチェンウェン",
+  "name_official": "Phra That Narai Cheng Weng / พระธาตุนารายณ์เจงเวง",
+  "type": "遺跡",
+  "area": "ムアン・サコンナコーン郡",
+  "facts": "クメールの聖地の遺跡の一部で、ラテライトの基壇に砂岩で造られた塔です。10〜11世紀ごろのものとされます。",
+  "highlights": "まぐさ石や門、窓に細かな装飾が残ります。男性たちが建てたプラタート・プーペックと競って、女性たちが建てたという言い伝えがあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phra-that-narai-cheng-weng",
+  "source_ids": [
+   "SRC-TH-47-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SNK-002"
+  ]
+ },
+ {
+  "id": "TH-47-SP-03",
+  "province_id": "TH-47",
+  "name_ja": "ノーンハーン",
+  "name_official": "Nong Han / หนองหาร",
+  "type": "湖",
+  "area": "ムアン・サコンナコーン郡",
+  "facts": "3万エーカーを超える広い湖で、多くの川が流れ込み、メコン川の支流カム川へ流れ出ます。",
+  "highlights": "20以上の島があり、ドーンサワン島には古い仏像、コ・ケーオ島などには休憩できる東屋があります。森の島には多くの鳥がすんでいます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/nong-han",
+  "source_ids": [
+   "SRC-TH-47-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-47-SP-04",
+  "province_id": "TH-47",
+  "name_ja": "プーパン・ラーチャニウェート宮殿",
+  "name_official": "Phu Phan Ratchaniwet Palace / พระตำหนักภูพานราชนิเวศน์",
+  "type": "宮殿",
+  "area": "ムアン・サコンナコーン郡（市街から約13km）",
+  "facts": "プーパン山脈の中、市街から国道213号線で約13kmにある王室の離宮です。ラーマ9世や王室の方々が東北部を訪れる際の住まいとして使われました。",
+  "highlights": "森と美しい庭に囲まれ、一般にも公開されています。服装を整えて、静かに見学しましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phu-phan-ratchaniwet-palace",
+  "source_ids": [
+   "SRC-TH-47-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-48-SP-01",
+  "province_id": "TH-48",
+  "name_ja": "プラタート・パノム",
+  "name_official": "Phra That Phanom / พระธาตุพนม",
+  "type": "寺院・仏塔",
+  "area": "タートパノム郡（町から約50km）",
+  "facts": "ナコーンパノムの町から国道212号線で約50kmにある、県で最も重要な仏教の聖地です。高さ53mの四角い仏塔に、仏舎利がまつられているとされます。",
+  "highlights": "もとはクメール様式だった塔は、時代とともにラオス様式に改修されました。1975年8月11日、長雨のあとに塔全体が崩れましたが、人々の寄付で元の姿に再建され、頂には110kgの純金の尖塔が載せられました。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phra-that-phanom",
+  "source_ids": [
+   "SRC-TH-48-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-NPM-001"
+  ]
+ },
+ {
+  "id": "TH-48-SP-02",
+  "province_id": "TH-48",
+  "name_ja": "ナーガ像（パヤー・シーサッタナーカラート）",
+  "name_official": "The Naga Monument (Phaya Si Satta Nakharat)",
+  "type": "記念像・川辺",
+  "area": "ムアン・ナコーンパノム郡",
+  "facts": "スントーンウィチット通りとニッタヨー通りの交差点、メコン川岸にある、7つの頭をもつナーガの真ちゅう像です。",
+  "highlights": "夕暮れには像や近くの公園がライトアップされ、メコン川と対岸ラオス・ターケークの山々を眺められます。毎年7月7〜13日に祭りが開かれます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/the-naga-monument",
+  "source_ids": [
+   "SRC-TH-48-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-48-SP-03",
+  "province_id": "TH-48",
+  "name_ja": "ホーチミンの家（バーン・ナーチョーク）",
+  "name_official": "Ho Chi Minh's House (Ban Na Chok)",
+  "type": "史跡",
+  "area": "ムアン・ナコーンパノム郡ノーンヤート地区",
+  "facts": "ベトナムの元国家主席ホーチミンが暮らした家です。ベトナム独立のための活動中、ナコーンパノムに身を隠して運動を計画したとされます。",
+  "highlights": "平屋の木造の家に日用品が展示され、ホーチミンが植えたスターフルーツやヤシの木も残ります。近くには、生涯を紹介する博物館としてタイ・ベトナム友好村が再現されています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ho-chi-minh-s-house-ban-na-chok",
+  "source_ids": [
+   "SRC-TH-48-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-48-SP-04",
+  "province_id": "TH-48",
+  "name_ja": "ワット・オーカート・シーブアバーン",
+  "name_official": "Wat Okat Si Bua Ban / วัดโอกาสศรีบัวบาน",
+  "type": "寺院",
+  "area": "ムアン・ナコーンパノム郡",
+  "facts": "ナコーンパノムの古く神聖な寺で、2体の仏像「プラ・ティウ」と「プラ・ティアム」がまつられています。",
+  "highlights": "2体の木の仏像には、シーコータブーン王国の時代に王の御座船を造ったときの丸太にまつわる言い伝えがあります。美しい壁画もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-okat-si-bua-ban",
+  "source_ids": [
+   "SRC-TH-48-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-48-SP-05",
+  "province_id": "TH-48",
+  "name_ja": "メコン川沿いのサイクリングロード",
+  "name_official": "Bicycle Path along the Mekong River, Nakhon Phanom",
+  "type": "川辺・サイクリング",
+  "area": "ムアン・ナコーンパノム郡",
+  "facts": "テートプラキアット公園から第3タイ・ラオス友好橋まで、メコン川沿いに約13km続くサイクリングロードです。",
+  "highlights": "スントーンウィチット通り沿いには、ベトナム記念時計塔や古いコロニアル様式の建物があり、対岸ラオス・ターケークの景色を楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/bicycle-path-along-the-mekong-river-nakhon-phanom",
+  "source_ids": [
+   "SRC-TH-48-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-49-SP-01",
+  "province_id": "TH-49",
+  "name_ja": "インドシナ市場",
+  "name_official": "Indochina Market / ตลาดอินโดจีน",
+  "type": "市場",
+  "area": "ムアン・ムクダーハーン郡",
+  "facts": "サムランチャイコーン通りのメコン川沿いに約1km続く大きな市場です。タイの品のほか、ラオス、ベトナム、中国の品も売られています。",
+  "highlights": "市場からは第2タイ・ラオス友好橋や、対岸サワンナケートの家並みが見えます。雨安居明けの日には、市場の前のメコン川でムクダーハーンとサワンナケートのボートレースが開かれます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/indochina-market",
+  "source_ids": [
+   "SRC-TH-49-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-49-SP-02",
+  "province_id": "TH-49",
+  "name_ja": "プーパーテープ国立公園",
+  "name_official": "Phu Pha Thoep National Park / อุทยานแห่งชาติภูผาเทิบ",
+  "type": "国立公園・奇岩",
+  "area": "ムアン・ムクダーハーン郡・ドーンターン郡",
+  "facts": "約48.4km²の国立公園で、プーパン山脈の端の砂岩の山々が連なります。",
+  "highlights": "ビジターセンター近くのヒン・テープには、長い年月をかけて雨や風、日差しに削られた、サボテンや王冠、ワニ、キノコなどの形の岩が並びます。雨季の終わりから冬の初めには、岩の広場に小さな草花が咲きます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phu-pha-thoep-national-park",
+  "source_ids": [
+   "SRC-TH-49-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-MDH-001"
+  ]
+ },
+ {
+  "id": "TH-49-SP-03",
+  "province_id": "TH-49",
+  "name_ja": "ケーン・カバオ",
+  "name_official": "Kaeng Kabao / แก่งกะเบา",
+  "type": "川の岩場",
+  "area": "ワーンヤイ郡ポンカム地区",
+  "facts": "メコン川の中にある岩場です。1月から5月の乾季に水位が下がると、岩場や砂州が現れて歩けます。",
+  "highlights": "川岸の小さな公園にはナーガ像があり、メコン川の景色を楽しめます。川沿いの食堂では、名物の子豚の丸焼きが味わえます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/kaeng-kabao",
+  "source_ids": [
+   "SRC-TH-49-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-49-SP-04",
+  "province_id": "TH-49",
+  "name_ja": "ワット・ローイ・プラプッタバート・プーマノーロム",
+  "name_official": "Wat Roi Phra Phutthabat Phu Manorom",
+  "type": "寺院・大仏・展望地",
+  "area": "ムアン・ムクダーハーン郡ナーシーヌアン地区",
+  "facts": "町の南の小さな山プーマノーロムの上にある寺です。",
+  "highlights": "山頂の大仏プラチャオヤイ・ケーオムクダー・シートライラットは、ひざの幅39.99m、高さ59.99m、台座からの高さは84mで、遠くからも見えます。ラーマ9世の84歳の誕生日（2011年12月5日）を記念して造られました。砂岩の仏足跡の複製もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-roi-phra-phutthabat-phu-manorom",
+  "source_ids": [
+   "SRC-TH-49-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
  }
 ]
