@@ -2676,5 +2676,581 @@
   "photo_ids": [
    "IMG-SKN-003"
   ]
+ },
+ {
+  "id": "TH-70-SP-01",
+  "province_id": "TH-70",
+  "name_ja": "ダムヌンサドゥアック水上マーケット",
+  "name_official": "Damnoen Saduak Floating Market / ตลาดน้ำดำเนินสะดวก",
+  "type": "市場・水上マーケット",
+  "area": "ダムヌンサドゥアック郡",
+  "facts": "タイで最も人気のある水上マーケットのひとつです。市場が面するダムヌンサドゥアック運河は、ラーマ4世の発案でメークローン川とターチン川を結ぶために掘られ、2年以上かけてラーマ5世の時代に完成しました。運河の長さは32kmで、200本以上の支流があります。",
+  "highlights": "100年以上続く市場で、運河を行き交う舟の上の商いを見られます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/damnoen-saduak-floating-market",
+  "source_ids": [
+   "SRC-TH-70-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-RBR-001"
+  ]
+ },
+ {
+  "id": "TH-70-SP-02",
+  "province_id": "TH-70",
+  "name_ja": "カオグー石の公園",
+  "name_official": "Khao Ngu Stone Park / อุทยานหินเขางู",
+  "type": "史跡・自然",
+  "area": "ムアン・ラーチャブリー郡コ・プラッププラー地区",
+  "facts": "カオグー山のふもとにある公園です。ルースィー洞窟には、ドヴァーラヴァティー時代（5〜7世紀）に彫られた、椅子に腰かけた姿の仏の浮き彫りがあり、パッラヴァ文字で書かれたサンスクリット語の碑文も残っています。",
+  "highlights": "高さ約128mの山の上には仏足跡があります。西へ約250mのファートー洞窟には、寝仏の浮き彫りがあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khao-ngu-stone-park",
+  "source_ids": [
+   "SRC-TH-70-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-RBR-002"
+  ]
+ },
+ {
+  "id": "TH-70-SP-03",
+  "province_id": "TH-70",
+  "name_ja": "ワット・カノン（ナンヤイの寺）",
+  "name_official": "Wat Khanon / วัดขนอน",
+  "type": "寺院・伝統芸能",
+  "area": "ポーターラーム郡",
+  "facts": "水牛の皮1枚から作った大型の影絵人形「ナンヤイ」313体を所蔵する博物館があり、ラーマキエン（タイ版ラーマーヤナ）の物語を伝えています。",
+  "highlights": "土曜日には、ワット・カノン学校の生徒による影絵芝居が上演されると紹介されています（上演の有無は訪問前に確認）。",
+  "official_url": "https://www.tourismthailand.org/Articles/the-classical-photharam",
+  "source_ids": [
+   "SRC-TH-70-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-RBR-003"
+  ]
+ },
+ {
+  "id": "TH-70-SP-04",
+  "province_id": "TH-70",
+  "name_ja": "ラーチャブリー国立博物館",
+  "name_official": "Ratchaburi National Museum / พิพิธภัณฑสถานแห่งชาติ ราชบุรี",
+  "type": "博物館",
+  "area": "ムアン・ラーチャブリー郡",
+  "facts": "ラーマ6世の時代に建てられた、西洋の影響を受けた建物を使った博物館です。考古学、民族学、地質、民芸の展示があります。",
+  "highlights": "県の長い歴史をたどってから、メークローン川沿いの古い市場（コーイキー市場）など町歩きに出かけるのもおすすめです。",
+  "official_url": "https://www.tourismthailand.org/Articles/https-www-tourismthailand-org-articles-4must-seesitesinratchaburi",
+  "source_ids": [
+   "SRC-TH-70-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-RBR-004"
+  ]
+ },
+ {
+  "id": "TH-71-SP-01",
+  "province_id": "TH-71",
+  "name_ja": "クウェー川鉄橋",
+  "name_official": "Bridge over the River Kwai / สะพานข้ามแม่น้ำแคว",
+  "type": "史跡・鉄道",
+  "area": "ムアン・カンチャナブリー郡（メーナーム・クウェー通り）",
+  "facts": "第二次世界大戦中に建設された鉄道の一部で、戦後の1946年にタイ政府が修復しました。",
+  "highlights": "毎年11月下旬から12月上旬には「クウェー川鉄橋週間」が開かれ、展示や民俗芸能、市場が楽しめます。近くにはドンラック戦没者墓地もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/bridge-over-the-river-kwai",
+  "source_ids": [
+   "SRC-TH-71-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-KAN-001"
+  ]
+ },
+ {
+  "id": "TH-71-SP-02",
+  "province_id": "TH-71",
+  "name_ja": "エラワン国立公園",
+  "name_official": "Erawan National Park / อุทยานแห่งชาติเอราวัณ",
+  "type": "国立公園・滝",
+  "area": "シーサワット郡",
+  "facts": "カンチャナブリー市街から国道3199号線で約65kmの国立公園です。エラワン滝は県で最も大きな滝で、長さ1,500mにわたって7段に分かれて流れています。",
+  "highlights": "エメラルド色の滝つぼで泳げるほか、約30分の自然歩道があります。園内にはテントや宿泊施設もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/erawan-national-park",
+  "source_ids": [
+   "SRC-TH-71-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-KAN-002",
+   "IMG-OWN-KAN-003"
+  ]
+ },
+ {
+  "id": "TH-71-SP-03",
+  "province_id": "TH-71",
+  "name_ja": "カンチャナブリー戦没者墓地と泰緬鉄道センター",
+  "name_official": "Kanchanaburi War Cemetery (Don Rak) / Thailand-Burma Railway Centre",
+  "type": "史跡・博物館",
+  "area": "ムアン・カンチャナブリー郡",
+  "facts": "ドンラック戦没者墓地には、鉄道の建設中に亡くなった捕虜の遺骨が眠っています。近くの泰緬鉄道センターは体験型の博物館で、第二次世界大戦中に日本軍のもとで捕虜が建設したバンポン〜タンビュザヤ間145kmの鉄道について、計画や収容所、犠牲、その後を展示しています。",
+  "highlights": "クウェー川鉄橋とあわせて訪れると、鉄道の歴史を理解しやすくなります。町なかのJEATH戦争博物館（ワット・チャイチュムポン内）にも関連する展示があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/thailand-burma-railway-centre",
+  "source_ids": [
+   "SRC-TH-71-04",
+   "SRC-TH-71-07",
+   "SRC-TH-71-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-KAN-001"
+  ]
+ },
+ {
+  "id": "TH-71-SP-04",
+  "province_id": "TH-71",
+  "name_ja": "ヘルファイア・パス（チョンカオカート）",
+  "name_official": "Hellfire Pass Memorial Museum / ช่องเขาขาด",
+  "type": "史跡・博物館",
+  "area": "サイヨーク郡（国道323号線の66km地点付近）",
+  "facts": "現地ではチョンカオカートと呼ばれる、死の鉄道の一部です。長さ500mの切り通しで、1943年に手作業の道具だけを使い、6か月で掘られました。",
+  "highlights": "メモリアル博物館の展示とあわせて、切り通しの跡を見学できます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/hell-fire-pass-memorial-museum",
+  "source_ids": [
+   "SRC-TH-71-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-KAN-002"
+  ]
+ },
+ {
+  "id": "TH-71-SP-05",
+  "province_id": "TH-71",
+  "name_ja": "サイヨーク国立公園",
+  "name_official": "Sai Yok National Park / อุทยานแห่งชาติไทรโยค",
+  "type": "国立公園・滝",
+  "area": "サイヨーク郡",
+  "facts": "約300km²の国立公園で、サイヨーク滝で知られます。1888年にラーマ5世が訪れ、ナリット親王が歌「カメン・サイヨーク」を作りました。世界最小の哺乳類とされるキティブタバナコウモリ（体重約2g、1973年発見）が生息しています。",
+  "highlights": "滝のほか、ラワ洞窟やダーオワードゥン洞窟などの見どころがあります。カンチャナブリー市街からは国道323号線で約104kmです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/sai-yok-national-park",
+  "source_ids": [
+   "SRC-TH-71-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-KAN-003"
+  ]
+ },
+ {
+  "id": "TH-72-SP-01",
+  "province_id": "TH-72",
+  "name_ja": "ワット・パーレーライ",
+  "name_official": "Wat Pa Lelai Worawihan / วัดป่าเลไลยก์วรวิหาร",
+  "type": "寺院",
+  "area": "ムアン・スパンブリー郡（スパンブリー川の西岸）",
+  "facts": "三級王室寺院で、ラーマ4世が僧侶だったころに訪れ、のちに修復しました。本尊のルアンポートーはウートーン・スパンブリー様式の大仏で、高さは23.46mです。",
+  "highlights": "境内には、チーク材で建てた家「クム・クンチャーン」や、地元の品が並ぶ市場があります。年に2回（旧暦5月と12月）お祭りが開かれます。",
+  "official_url": "https://www.tourismthailand.org/Articles/spiritural-places-to-visit-for-blessing-in-2025",
+  "source_ids": [
+   "SRC-TH-72-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SPB-001"
+  ]
+ },
+ {
+  "id": "TH-72-SP-02",
+  "province_id": "TH-72",
+  "name_ja": "サームチュック百年市場",
+  "name_official": "Sam Chuk Old Market / ตลาดสามชุก",
+  "type": "市場・街歩き",
+  "area": "サームチュック郡（ターチン川沿い）",
+  "facts": "中国系の人々が暮らしてきた市場で、およそ100年前の木造の長屋が残っています。2009年にユネスコのアジア太平洋文化遺産保全賞（優秀賞）を受けました。",
+  "highlights": "3階建ての博物館で市場の歴史を知り、昔ながらの店が並ぶ通りを歩いてめぐれます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/sam-chuk-old-market",
+  "source_ids": [
+   "SRC-TH-72-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SPB-002"
+  ]
+ },
+ {
+  "id": "TH-72-SP-03",
+  "province_id": "TH-72",
+  "name_ja": "ブンチャワーク",
+  "name_official": "Bueng Chawak / บึงฉวาก",
+  "type": "湖・水族館",
+  "area": "ドゥームバーンナーンブワット郡（チャイナート県にまたがる）",
+  "facts": "ターチン川からできた三日月形の湖で、広さは1,080エーカーです。1983年に野生生物保護区になり、1998年にラムサール条約の湿地に登録されました。",
+  "highlights": "11月から3月にはリュウキュウガモが見られます。水族館やワニ園、植物園などもあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/bueng-chawak",
+  "source_ids": [
+   "SRC-TH-72-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-72-SP-04",
+  "province_id": "TH-72",
+  "name_ja": "バンハーン・チャムサイ・タワー",
+  "name_official": "Banharn-Jamsai Tower / หอคอยบรรหาร-แจ่มใส",
+  "type": "展望塔",
+  "area": "ムアン・スパンブリー郡（ナーンピム通り）",
+  "facts": "高さ123.25mの展望塔で、展望デッキが4つあります。塔の中にはナレースワン王の物語を描いた壁画があります。",
+  "highlights": "町や周りの田園を高いところから見渡せます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/banharn-jamsai-tower",
+  "source_ids": [
+   "SRC-TH-72-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-72-SP-05",
+  "province_id": "TH-72",
+  "name_ja": "タイ水牛保存村",
+  "name_official": "Thai Water Buffalo Preservation Village / หมู่บ้านอนุรักษ์ควายไทย",
+  "type": "体験・農村文化",
+  "area": "シープラチャン郡（国道340号線の115〜116km地点）",
+  "facts": "27エーカー以上の敷地に水牛の牧場や高床式のタイの家があり、昔の農家の暮らしを紹介しています。",
+  "highlights": "水牛のショーを見たり、田園の暮らしを伝える家を見学したりできます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/thai-water-buffalo-preservation-village",
+  "source_ids": [
+   "SRC-TH-72-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-SPB-001"
+  ]
+ },
+ {
+  "id": "TH-75-SP-01",
+  "province_id": "TH-75",
+  "name_ja": "メークローン線路市場（ロムフップ市場）",
+  "name_official": "Mae Klong Railway Market (Talat Rom Hup) / ตลาดร่มหุบ",
+  "type": "市場",
+  "area": "ムアン・サムットソンクラーム郡（メークローン駅前）",
+  "facts": "メークローン〜バーンレーム間の鉄道の線路沿いに、約100mにわたって店が並ぶ市場です。列車が通るときに売り手が日よけの傘をたたむことから「ロムフップ（傘をたたむ）市場」と呼ばれます。",
+  "highlights": "バンコクのウォンウィエンヤイ駅から列車でマハーチャイへ行き、船でターチャロームへ渡って、バーンレーム駅から再び列車でメークローンへ向かうこともできます（運行は事前に確認）。",
+  "official_url": "https://www.tourismthailand.org/Attraction/mae-klong-railway-market-hoop-rom-market",
+  "source_ids": [
+   "SRC-TH-75-03",
+   "SRC-TH-75-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SKM-001"
+  ]
+ },
+ {
+  "id": "TH-75-SP-02",
+  "province_id": "TH-75",
+  "name_ja": "アムパワー水上マーケット",
+  "name_official": "Amphawa Floating Market / ตลาดน้ำอัมพวา",
+  "type": "市場・水上マーケット",
+  "area": "アムパワー郡",
+  "facts": "ワット・アムパワン・チェーティヤーラームの近くの運河沿いで、金曜から日曜に開かれる市場です。アムパワーのコミュニティは、2008年にユネスコのアジア太平洋文化遺産保全賞（佳作）を受けました。",
+  "highlights": "舟で運河をめぐるツアーや、夜にホタルを見に行く舟があります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/amphawa-floating-market",
+  "source_ids": [
+   "SRC-TH-75-04",
+   "SRC-TH-75-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SKM-002"
+  ]
+ },
+ {
+  "id": "TH-75-SP-03",
+  "province_id": "TH-75",
+  "name_ja": "ラーマ2世記念公園",
+  "name_official": "King Rama II Memorial Park / อุทยาน ร.๒",
+  "type": "公園・博物館",
+  "area": "アムパワー郡",
+  "facts": "ラーマ2世が生まれた地にある公園です。4棟の建物からなる博物館では、ラッタナコーシン朝初期の品々を展示しています。",
+  "highlights": "屋外劇場や、タイ文学に登場する植物を集めた植物園もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/king-rama-ii-memorial-park",
+  "source_ids": [
+   "SRC-TH-75-05",
+   "SRC-TH-75-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SKM-003"
+  ]
+ },
+ {
+  "id": "TH-75-SP-04",
+  "province_id": "TH-75",
+  "name_ja": "ワット・バーンクン（バーンクン軍営）",
+  "name_official": "Wat Bang Kung / Bang Kung Camp / วัดบางกุ้ง",
+  "type": "寺院・史跡",
+  "area": "バーンコンティー郡",
+  "facts": "1767年にタイ海軍の軍営が置かれた場所で、木の根に覆われた古い布薩堂（ボート・プロック・ポー）が残っています。堂の中には大きな仏像ルアンポー・ボート・ノーイが祀られ、アユタヤ時代後期の壁画もあります。",
+  "highlights": "木と一体になったような堂の姿や、タークシン王の像を見学できます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-bang-kung",
+  "source_ids": [
+   "SRC-TH-75-06",
+   "SRC-TH-75-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SKM-004"
+  ]
+ },
+ {
+  "id": "TH-75-SP-05",
+  "province_id": "TH-75",
+  "name_ja": "ドンホイロート",
+  "name_official": "Don Hoi Lot / ดอนหอยหลอด",
+  "type": "自然・干潟",
+  "area": "ムアン・サムットソンクラーム郡（メークローン川の河口）",
+  "facts": "メークローン川の河口に現れる砂州で、マテガイの仲間「ホイロート」で知られています。",
+  "highlights": "3月から5月が訪れるのによい時期とされています。",
+  "official_url": "https://www.tourismthailand.org/Articles/10-things-to-do-in-samut-songkhram",
+  "source_ids": [
+   "SRC-TH-75-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-76-SP-01",
+  "province_id": "TH-76",
+  "name_ja": "プラナコーンキーリー歴史公園（カオワン）",
+  "name_official": "Phra Nakhon Khiri Historical Park (Khao Wang) / อุทยานประวัติศาสตร์พระนครคีรี",
+  "type": "宮殿・史跡",
+  "area": "ムアン・ペッチャブリー郡",
+  "facts": "ラーマ4世が夏の離宮として建て、1860年に完成しました。3つの峰の上に、タイ・新古典・中国の様式を取り入れた建物が並び、最も高い峰にはワット・プラケーオ、高さ40mの白い仏塔プラタート・チョムペットがあります。",
+  "highlights": "西側の宮殿は、現在プラナコーンキーリー国立博物館になっています。山の上へは歩いて登るほか、ケーブルカーも利用できます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phra-nakhon-khiri-historical-park",
+  "source_ids": [
+   "SRC-TH-76-02",
+   "SRC-TH-76-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PBI-001"
+  ]
+ },
+ {
+  "id": "TH-76-SP-02",
+  "province_id": "TH-76",
+  "name_ja": "カオルアン洞窟",
+  "name_official": "Tham Khao Luang / ถ้ำเขาหลวง",
+  "type": "洞窟寺院",
+  "area": "ムアン・ペッチャブリー郡",
+  "facts": "町から約5kmにある洞窟で、天井の穴から差し込む光と鍾乳石が見られます。ラーマ4世が訪れて階段を造り、仏像を修復しました。ラーマ5世は、ラーマ4世をしのんで寺を建てました。",
+  "highlights": "朝9時半から10時半ごろには、天井から光が差し込んで洞内の仏像を照らすと紹介されています（天候により異なります）。サルが多いので、荷物や食べ物に気をつけましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/tham-khao-luang",
+  "source_ids": [
+   "SRC-TH-76-04",
+   "SRC-TH-76-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-PBI-001",
+   "IMG-OWN-PBI-002"
+  ]
+ },
+ {
+  "id": "TH-76-SP-03",
+  "province_id": "TH-76",
+  "name_ja": "プララームラーチャニウェート宮殿（バーンプーン宮殿）",
+  "name_official": "Phra Ram Ratchaniwet (Ban Puen Palace) / พระรามราชนิเวศน์",
+  "type": "宮殿・博物館",
+  "area": "ムアン・ペッチャブリー郡",
+  "facts": "ラーマ5世が雨季の離宮として1909年に建設を始め、ドイツ人建築家カール・デーリングが設計し、ラーマ6世の時代の1916年に完成しました。現在は陸軍が管理するペッチャブリー歴史芸術博物館になっています。",
+  "highlights": "ヨーロッパ風の宮殿建築をじっくり見学できます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phra-ram-ratchaniwet",
+  "source_ids": [
+   "SRC-TH-76-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PBI-002"
+  ]
+ },
+ {
+  "id": "TH-76-SP-04",
+  "province_id": "TH-76",
+  "name_ja": "ケーンクラチャン国立公園",
+  "name_official": "Kaeng Krachan National Park / อุทยานแห่งชาติแก่งกระจาน",
+  "type": "国立公園",
+  "area": "ケーンクラチャン郡ほか",
+  "facts": "広さ2,915km²の、タイで最も大きな国立公園です。1981年6月12日に国立公園に指定されました。タナオシー山脈にあり、最も高い峰はミャンマーとの国境にある標高1,513mの山です。",
+  "highlights": "標高1,207mのパノントゥンは、雲海を眺められる場所として知られています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/kaeng-krachan-national-park",
+  "source_ids": [
+   "SRC-TH-76-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PBI-003"
+  ]
+ },
+ {
+  "id": "TH-76-SP-05",
+  "province_id": "TH-76",
+  "name_ja": "チャアム・ビーチ",
+  "name_official": "Hat Cha-am / หาดชะอำ",
+  "type": "ビーチ",
+  "area": "チャアム郡",
+  "facts": "バンコクの南約163km、ペッチャブリー市街の南40km、ホアヒンの北20kmにある、長く清潔な砂浜です。ラーマ6世の時代にマルカッタイヤワン宮殿が建てられたのをきっかけに開けました。",
+  "highlights": "ビーチ沿いの約6kmの道でサイクリングを楽しめ、海の幸の料理も味わえます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/hat-cha-am",
+  "source_ids": [
+   "SRC-TH-76-07"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PBI-004"
+  ]
+ },
+ {
+  "id": "TH-77-SP-01",
+  "province_id": "TH-77",
+  "name_ja": "ホアヒン駅",
+  "name_official": "Hua Hin Railway Station / สถานีรถไฟหัวหิน",
+  "type": "駅・建築",
+  "area": "ホアヒン郡",
+  "facts": "ラーマ6世の時代に建てられた、タイで最も古い駅のひとつです。駅にある王室の待合所は、ナコーンパトムのサナームチャン宮殿からラーマ6世の時代に移されたものです。",
+  "highlights": "駅舎と王室の待合所を見学でき、近くのホアヒン・ナイトマーケットへも足をのばせます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/hua-hin-railway-station",
+  "source_ids": [
+   "SRC-TH-77-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-PKN-001",
+   "IMG-OWN-PKN-002"
+  ]
+ },
+ {
+  "id": "TH-77-SP-02",
+  "province_id": "TH-77",
+  "name_ja": "ホアヒン・ビーチ",
+  "name_official": "Hat Hua Hin / หาดหัวหิน",
+  "type": "ビーチ",
+  "area": "ホアヒン郡",
+  "facts": "約5km続く白い砂浜で、岩の岬をはさんで小さな漁港があります。南へ約3kmのカオタキアップには、大きな立ち姿の仏像があります。",
+  "highlights": "乗馬やカイトボーディングを楽しめます。町では毎日ナイトマーケットが開かれています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/hat-hua-hin",
+  "source_ids": [
+   "SRC-TH-77-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-PKN-003"
+  ]
+ },
+ {
+  "id": "TH-77-SP-03",
+  "province_id": "TH-77",
+  "name_ja": "ワット・フアイモンコン",
+  "name_official": "Wat Huay Mongkol / วัดห้วยมงคล",
+  "type": "寺院",
+  "area": "ホアヒン郡タップタイ地区",
+  "facts": "高僧ルアンプートゥアットの大きな像がある寺で、像はひざの幅9.9m、高さ11.5mです。像の下には三つの頭をもつエラワン象の像があります。",
+  "highlights": "金箔を貼ったり鐘を鳴らしたりして参拝できます。ターオ・ウェートスワンの像やタークシン王の像もあります。",
+  "official_url": "https://thai.tourismthailand.org/Attraction/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B8%A5",
+  "source_ids": [
+   "SRC-TH-77-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-OWN-PKN-004",
+   "IMG-OWN-PKN-005"
+  ]
+ },
+ {
+  "id": "TH-77-SP-04",
+  "province_id": "TH-77",
+  "name_ja": "カオサームローイヨート国立公園（プラヤーナコーン洞窟）",
+  "name_official": "Khao Sam Roi Yot National Park / Phraya Nakhon Cave / อุทยานแห่งชาติเขาสามร้อยยอด",
+  "type": "国立公園・洞窟",
+  "area": "サームローイヨート郡",
+  "facts": "ホアヒンから45km、プラーンブリーとプラチュアップの町の間にある、「300の峰の山」という名の国立公園です。プラヤーナコーン洞窟には天井に大きな穴が開いた空間があり、タイ様式の東屋が建っています。",
+  "highlights": "カオデーン展望台や運河、カーオ洞窟、サーイ洞窟、サームローイヨートの湿地などをめぐれます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khao-sam-roi-yot-national-park",
+  "source_ids": [
+   "SRC-TH-77-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PKN-001"
+  ]
+ },
+ {
+  "id": "TH-77-SP-05",
+  "province_id": "TH-77",
+  "name_ja": "カオチョンクラジョーク",
+  "name_official": "Khao Chong Krachok / เขาช่องกระจก",
+  "type": "寺院・展望地",
+  "area": "ムアン・プラチュアップキーリーカン郡",
+  "facts": "町の北にある丘で、約400段の階段を上ると、頂上に寺と小さな仏塔があります。",
+  "highlights": "頂上から、湾に沿って続く海岸線を見渡せます。サルが多いので、食べ物の持ち歩きに気をつけましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khao-chong-krachok",
+  "source_ids": [
+   "SRC-TH-77-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PKN-002"
+  ]
+ },
+ {
+  "id": "TH-77-SP-06",
+  "province_id": "TH-77",
+  "name_ja": "アオマナーオ",
+  "name_official": "Ao Manao / อ่าวมะนาว",
+  "type": "ビーチ・史跡",
+  "area": "ムアン・プラチュアップキーリーカン郡",
+  "facts": "町の南約5kmにある湾で、第二次世界大戦中にタイ軍と日本軍が戦った場所です。タイ空軍（第53飛行隊）が管理しています。",
+  "highlights": "静かな湾の砂浜で、海辺の散歩を楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ao-manao",
+  "source_ids": [
+   "SRC-TH-77-07"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PKN-003"
+  ]
  }
 ]

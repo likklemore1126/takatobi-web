@@ -84,13 +84,6 @@
   "checked": "2026-12-16"
  },
  {
-  "id": "SRC-TH-77-01",
-  "publisher": "National Statistical Office, Thailand",
-  "title": "Statistical Yearbook Thailand 2026 – Provincial Regions and Province Numbers",
-  "url": "https://www.nso.go.th/nsoweb/storage/contents_detail/2026/20260609143604_16415.pdf",
-  "checked": "2026-12-16"
- },
- {
   "id": "SRC-TH-51-01",
   "publisher": "Tourism Authority of Thailand",
   "title": "Lamphun Province – official destination profile",
@@ -1188,5 +1181,278 @@
   "title": "Pasak Chonlasit Dam",
   "url": "https://tourismthailand.org/Attraction/pa-sak-jolasid-dam",
   "checked": "2026-12-18"
+ },
+ {
+  "id": "SRC-TH-70-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Ratchaburi",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Ratchaburi/232",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-70-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Damnoen Saduak Floating Market",
+  "url": "https://www.tourismthailand.org/Attraction/damnoen-saduak-floating-market",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-70-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Khao Ngu Stone Park",
+  "url": "https://www.tourismthailand.org/Attraction/khao-ngu-stone-park",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-70-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "The Classical Photharam",
+  "url": "https://www.tourismthailand.org/Articles/the-classical-photharam",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-70-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "4 Must-See Sites in Ratchaburi",
+  "url": "https://www.tourismthailand.org/Articles/https-www-tourismthailand-org-articles-4must-seesitesinratchaburi",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-71-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Kanchanaburi",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Kanchanaburi/222",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-71-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Bridge over the River Kwai",
+  "url": "https://www.tourismthailand.org/Attraction/bridge-over-the-river-kwai",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-71-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Erawan National Park",
+  "url": "https://www.tourismthailand.org/Attraction/erawan-national-park",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-71-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Thailand-Burma Railway Centre",
+  "url": "https://www.tourismthailand.org/Attraction/thailand-burma-railway-centre",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-71-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Hell Fire Pass Memorial Museum",
+  "url": "https://www.tourismthailand.org/Attraction/hell-fire-pass-memorial-museum",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-71-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Sai Yok National Park",
+  "url": "https://www.tourismthailand.org/Attraction/sai-yok-national-park",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-71-07",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "The JEATH War Museum",
+  "url": "https://www.tourismthailand.org/Attraction/the-jeath-war-museum",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-72-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Suphan Buri",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Suphan-Buri/239",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-72-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Spiritual Places to Visit for Blessing in 2025",
+  "url": "https://www.tourismthailand.org/Articles/spiritural-places-to-visit-for-blessing-in-2025",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-72-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Sam Chuk Old Market",
+  "url": "https://www.tourismthailand.org/Attraction/sam-chuk-old-market",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-72-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Bueng Chawak",
+  "url": "https://www.tourismthailand.org/Attraction/bueng-chawak",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-72-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Banharn-Jamsai Tower",
+  "url": "https://www.tourismthailand.org/Attraction/banharn-jamsai-tower",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-72-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Thai Water Buffalo Preservation Village",
+  "url": "https://www.tourismthailand.org/Attraction/thai-water-buffalo-preservation-village",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-72-07",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Phra Si Rattana Mahathat (Suphan Buri)",
+  "url": "https://www.tourismthailand.org/Attraction/wat-phra-si-rattana-mahathat-2",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-75-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Samut Songkhram",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Samut-Songkhram/236",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-75-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "10 Things to Do in Samut Songkhram",
+  "url": "https://www.tourismthailand.org/Articles/10-things-to-do-in-samut-songkhram",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-75-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Mae Klong Railway Market (Hoop Rom Market)",
+  "url": "https://www.tourismthailand.org/Attraction/mae-klong-railway-market-hoop-rom-market",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-75-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Amphawa Floating Market",
+  "url": "https://www.tourismthailand.org/Attraction/amphawa-floating-market",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-75-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "King Rama II Memorial Park",
+  "url": "https://www.tourismthailand.org/Attraction/king-rama-ii-memorial-park",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-75-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Bang Kung",
+  "url": "https://www.tourismthailand.org/Attraction/wat-bang-kung",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-76-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phetchaburi",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Phetchaburi/228",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-76-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phra Nakhon Khiri Historical Park",
+  "url": "https://www.tourismthailand.org/Attraction/phra-nakhon-khiri-historical-park",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-76-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "10 Things to Do in Phetchaburi",
+  "url": "https://www.tourismthailand.org/Articles/10-things-to-do-in-phetchaburi",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-76-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Tham Khao Luang",
+  "url": "https://www.tourismthailand.org/Attraction/tham-khao-luang",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-76-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Phra Ram Ratchaniwet",
+  "url": "https://www.tourismthailand.org/Attraction/phra-ram-ratchaniwet",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-76-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Kaeng Krachan National Park",
+  "url": "https://www.tourismthailand.org/Attraction/kaeng-krachan-national-park",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-76-07",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Hat Cha-am",
+  "url": "https://www.tourismthailand.org/Attraction/hat-cha-am",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-77-01",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Prachuap Khiri Khan",
+  "url": "https://www.tourismthailand.org/Destinations/Provinces/Prachuap-Khiri-Khan/231",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-77-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Hua Hin Railway Station",
+  "url": "https://www.tourismthailand.org/Attraction/hua-hin-railway-station",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-77-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Hat Hua Hin",
+  "url": "https://www.tourismthailand.org/Attraction/hat-hua-hin",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-77-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Huay Mongkol (Thai)",
+  "url": "https://thai.tourismthailand.org/Attraction/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B8%A5",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-77-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Khao Sam Roi Yot National Park",
+  "url": "https://www.tourismthailand.org/Attraction/khao-sam-roi-yot-national-park",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-77-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Khao Chong Krachok",
+  "url": "https://www.tourismthailand.org/Attraction/khao-chong-krachok",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-77-07",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Ao Manao",
+  "url": "https://www.tourismthailand.org/Attraction/ao-manao",
+  "checked": "2026-12-19"
  }
 ]
