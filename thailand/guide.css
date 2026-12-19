@@ -335,3 +335,11 @@ a.g-pbtn:hover{border-color:#D9B26A;color:#D9B26A}
 .ev-mini-p{font-size:12px;color:#CFC6B8}
 @media (max-width:640px){.g-bks,.g-bks-1{grid-template-columns:1fr}}
 .ev-filter[hidden],.ev-grp[hidden],.ev-card[hidden]{display:none}
+/* 予約ボタンを各欄の中に置く（v39） */
+.g-bkw{margin-top:12px}
+.g-bkw-wide{margin-top:20px}
+.g-bkh{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:12px;color:#D9B26A;letter-spacing:.08em}
+.g-bkh .g-adlbl{margin-left:0}
+.g-tbl .g-bks{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.g-info .g-bks{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.g-tours{margin-top:28px}

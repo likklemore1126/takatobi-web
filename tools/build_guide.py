@@ -745,6 +745,23 @@ def interleave(rows):
             if q: out.append(q.pop(0))
     return out
 
+def official_link(x):
+    """05_アクセスの予約URL（公式サイト。広告ではない）をボタン用に"""
+    book = any(h in x["url"] for h in ("dticket.railway.co.th", "transport.co.th", "busticket.in.th"))
+    return {"service": x["name"], "name": "予約・時刻を調べる" if book else "公式サイトを見る", "url": x["url"], "ad": False}
+
+def bk_block(rows, label, wide=False, one=False, limit=6):
+    """予約ボタンのまとまり。広告を含む時はラベルの横に「広告」。limit件より多い分は折りたたむ"""
+    if not rows:
+        return ""
+    ad = '<span class="g-adlbl">広告</span>' if any(b["ad"] for b in rows) else ""
+    cls = "g-bks g-bks-1" if one else "g-bks"
+    first, rest = rows[:limit], rows[limit:]
+    more = (f'<details class="g-bkmore"><summary>ほかに{len(rest)}件</summary><div class="{cls}">{book_buttons(rest)}</div></details>'
+            if rest else "")
+    head = f'<p class="g-bkh">{label}{ad}</p>' if (label or ad) else ""
+    return f'<div class="g-bkw{" g-bkw-wide" if wide else ""}">{head}<div class="{cls}">{book_buttons(first)}</div>{more}</div>'
+
 def booking_html(p, booking):
     """県ページの「ホテル・ツアー・移動の予約」"""
     mine = [b for b in booking if b["province_id"] == p["id"]]
@@ -792,7 +809,7 @@ def ev_card(e, PV, booking, S, events_url):
         tour_link = ""
         if tours:
             if p["has_page"]:
-                tour_link = f'<a class="ev-tours" href="/{GUIDE_ROOT}/{p["slug"]}/#booking">{E(p["name_ja"])}のツアー・体験（{len(tours)}件）›</a>'
+                tour_link = f'<a class="ev-tours" href="/{GUIDE_ROOT}/{p["slug"]}/#tours">{E(p["name_ja"])}のツアー・体験（{len(tours)}件）›</a>'
             else:
                 hotels = hotels + tours[:2]
         bk.append(f'<div class="ev-bk"><p class="ev-bk-h">{E(p["name_ja"])}の宿・ツアー・移動<span class="g-adlbl">広告</span></p>'
@@ -1149,23 +1166,46 @@ def build_pages(data, site, footer_html):
         info = [("地理・自然", p["geography"]), ("歴史・文化", p["history"]), ("食・特産品", p["food"]),
                 ("旅のスタイル", p["travel"]), ("注意点", p["notes"])]
         info_html = "".join(f'<div class="g-info"><h3>{E(h)}</h3><p>{nl(v)}</p></div>' for h, v in info if v)
-        def go12(a):   # バンコク発のアクセスには、この県行きの12Go（アフィリエイト）を先頭に出す
-            if "バンコク" not in a["from"] or p["id"] == "TH-10":
-                return []
-            return [b for b in data["booking"] if b["province_id"] == p["id"] and b["service"] == "12Go"]
-        acc = "".join(f'<tr><th>{E(a["from"])}<br><span class="g-muted">{E(a["mode"])}</span></th>'
-                      f'<td>{nl(a["route"])}<div class="g-muted g-small">所要時間：{E(a["time"]) or "要確認"} ／ 運賃：{E(a["fare"]) or "要確認"}</div>'
-                      + ('<div class="g-book">' + "".join(f'<a href="{E(b["url"])}" target="_blank" rel="sponsored noopener">12Go：{E(b["name"].replace("（バス・列車・フェリー）", ""))} ↗</a>' for b in go12(a))
-                         + "".join(f'<a href="{E(b["url"])}" target="_blank" rel="noopener">{E(b["name"])} ↗</a>' for b in a["booking"]) + '</div>' if a.get("booking") or go12(a) else "")
-                      + '</td></tr>'
-                      for a in p["access"])
-        acc_html = (f'<section class="g-sec"><h2 class="g-h2">アクセス</h2><table class="g-tbl">{acc}</table>'
-                    f'<p class="g-note">所要時間・運賃・便は変わります。旅行前に運行会社などの最新情報をご確認ください。</p></section>') if acc else ""
-        stay = "".join(f'<div class="g-info"><h3>{E(h["area"])}</h3><p>{nl(h["desc"])}</p>'
-                       + (f'<a class="g-btn" href="{E(h["url"])}" target="_blank" rel="sponsored noopener">{E(h["service"])}で宿を探す</a>' if h["url"] else "")
-                       + '</div>' for h in p["stay"])
-        stay_html = (f'<section class="g-sec"><h2 class="g-h2">泊まるエリアの目安</h2><div class="g-infos">{stay}</div>'
-                     f'<p class="g-note">エリアの特徴をもとにした編集上の目安です。個別のホテルを評価・推薦するものではありません。</p></section>') if stay else ""
+        # --- 予約ボタン（14_予約リンク）：アクセス・泊まるエリア・観光スポットの中にそれぞれ出す ---
+        mine = [b for b in data["booking"] if b["province_id"] == p["id"]]
+        hotels = [b for b in mine if b["kind"] == "ホテル"]
+        tours = interleave([b for b in mine if b["kind"] == "ツアー"])
+        moves = [b for b in mine if b["kind"] == "移動"]
+        g12_used = False
+        acc_rows = []
+        for a in p["access"]:
+            bs = []
+            if moves and p["id"] != "TH-10" and "バンコク" in a["from"]:   # バンコク発の行に、この県行きの12Go
+                bs += moves; g12_used = True
+            bs += [official_link(x) for x in a["booking"]]
+            acc_rows.append(f'<tr><th>{E(a["from"])}<br><span class="g-muted">{E(a["mode"])}</span></th>'
+                            f'<td>{nl(a["route"])}<div class="g-muted g-small">所要時間：{E(a["time"]) or "要確認"} ／ 運賃：{E(a["fare"]) or "要確認"}</div>'
+                            f'{bk_block(bs, "予約・公式サイト")}</td></tr>')
+        acc_more = ""
+        if moves and not g12_used:
+            lab = f'バンコクから地方へ（{E(moves[0]["service"])}）' if p["id"] == "TH-10" else "バス・列車・フェリーの予約"
+            acc_more = bk_block(moves, lab, wide=True)
+        acc_html = (f'<section class="g-sec"><h2 class="g-h2">アクセス</h2><table class="g-tbl">{"".join(acc_rows)}</table>{acc_more}'
+                    f'<p class="g-note">所要時間・運賃・便は変わります。旅行前に運行会社などの最新情報をご確認ください。</p></section>') if (acc_rows or acc_more) else ""
+        # ホテル：エリア名に地名が入っていればそのエリアへ。どのエリア名にも当たらないもの（県全体の検索など）はすべてのエリアへ
+        hkey = lambda x: re.sub(r"のホテルを探す$", "", x["name"])
+        match = {h["area"]: [x for x in hotels if hkey(x) and hkey(x) in h["area"]] for h in p["stay"]}
+        rest_h = [x for x in hotels if not any(x in v for v in match.values())]
+        shown = set()
+        stay = []
+        for h in p["stay"]:
+            hb = match[h["area"]] + rest_h   # 県全体のホテル検索はどのエリアにも出す
+            shown.update(id(x) for x in hb)
+            stay.append(f'<div class="g-info"><h3>{E(h["area"])}</h3><p>{nl(h["desc"])}</p>'
+                        + (f'<a class="g-btn" href="{E(h["url"])}" target="_blank" rel="sponsored noopener">{E(h["service"])}で宿を探す</a>' if h["url"] else "")
+                        + bk_block(hb, "ホテルを探す") + '</div>')
+        left = [x for x in hotels if id(x) not in shown]
+        stay_more = bk_block(left, "ホテルを探す" if not stay else "ほかのエリアのホテル", wide=True)
+        stay_html = (f'<section class="g-sec"><h2 class="g-h2">泊まるエリアの目安</h2>'
+                     + (f'<div class="g-infos">{"".join(stay)}</div>' if stay else "") + stay_more
+                     + ('<p class="g-note">エリアの特徴をもとにした編集上の目安です。個別のホテルを評価・推薦するものではありません。</p>' if stay else "")
+                     + '</section>') if (stay or stay_more) else ""
+        tours_html = (f'<div class="g-tours" id="tours"><h3 class="g-h3">{E(p["name_ja"])}のツアー・体験</h3>{bk_block(tours, "予約サイト", one=True)}</div>') if tours else ""
         rel = "".join(f'<li><a href="{E(c["url"])}" target="_blank" rel="noopener">{E(c["title"])}</a> <span class="g-muted">{E(c["media"])}</span></li>' for c in p["related"])
         rel_html = f'<section class="g-sec"><h2 class="g-h2">関連する記事・SNS</h2><ul class="g-list">{rel}</ul></section>' if rel else ""
         hero_html = (f'<figure class="g-hero"><div class="g-ph g-ph-hero">{img_tag(hero, "g-img", hero_label, eager=True)}</div>'
@@ -1178,12 +1218,12 @@ def build_pages(data, site, footer_html):
   <p class="g-lead">{nl(p["overview"])}</p>
 </section>
 <div class="g-wrap">
-<section class="g-sec"><h2 class="g-h2">観光スポット</h2><div class="g-scards">{"".join(cards)}</div></section>
+<section class="g-sec"><h2 class="g-h2">観光スポット</h2><div class="g-scards">{"".join(cards)}</div>{tours_html}</section>
 {prov_events_html(p, data["events"])}
 <section class="g-sec"><h2 class="g-h2">{E(p["name_ja"])}を知る</h2><div class="g-infos">{info_html}</div></section>
 {stats_html(p, ST)}
 {climate_html(p, C, PV)}
-{acc_html}{stay_html}{booking_html(p, data["booking"])}{rel_html}
+{acc_html}{stay_html}{rel_html}
 <section class="g-sec g-srcs"><h2 class="g-h3">情報源</h2><ul class="g-list g-small">{src_list(p["source_ids"] + [i for a in p["access"] for i in a["source_ids"] if i not in p["source_ids"]], S)}</ul>
 {f'<p class="g-muted g-small">最終更新：{E(p["updated"])}</p>' if p["updated"] else ""}</section>
 </div>'''
