@@ -539,14 +539,15 @@ def stats_html(p, ST):
     man = d["population"] / 10000
     tiles = [
         ("面積", f'{d["area_km2"]:,.0f}<small>km²</small>', f'{n}都県中{d["area_rank"]}位<br>{E(d["jp"]["text"])}'),
-        ("人口", f'{man:,.1f}<small>万人</small>', f'{d["population"]:,}人<br>{n}都県中{d["population_rank"]}位'),
+        ("人口", f'{man:,.1f}<small>万人</small>', f'{d["population"]:,}人・{n}都県中{d["population_rank"]}位<br>{E(d["jp_population"]["text"])}'),
         ("人口密度", f'{d["density"]:,.0f}<small>人/km²</small>', f'{n}都県中{d["density_rank"]}位'),
     ]
     cells = "".join(f'<div class="g-stat"><p class="g-stat-k">{k}</p><p class="g-stat-v">{v}</p><p class="g-stat-s">{s}</p></div>' for k, v, s in tiles)
-    a, pp, jp = src["area"], src["population"], src["japan"]
+    a, pp, jp, jpp = src["area"], src["population"], src["japan"], src["japan_population"]
     return (f'<section class="g-sec"><h2 class="g-h2">基本データ</h2><div class="g-stats">{cells}</div>'
             f'<p class="g-stat-src">面積：{E(a["as_of"])}／人口：{E(pp["as_of"])}。出典：<a href="{E(a["url"])}" target="_blank" rel="noopener">{E(a["publisher"])}「Statistical Yearbook Thailand 2026」</a>（表1.23・表1.5）。'
-            f'人口密度は人口÷面積。日本の面積は<a href="{E(jp["url"])}" target="_blank" rel="noopener">{E(jp["publisher"])}「{E(jp["title"])}」</a>（{E(jp["as_of"])}）。</p></section>')
+            f'人口密度は人口÷面積。日本の面積は<a href="{E(jp["url"])}" target="_blank" rel="noopener">{E(jp["publisher"])}「{E(jp["title"])}」</a>（{E(jp["as_of"])}）、'
+            f'日本の人口は<a href="{E(jpp["url"])}" target="_blank" rel="noopener">{E(jpp["publisher"])}「{E(jpp["title"])}」</a>（{E(jpp["as_of"])}）。</p></section>')
 # 「おすすめ時期」のうち、どの県にも同じことを書いている定型文。気候グラフで置き換えるため表示しない
 GENERIC_SEASON = re.compile(r"^訪問時期は目的地.*出発前に最新の天候・施設情報を確認してください。$")
 DRY_MM = 60          # 月の降水量がこれ未満なら「雨が少ない月」（熱帯の乾季の目安とされる値）
