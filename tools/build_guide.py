@@ -731,7 +731,8 @@ def book_buttons(rows, cls="g-bk"):
                    f'<b>{E(b["service"])}</b><span>{E(b["name"])}</span></a>')
     return "".join(out)
 
-AD_NOTE = '<p class="g-note">予約サイトへのリンクの一部は広告（アフィリエイトリンク）です。リンク先で予約されると、TakaTobiに紹介料が支払われることがあります。料金や条件は予約サイトでご確認ください。</p>'
+# 広告の表示は見出し横の「広告を含みます」・カードの「広告」ラベルで行う（長い説明文は予約をためらわせるので出さない）
+AD_NOTE = ""
 
 def interleave(rows):
     """サービスが偏らないよう、サービスごとに1件ずつ交互に並べる（Klook→GetYourGuide→Klook…）"""
