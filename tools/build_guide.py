@@ -331,6 +331,7 @@ REGION_LABEL = {"北部": {"at": (150, 190)}, "東北部（イサーン）": {"a
                 "東部": {"at": (345, 520)}, "西部": {"at": (95, 480)}, "南部": {"at": (182, 830)}}
 MAP_SCREEN_W = 335   # 地域ページの地図がスマホで表示される幅（px）。県名の文字の大きさの基準
 LABEL_PX = 11        # 県名の文字の大きさ（スマホでのpx）
+LABEL_HALO = 0.6     # 県名の縁取りの太さ（文字の大きさに対する比）
 
 def map_rings(d):
     return [[tuple(map(float, pt.split(","))) for pt in r.rstrip("Z").split("L")] for r in d.split("M") if r]
@@ -474,7 +475,9 @@ def svg_region_map(M, provs, region):
             ex, ey = leader_end(it); px, py = it["rep"]
             lab += (f'<path class="mp-ld" d="M{px:.1f},{py:.1f}L{ex:.1f},{ey:.1f}"/>'
                     f'<circle class="mp-dot" cx="{px:.1f}" cy="{py:.1f}" r="{fs * 0.22:.2f}"/>')
-        lab += (f'<text class="mp-lb" x="{it["x"]:.1f}" y="{it["y"] + fs * 0.38:.1f}" font-size="{fs:.2f}">{E(p["name_ja"])}</text>')
+        # 縁取りの太さは文字の大きさに比例させる（地域によって地図の縮尺が違っても見た目をそろえる）
+        lab += (f'<text class="mp-lb" x="{it["x"]:.1f}" y="{it["y"] + fs * 0.38:.1f}" font-size="{fs:.2f}" '
+                f'style="stroke-width:{fs * LABEL_HALO:.2f}px">{E(p["name_ja"])}</text>')
         it["svg_shape"], it["svg_lab"] = shape_, lab
     # 県の形 → 線・点 → 県名 の順に重ねる（県名がいちばん上）
     for it in items:
