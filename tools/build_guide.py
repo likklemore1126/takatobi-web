@@ -371,6 +371,7 @@ REGION_LABEL = {"北部": {"at": (150, 190)}, "東北部（イサーン）": {"a
 MAP_SCREEN_W = 335   # 地域ページの地図がスマホで表示される幅（px）。県名の文字の大きさの基準
 LABEL_PX = 11        # 県名の文字の大きさ（スマホでのpx）
 LABEL_HALO = 0.6     # 県名の縁取りの太さ（文字の大きさに対する比）
+MAP_NUMBER_BELOW = 0.4  # 県名が自分の県の中に収まる県がこの割合より少ない地域は、地図に番号を置き下に一覧を出す
 
 def map_rings(d):
     return [[tuple(map(float, pt.split(","))) for pt in r.rstrip("Z").split("L")] for r in d.split("M") if r]
@@ -388,10 +389,35 @@ def in_rings(x, y, rings):
 def text_w(t, fs):
     return sum(fs * (0.6 if ord(c) < 128 else 1.0) for c in t)
 
+LINE_H = 1.1   # 2行にした県名の行の間隔（文字の大きさに対する比）
+# 県名を2行に分ける位置（意味の切れ目）。ここに無い県名は2行にしない
+MAP_BREAK = {"ナコーンラーチャシーマー": "ナコーン|ラーチャシーマー", "ウボンラーチャターニー": "ウボン|ラーチャターニー",
+             "アムナートチャルーン": "アムナート|チャルーン", "ノーンブアランプー": "ノーンブア|ランプー",
+             "ウドーンターニー": "ウドーン|ターニー", "マハーサーラカーム": "マハー|サーラカーム", "サコンナコーン": "サコン|ナコーン",
+             "ナコーンパノム": "ナコーン|パノム", "ムクダーハーン": "ムクダー|ハーン", "チャイヤプーム": "チャイヤ|プーム",
+             "シーサケート": "シー|サケート", "コーンケーン": "コーン|ケーン", "ローイエット": "ローイ|エット",
+             "ノーンカーイ": "ノーン|カーイ", "カーラシン": "カーラ|シン", "ヤソートーン": "ヤソー|トーン",
+             "ナコーンパトム": "ナコーン|パトム", "ナコーンサワン": "ナコーン|サワン", "ナコーンナーヨック": "ナコーン|ナーヨック",
+             "ピッサヌローク": "ピッサヌ|ローク", "サムットプラーカーン": "サムット|プラーカーン", "サムットサーコーン": "サムット|サーコーン",
+             "サムットソンクラーム": "サムット|ソンクラーム", "ウッタラディット": "ウッタラ|ディット", "カムペーンペット": "カムペーン|ペット",
+             "ペッチャブーン": "ペッチャ|ブーン", "メーホンソーン": "メー|ホンソーン", "ウタイターニー": "ウタイ|ターニー",
+             "パトゥムターニー": "パトゥム|ターニー", "ノンタブリー": "ノンタ|ブリー", "プラーチーンブリー": "プラーチーン|ブリー",
+             "チャチューンサオ": "チャチューン|サオ", "カンチャナブリー": "カンチャナ|ブリー", "ペッチャブリー": "ペッチャ|ブリー",
+             "プラチュアップキーリーカン": "プラチュアップ|キーリーカン", "スパンブリー": "スパン|ブリー", "ラーチャブリー": "ラーチャ|ブリー",
+             "チャンタブリー": "チャンタ|ブリー", "チョンブリー": "チョン|ブリー"}
+
+def label_lines(name):
+    """県名の並べ方の候補：1行、2行（5文字以上の時）"""
+    out = [[name]]
+    if name in MAP_BREAK:
+        out.append(MAP_BREAK[name].split("|"))
+    return out
+
 def place_labels(items, vb, fs):
-    """県名を重ならないように置く。置けない時は近くの空いた場所へずらす。ずらした先が自分の県の外で、
-    県の点にもかかっていない時だけ、県の中の点と線で結ぶ。
-    items: [{"name","rep","rings","area"}] → 各itemに x, y, box, lead(bool) を足して返す"""
+    """県名を重ならないように置く。1行で自分の県の中に収まらない長い県名は2行にする。
+    置けない時は近くの空いた場所へずらす。ずらした先が自分の県の外で、県の点にもかかっていない時だけ、
+    県の中の点と線で結ぶ。
+    items: [{"name","rep","rings","area"}] → 各itemに x, y, box, lead(bool), lines を足して返す"""
     vx, vy, vw, vh = vb
     gap = fs * 0.18
     placed = []
@@ -413,22 +439,24 @@ def place_labels(items, vb, fs):
                 if x < px < x + w and y < py < y + h:
                     return False
         return True
-    for it in sorted(items, key=lambda i: i["area"]):
-        w, h = text_w(it["name"], fs), fs * 1.15
+    cands = [(0, 0)] + [(fs * k * math.cos(math.radians(a)), fs * k * math.sin(math.radians(a)) * 0.8)
+                        for k in (0.7, 1.2, 1.8, 2.5, 3.3, 4.2, 5.2, 6.5, 8, 10) for a in range(0, 360, 20)]
+    def search(it, lines):
+        """この並べ方での (中に収まる位置, 線なしで分かる位置, 線で結ぶ位置)"""
+        w = max(text_w(t, fs) for t in lines)
+        h = fs * (1.15 + LINE_H * (len(lines) - 1))
         rx, ry = it["rep"]
-        cands = [(0, 0)] + [(fs * k * math.cos(math.radians(a)), fs * k * math.sin(math.radians(a)) * 0.8)
-                            for k in (0.7, 1.2, 1.8, 2.5, 3.3, 4.2, 5.2, 6.5, 8, 10) for a in range(0, 360, 20)]
-        best = plain = leader = None
+        plain = leader = None
         for dx, dy in cands:
             cx, cy = rx + dx, ry + dy
             b = (cx - w / 2, cy - h / 2, w, h)
             if not ok(b, it):
                 continue
-            near = math.hypot(dx, dy) <= fs * 1.3
-            # 文字の左端・中央・右端が自分の県の中に収まるか
-            inside = all(in_rings(px, cy, it["rings"]) for px in (b[0], cx, b[0] + w))
-            if near and inside:
-                best = (cx, cy, b, False); break
+            # 各行の上下の端の左・中央・右が自分の県の中に収まるか（候補は県の点に近い順なので、最初に見つかった所を使う）
+            rows = [cy + fs * LINE_H * (k - (len(lines) - 1) / 2) + e for k in range(len(lines)) for e in (-fs * 0.4, fs * 0.4)]
+            inside = all(in_rings(px, ry_, it["rings"]) for ry_ in rows for px in (b[0], cx, b[0] + w))
+            if inside:
+                return (cx, cy, b, False), plain, leader
             # 県名の中心が自分の県の中にある、または県名が県の点の上にかかっている時は、
             # どの県の名前か見て分かるので、ピンと線は付けない
             covers = b[0] <= rx <= b[0] + w and b[1] <= ry <= b[1] + h
@@ -436,14 +464,31 @@ def place_labels(items, vb, fs):
                 plain = (cx, cy, b, False)
             if leader is None:
                 leader = (cx, cy, b, True)
-            if plain is not None:
-                break
-        if best is None:
-            best = plain or leader
-        if best is None:  # どうしても置けない時は中心に置く
-            best = (rx, ry, (rx - w / 2, ry - h / 2, w, h), False)
-        it["x"], it["y"], it["box"], it["lead"] = best
+        return None, plain, leader
+    def put(it, lines, r, kind):
+        it["lines"], it["fit"] = lines, kind
+        it["x"], it["y"], it["box"], it["lead"] = r
         placed.append(it)
+    # 1回目：自分の県の中に収まる県名を、小さい県から先に置く（はみ出す県名に場所を取られないように）
+    for it in sorted(items, key=lambda i: i["area"]):
+        for lines in label_lines(it["name"]):
+            r = search(it, lines)[0]
+            if r is not None:
+                put(it, lines, r, 0); break
+    # 2回目：収まらなかった県名を、空いた場所に置く（線なしで分かる位置 → 線で結ぶ位置）
+    for it in sorted((i for i in items if "box" not in i), key=lambda i: i["area"]):
+        res = [(lines, search(it, lines)) for lines in label_lines(it["name"])]
+        best = None
+        for kind in (0, 1, 2):
+            for lines, r in res:
+                if r[kind] is not None:
+                    best = (lines, r[kind], kind); break
+            if best:
+                break
+        if best is None:  # どうしても置けない時は中心に置く
+            rx, ry = it["rep"]; w, h = text_w(it["name"], fs), fs * 1.15
+            best = ([it["name"]], (rx, ry, (rx - w / 2, ry - h / 2, w, h), False), 9)
+        put(it, *best)
     return items
 
 def leader_end(it):
@@ -506,17 +551,36 @@ def svg_region_map(M, provs, region):
         items.append({"id": pid, "p": p, "name": p["name_ja"], "rep": tuple(g["rep"]), "area": g["area"],
                       "rings": map_rings(g["d"]), "d": g["d"]})
     place_labels(items, vb, fs)
+    # 県名が自分の県の中に半分も収まらない地域（県が多く名前が長い東北部など）は、地図には番号を置き、
+    # 地図の下に「番号・県名」の一覧を出す（はみ出した県名ではどの県か分からないため）
+    numbered = sum(1 for it in items if it["fit"] == 0) < len(items) * MAP_NUMBER_BELOW
+    order = {p["id"]: k for k, p in enumerate(p for p in provs.values() if p["region"] == region)}
+    for it in items:
+        it["no"] = order[it["id"]] + 1
     for it in items:
         p = it["p"]
         shape_ = f'<path class="mp-pv{" is-on" if p["has_page"] else ""}" d="{it["d"]}"/>'
+        if numbered:
+            px, py = it["rep"]; r_ = fs * 0.78
+            it["box"] = (px - r_, py - r_, 2 * r_, 2 * r_)
+            lab = (f'<circle class="mp-nc" cx="{px:.1f}" cy="{py:.1f}" r="{r_:.2f}" style="stroke-width:{fs * 0.12:.2f}px"/>'
+                   f'<text class="mp-nt" x="{px:.1f}" y="{py + fs * 0.32:.1f}" font-size="{fs * 0.88:.2f}" aria-label="{E(p["name_ja"])}">{it["no"]}</text>')
+            it["svg_shape"], it["svg_lab"] = shape_, lab
+            continue
         lab = ""
         if it["lead"]:
             ex, ey = leader_end(it); px, py = it["rep"]
             lab += (f'<path class="mp-ld" d="M{px:.1f},{py:.1f}L{ex:.1f},{ey:.1f}"/>'
                     f'<circle class="mp-dot" cx="{px:.1f}" cy="{py:.1f}" r="{fs * 0.22:.2f}"/>')
         # 縁取りの太さは文字の大きさに比例させる（地域によって地図の縮尺が違っても見た目をそろえる）
-        lab += (f'<text class="mp-lb" x="{it["x"]:.1f}" y="{it["y"] + fs * 0.38:.1f}" font-size="{fs:.2f}" '
-                f'style="stroke-width:{fs * LABEL_HALO:.2f}px">{E(p["name_ja"])}</text>')
+        n = len(it["lines"])
+        y1 = it["y"] + fs * 0.38 - fs * LINE_H * (n - 1) / 2
+        if n == 1:
+            body = E(p["name_ja"])
+        else:
+            body = "".join(f'<tspan x="{it["x"]:.1f}" y="{y1 + fs * LINE_H * k:.1f}">{E(t)}</tspan>' for k, t in enumerate(it["lines"]))
+        lab += (f'<text class="mp-lb" x="{it["x"]:.1f}" y="{y1:.1f}" font-size="{fs:.2f}" '
+                f'style="stroke-width:{fs * LABEL_HALO:.2f}px" aria-label="{E(p["name_ja"])}">{body}</text>')
         it["svg_shape"], it["svg_lab"] = shape_, lab
     # 県の形 → 線・点 → 県名 の順に重ねる（県名がいちばん上）
     for it in items:
@@ -533,8 +597,19 @@ def svg_region_map(M, provs, region):
             s.append(f'<g class="mp-ln" data-href="/{GUIDE_ROOT}/{p["slug"]}/" aria-hidden="true">{hit}{it["svg_lab"]}</g>')
         else:
             s.append(f'<g class="mp-off">{it["svg_lab"]}</g>')
-    return (f'<svg class="mp mp-reg" viewBox="{vb[0]:.1f} {vb[1]:.1f} {vb[2]:.1f} {vb[3]:.1f}" role="img" aria-label="{E(region)}の地図">'
-            + "".join(s) + "</svg>")
+    svg = (f'<svg class="mp mp-reg" viewBox="{vb[0]:.1f} {vb[1]:.1f} {vb[2]:.1f} {vb[3]:.1f}" role="img" aria-label="{E(region)}の地図">'
+           + "".join(s) + "</svg>")
+    leg = ""
+    if numbered:
+        lis = []
+        for it in sorted(items, key=lambda i: i["no"]):
+            p = it["p"]
+            nm = "<wbr>".join(E(t) for t in label_lines(p["name_ja"])[-1])   # 折り返すなら意味の切れ目で
+            inner = f'<span class="mp-leg-n">{it["no"]}</span><span class="mp-leg-t">{nm}</span>'
+            lis.append(f'<li><a href="/{GUIDE_ROOT}/{p["slug"]}/">{inner}</a></li>' if p["has_page"]
+                       else f'<li class="is-off"><span>{inner}</span></li>')
+        leg = f'<ol class="mp-leg" aria-label="地図の番号と県名">{"".join(lis)}</ol>'
+    return svg, leg
 
 # ===== 気候（月別の平均気温・降水量） ==============================
 # データは tools/make_climate_data.py で作る（WMO気候平年値 1991〜2020年＝タイ気象局の公式値）
@@ -1103,12 +1178,13 @@ def build_pages(data, site, footer_html):
                            f'<span class="g-pcard-d">{E(p.get("title"))}</span></div></a>')
             else:
                 lis.append(f'<span class="g-chip">{E(p["name_ja"])}<small>準備中</small></span>')
+        map_svg, map_leg = svg_region_map(M, PV, r)
         body = f'''<section class="g-wrap g-intro">
   <p class="g-lbl">{en}</p>
   <h1 class="g-h1">{E(r)}</h1>
   <p class="g-lead">{len(members)}都県。地図か下の一覧から県を選んでください。</p>
 </section>
-<div class="g-wrap"><div class="g-map g-map-reg">{svg_region_map(M, PV, r)}</div>
+<div class="g-wrap"><div class="g-map g-map-reg">{map_svg}</div>{map_leg}
 <section class="g-sec"><h2 class="g-h2">{E(r)}の都県</h2><div class="g-region-b">{"".join(lis)}</div></section>
 <p class="g-back"><a href="/{GUIDE_ROOT}/">‹ タイ観光ガイド（地図）へ戻る</a></p></div>'''
         write(f"{slug}/index.html", page(f"{r}の観光ガイド（{len(members)}都県）｜TakaTobi", f"タイ{r}の{len(members)}都県を地図から選べる観光ガイド。",

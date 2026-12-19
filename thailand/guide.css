@@ -184,6 +184,20 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;u
 .mp-ld{fill:none;stroke:#D9B26A;stroke-width:1}
 .mp-dot{fill:#D9B26A}
 .mp-off .mp-ld{stroke:#7D849A}.mp-off .mp-dot{fill:#7D849A}
+/* 県が多い地域の地図：県に番号、地図の下に番号と県名の一覧 */
+.mp-nc{fill:#D9B26A;stroke:#0E1424;vector-effect:non-scaling-stroke}
+.mp-nt{fill:#0E1424;font-weight:700;text-anchor:middle;font-family:'Zen Kaku Gothic New',sans-serif}
+.mp-off .mp-nc{fill:#7D849A}
+.mp .mp-ln:hover .mp-nc,.mp .mp-ln:active .mp-nc{fill:#F5EBDD}
+.g-map-reg:has(+ .mp-leg){margin-bottom:16px}
+.mp-leg{max-width:560px;margin:0 auto 40px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px}
+.mp-leg li a,.mp-leg li>span{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;color:#F5EBDD;text-decoration:none;font-size:14px;line-height:1.3}
+.mp-leg-t{word-break:keep-all;overflow-wrap:anywhere;letter-spacing:.02em}
+.mp-leg li a:hover{background:rgba(217,178,106,.12)}
+.mp-leg li.is-off>span{color:#7D849A}
+.mp-leg-n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#D9B26A;color:#0E1424;font-size:12px;font-weight:700}
+.mp-leg li.is-off .mp-leg-n{background:#7D849A}
+@media (min-width:641px){.mp-leg{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
 /* トップページ：地図＋地域ごとの県名ボタン */
 .g-top{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:40px;align-items:start;margin-bottom:56px}
