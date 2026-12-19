@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Kanit:wght@400&amp;family=Shippori+Mincho:wght@600;800&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/thailand/guide.css?v=973b0fb3">
+<link rel="stylesheet" href="/thailand/guide.css?v=a3317c41">
 </head>
 <body>
 <div class="g-page">
@@ -72,6 +72,15 @@ document.querySelectorAll('.g-map').forEach(function(m){
   m.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go(e);}});
 });
 document.addEventListener('touchstart',function(){},{passive:true});
+// トップページ：県名ボタンにカーソルを乗せる（またはTabで選ぶ）と、地図のその県を光らせる
+document.querySelectorAll('.g-pbtn[data-pid]').forEach(function(b){
+  var pv=document.querySelector('.mp-top .mp-pv[data-pid="'+b.getAttribute('data-pid')+'"]');
+  if(!pv)return;
+  function on(){pv.classList.add('is-hl');}
+  function off(){pv.classList.remove('is-hl');}
+  b.addEventListener('mouseenter',on);b.addEventListener('mouseleave',off);
+  b.addEventListener('focus',on);b.addEventListener('blur',off);
+});
 </script>
 </body>
 </html>

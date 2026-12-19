@@ -304,6 +304,15 @@ document.querySelectorAll('.g-map').forEach(function(m){{
   m.addEventListener('keydown',function(e){{if(e.key==='Enter'||e.key===' '){{e.preventDefault();go(e);}}}});
 }});
 document.addEventListener('touchstart',function(){{}},{{passive:true}});
+// トップページ：県名ボタンにカーソルを乗せる（またはTabで選ぶ）と、地図のその県を光らせる
+document.querySelectorAll('.g-pbtn[data-pid]').forEach(function(b){{
+  var pv=document.querySelector('.mp-top .mp-pv[data-pid="'+b.getAttribute('data-pid')+'"]');
+  if(!pv)return;
+  function on(){{pv.classList.add('is-hl');}}
+  function off(){{pv.classList.remove('is-hl');}}
+  b.addEventListener('mouseenter',on);b.addEventListener('mouseleave',off);
+  b.addEventListener('focus',on);b.addEventListener('blur',off);
+}});
 </script>
 </body>
 </html>
@@ -446,7 +455,7 @@ def svg_top_map(M, provs, region_pages):
     s = []
     for pid, g in M["provinces"].items():
         on = provs[pid]["region"] in region_pages
-        s.append(f'<path class="mp-pv{" is-on" if on else ""}" d="{g["d_lo"]}"/>')
+        s.append(f'<path class="mp-pv{" is-on" if on else ""}" data-pid="{pid}" d="{g["d_lo"]}"/>')
     order = [r for r in REGION_INFO if r in M["regions"]]
     for r in order:
         g = M["regions"][r]; on = r in region_pages
@@ -670,8 +679,8 @@ def build_pages(data, site, footer_html):
         pub = [p for p in members if p["has_page"]]
         if r in region_pages:
             slug = REGION_INFO[r][0]
-            btns = "".join(f'<a class="g-pbtn" href="/{GUIDE_ROOT}/{p["slug"]}/">{E(p["name_ja"])}</a>' for p in pub)
-            btns += "".join(f'<span class="g-pbtn is-off">{E(p["name_ja"])}</span>' for p in members if not p["has_page"])
+            btns = "".join(f'<a class="g-pbtn" data-pid="{p["id"]}" href="/{GUIDE_ROOT}/{p["slug"]}/">{E(p["name_ja"])}</a>' for p in pub)
+            btns += "".join(f'<span class="g-pbtn is-off" data-pid="{p["id"]}">{E(p["name_ja"])}</span>' for p in members if not p["has_page"])
             regs.append(f'<section class="g-treg"><h2 class="g-treg-h"><a href="/{GUIDE_ROOT}/{slug}/">{E(r)}<span class="g-treg-n">{len(members)}都県</span><span class="g-treg-go">地域ページ ›</span></a></h2>'
                         f'<div class="g-pbtns">{btns}</div></section>')
         else:

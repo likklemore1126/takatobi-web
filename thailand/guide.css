@@ -158,6 +158,9 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;u
 .mp path{vector-effect:non-scaling-stroke}
 .mp-pv{fill:#131B30;stroke:#D9B26A;stroke-opacity:.22;stroke-width:.7}
 .mp-pv.is-on{fill:#1F2B4A;stroke-opacity:.55}
+.mp-pv{transition:fill .15s}
+.mp-top .mp-pv.is-hl{fill:#D9B26A;stroke:#F5EBDD;stroke-opacity:1}
+.mp-top .mp-pv.is-hl:not(.is-on){fill:#8A91A6}
 .mp-reg .mp-pv{stroke-width:1}
 .mp-reg .mp-pv.is-on{fill:#2B3A63;stroke-opacity:.95}
 .mp-reg .mp-pv:not(.is-on){fill:#161F38;stroke-opacity:.45}
