@@ -54,7 +54,7 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;u
 .g-credit{font-size:10px;color:#CFC6B8}
 
 /* 県トップの写真 */
-.g-hero{position:relative;max-width:1200px;margin:20px auto 0;padding:0 24px;box-sizing:border-box}
+.g-hero{position:relative;max-width:min(1200px,calc(min(68vh,600px)*4/3 + 48px));margin:20px auto 0;padding:0 24px;box-sizing:border-box}
 .g-ph-hero{aspect-ratio:4/3;border-radius:14px}
 .g-pill{position:absolute;right:36px;bottom:12px;display:inline-flex;flex-wrap:wrap;gap:2px 8px;align-items:center;font-size:11px;line-height:1.4;color:#F5EBDD;background:rgba(14,20,36,.75);padding:4px 12px;border-radius:999px}
 .g-intro-p{padding-top:36px}
@@ -84,7 +84,7 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;u
 .g-official{margin:0 0 24px;font-size:14px;color:#CFC6B8}
 .g-gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 40px}
 .g-fig{margin:0}
-.g-fig-main{grid-column:1/-1}
+.g-fig-main{grid-column:1/-1;width:100%;max-width:calc(min(68vh,600px)*4/3);justify-self:center}
 .g-cap{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin-top:8px;font-size:12px;line-height:1.6;color:#CFC6B8}
 .g-cap-t{color:#EDE3D3;flex-basis:100%}
 .g-cap-l{color:#D9B26A;text-decoration:none}.g-cap-l:hover{text-decoration:underline}
