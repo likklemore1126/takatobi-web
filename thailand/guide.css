@@ -166,13 +166,13 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;u
 .mp-rg.is-on{stroke-opacity:1;stroke-width:2.2}
 .mp-hit{fill:transparent}
 .g-map,.g-map *{-webkit-tap-highlight-color:rgba(0,0,0,0)}
-.mp a{cursor:pointer;-webkit-tap-highlight-color:rgba(0,0,0,0)}
+.mp .mp-ln{cursor:pointer;-webkit-tap-highlight-color:rgba(0,0,0,0)}
 .mp-reg rect.mp-hit{rx:3px;ry:3px}
-.mp a:hover .mp-hit,.mp a:focus-visible .mp-hit{fill:rgba(217,178,106,.12)}
-.mp a:active .mp-hit{fill:rgba(217,178,106,.35)}
-.mp-reg a:active rect.mp-hit{fill:#D9B26A;stroke:#D9B26A;stroke-width:6px;stroke-linejoin:round;vector-effect:non-scaling-stroke;opacity:.35}
-.mp-reg a:hover .mp-pv.is-on,.mp-reg a:focus-visible .mp-pv.is-on,.mp-reg a:active .mp-pv.is-on{fill:#3E5490}
-.mp a:focus{outline:none}
+.mp .mp-ln:hover .mp-hit,.mp .mp-ln:focus-visible .mp-hit{fill:rgba(217,178,106,.12)}
+.mp .mp-ln:active .mp-hit{fill:rgba(217,178,106,.35)}
+.mp-reg .mp-ln:active rect.mp-hit{fill:#D9B26A;stroke:#D9B26A;stroke-width:6px;stroke-linejoin:round;vector-effect:non-scaling-stroke;opacity:.35}
+.mp-reg .mp-ln:hover .mp-pv.is-on,.mp-reg .mp-ln:focus-visible .mp-pv.is-on,.mp-reg .mp-ln:active .mp-pv.is-on{fill:#3E5490}
+.mp .mp-ln:focus{outline:none}
 .mp-rt{font-family:'Shippori Mincho',serif;font-weight:800;font-size:36px;fill:#F5EBDD;text-anchor:middle;paint-order:stroke;stroke:#0E1424;stroke-width:6px}
 .mp-rs{font-size:20px;fill:#D9B26A;text-anchor:middle;paint-order:stroke;stroke:#0E1424;stroke-width:4px}
 .mp-off .mp-rt{fill:#8A91A6}.mp-off .mp-rs{fill:#8A91A6}

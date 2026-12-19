@@ -290,6 +290,20 @@ document.querySelectorAll('img[data-fb]').forEach(function(im){{
   im.addEventListener('error',fb);
   if(im.complete&&im.naturalWidth===0&&im.getAttribute('src'))fb();
 }});
+// 地図：県・地域をタッチ／クリック／Enterで移動する。
+// SVGの中を<a>リンクにすると、iPhoneのSafariがタッチ時の暗い枠を地図の左上から大きくずれた形で描くため、リンクにはしない。
+document.querySelectorAll('.g-map').forEach(function(m){{
+  function go(e){{
+    var g=e.target&&e.target.closest?e.target.closest('[data-href]'):null;
+    if(!g||!m.contains(g))return;
+    var u=g.getAttribute('data-href');
+    if(e.metaKey||e.ctrlKey||e.button===1){{window.open(u,'_blank');}}else{{location.href=u;}}
+  }}
+  m.addEventListener('click',go);
+  m.addEventListener('auxclick',function(e){{if(e.button===1)go(e);}});
+  m.addEventListener('keydown',function(e){{if(e.key==='Enter'||e.key===' '){{e.preventDefault();go(e);}}}});
+}});
+document.addEventListener('touchstart',function(){{}},{{passive:true}});
 </script>
 </body>
 </html>
@@ -451,7 +465,7 @@ def svg_top_map(M, provs, region_pages):
                 f'<text class="mp-rs" x="{x}" y="{y + 36}">{sub}</text>')
         if on:
             slug = REGION_INFO[r][0]
-            s.append(f'<a href="/{GUIDE_ROOT}/{slug}/" aria-label="{E(r)}の都県を見る"><path class="mp-hit" d="{g["d"]}"/>{lab}</a>')
+            s.append(f'<g class="mp-ln" data-href="/{GUIDE_ROOT}/{slug}/" role="link" tabindex="0" aria-label="{E(r)}の都県を見る"><path class="mp-hit" d="{g["d"]}"/>{lab}</g>')
         else:
             s.append(f'<g class="mp-off">{lab}</g>')
     return (f'<svg class="mp mp-top" viewBox="0 0 {M["vw"]} {M["vh"]}" role="img" aria-label="タイの地域地図">'
@@ -495,7 +509,7 @@ def svg_region_map(M, provs, region):
     for it in items:
         p = it["p"]
         if p["has_page"]:
-            s.append(f'<a href="/{GUIDE_ROOT}/{p["slug"]}/" aria-label="{E(p["name_ja"])}">{it["svg_shape"]}</a>')
+            s.append(f'<g class="mp-ln" data-href="/{GUIDE_ROOT}/{p["slug"]}/" role="link" tabindex="0" aria-label="{E(p["name_ja"])}">{it["svg_shape"]}</g>')
         else:
             s.append(f'<g class="mp-off">{it["svg_shape"]}</g>')
     for it in items:
@@ -503,7 +517,7 @@ def svg_region_map(M, provs, region):
         bx, by, bw, bh = it["box"]
         hit = f'<rect class="mp-hit" x="{bx:.1f}" y="{by:.1f}" width="{bw:.1f}" height="{bh:.1f}"/>'
         if p["has_page"]:
-            s.append(f'<a href="/{GUIDE_ROOT}/{p["slug"]}/" tabindex="-1" aria-hidden="true">{hit}{it["svg_lab"]}</a>')
+            s.append(f'<g class="mp-ln" data-href="/{GUIDE_ROOT}/{p["slug"]}/" aria-hidden="true">{hit}{it["svg_lab"]}</g>')
         else:
             s.append(f'<g class="mp-off">{it["svg_lab"]}</g>')
     return (f'<svg class="mp mp-reg" viewBox="{vb[0]:.1f} {vb[1]:.1f} {vb[2]:.1f} {vb[3]:.1f}" role="img" aria-label="{E(region)}の地図">'

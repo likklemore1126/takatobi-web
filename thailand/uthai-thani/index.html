@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Kanit:wght@400&amp;family=Shippori+Mincho:wght@600;800&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/thailand/guide.css?v=29afe2a5">
+<link rel="stylesheet" href="/thailand/guide.css?v=76a8b779">
 </head>
 <body>
 <div class="g-page">
@@ -65,6 +65,20 @@ document.querySelectorAll('img[data-fb]').forEach(function(im){
   im.addEventListener('error',fb);
   if(im.complete&&im.naturalWidth===0&&im.getAttribute('src'))fb();
 });
+// 地図：県・地域をタッチ／クリック／Enterで移動する。
+// SVGの中を<a>リンクにすると、iPhoneのSafariがタッチ時の暗い枠を地図の左上から大きくずれた形で描くため、リンクにはしない。
+document.querySelectorAll('.g-map').forEach(function(m){
+  function go(e){
+    var g=e.target&&e.target.closest?e.target.closest('[data-href]'):null;
+    if(!g||!m.contains(g))return;
+    var u=g.getAttribute('data-href');
+    if(e.metaKey||e.ctrlKey||e.button===1){window.open(u,'_blank');}else{location.href=u;}
+  }
+  m.addEventListener('click',go);
+  m.addEventListener('auxclick',function(e){if(e.button===1)go(e);});
+  m.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go(e);}});
+});
+document.addEventListener('touchstart',function(){},{passive:true});
 </script>
 </body>
 </html>
