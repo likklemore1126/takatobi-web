@@ -23,6 +23,18 @@ import openpyxl
 IMAGE_BASE = "/images/spots/"
 FALLBACK_IMAGE = "/images/spots/noimage.svg"
 GUIDE_ROOT = "thailand"          # 公開URL: https://takatobi.jp/thailand/
+
+def _css_version():
+    """guide.css の中身から短い版番号を作る。CSSを直すと番号が変わり、ブラウザが古いCSSを使い続けなくなる。"""
+    import hashlib
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", GUIDE_ROOT, "guide.css")
+    try:
+        with open(p, "rb") as f:
+            return hashlib.md5(f.read()).hexdigest()[:8]
+    except OSError:
+        return datetime.date.today().strftime("%Y%m%d")
+
+CSS_VER = _css_version()
 NOINDEX = True                    # サンプル期間中は検索エンジンに載せない
 ADOPTED = "採用"                  # 公開してよい採用ステータス（完全一致）
 OWN_SITE = "TakaTobi"             # 素材サイト欄がこれで始まる写真＝TAKA自身の撮影
@@ -246,7 +258,7 @@ def page(title, desc, body, crumbs, footer_html):
 <link rel="icon" href="/images/favicon-192.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 {FONTS}
-<link rel="stylesheet" href="/{GUIDE_ROOT}/guide.css">
+<link rel="stylesheet" href="/{GUIDE_ROOT}/guide.css?v={CSS_VER}">
 </head>
 <body>
 <div class="g-page">

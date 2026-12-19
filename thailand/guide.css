@@ -165,7 +165,8 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;u
 .mp-rg{fill:none;stroke:#D9B26A;stroke-opacity:.45;stroke-width:1.2}
 .mp-rg.is-on{stroke-opacity:1;stroke-width:2.2}
 .mp-hit{fill:transparent}
-.mp a{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.g-map,.g-map *{-webkit-tap-highlight-color:rgba(0,0,0,0)}
+.mp a{cursor:pointer;-webkit-tap-highlight-color:rgba(0,0,0,0)}
 .mp-reg rect.mp-hit{rx:3px;ry:3px}
 .mp a:hover .mp-hit,.mp a:focus-visible .mp-hit{fill:rgba(217,178,106,.12)}
 .mp a:active .mp-hit{fill:rgba(217,178,106,.35)}
