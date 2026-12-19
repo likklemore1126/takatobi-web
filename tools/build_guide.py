@@ -800,8 +800,11 @@ def ev_card(e, PV, booking, S, events_url):
     for x in e["province_ids"]:
         mine = [b for b in booking if b["province_id"] == x]
         hotels = [b for b in mine if b["kind"] == "ホテル"][:4]
-        # バンコクの12Goは「バンコク発」なので、バンコクで開かれるイベントへの行き方としては出さない
-        moves = [] if x == "TH-10" else [b for b in mine if b["kind"] == "移動"][:2]
+        # バンコクの12Goは「バンコク発」の路線なので、バンコクのイベントには12Goのトップ（タイ国内の移動を探す）だけを出す
+        moves = [b for b in mine if b["kind"] == "移動"]
+        moves = [b for b in moves if "タイ国内" in b["name"]][:1] if x == "TH-10" else moves[:2]
+        if not moves:   # この県行きの12Goが無い時は、12Goのトップ（全国の行）を出す
+            moves = [b for b in booking if not b["province_id"] and b["ad"] and b["kind"] == "移動"][:1]
         tours = interleave([b for b in mine if b["kind"] == "ツアー"])
         if not (hotels or moves or tours):
             continue
@@ -814,6 +817,10 @@ def ev_card(e, PV, booking, S, events_url):
                 hotels = hotels + tours[:2]
         bk.append(f'<div class="ev-bk"><p class="ev-bk-h">{E(p["name_ja"])}の宿・ツアー・移動<span class="g-adlbl">広告</span></p>'
                   f'<div class="g-bks">{book_buttons(hotels + moves)}</div>{tour_link}</div>')
+    if not e["province_ids"]:   # 全国のイベント：全国向けの予約リンク（広告のもの）
+        nat = [b for b in booking if not b["province_id"] and b["ad"]]
+        if nat:
+            bk.append(f'<div class="ev-bk"><p class="ev-bk-h">タイ国内の移動<span class="g-adlbl">広告</span></p><div class="g-bks">{book_buttons(nat)}</div></div>')
     srcs = ", ".join(f'<a href="{E(S[i]["url"])}" target="_blank" rel="noopener">{E(S[i]["publisher"])}</a>' for i in e["source_ids"] if i in S and S[i]["url"])
     venue = "・".join(v for v in (e["place"], e["venue"]) if v)
     return f'''<article class="ev-card" id="{e["id"].lower()}" data-start="{e["start"]}" data-end="{e["end"]}" data-est="{1 if e["certainty"] == "例年" else 0}" data-pids="{" ".join(e["province_ids"])}" data-regions="{E(" ".join(r.replace("（イサーン）", "") for r in regions) or "全国")}">
@@ -1134,7 +1141,7 @@ def build_pages(data, site, footer_html):
 <div id="evList">{cards}</div>
 <p class="g-note">日程・内容は主催者の発表で変わることがあります。「日程未発表・例年の時期」は前年までの実績からの目安です。お出かけ前に公式情報をご確認ください。</p>
 {AD_NOTE}
-{f'<section class="g-sec ev-trav"><h2 class="g-h3">タイ国内の移動（公式予約）</h2><div class="g-bks">{book_buttons(trav)}</div></section>' if trav else ""}
+{f'<section class="g-sec ev-trav"><h2 class="g-h3">タイ国内の移動の予約</h2><div class="g-bks">{book_buttons(trav)}</div></section>' if trav else ""}
 </div></div>'''
         write("events/index.html", page("タイのイベントカレンダー（祭り・フェス）｜TakaTobi",
                                         "タイ各地の祭り・フェス・アートイベントを開催の近い順に。地図と一覧で探して、県の観光ガイドや宿・ツアーの予約へ。",

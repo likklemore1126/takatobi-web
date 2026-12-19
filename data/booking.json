@@ -16,6 +16,14 @@
   "ad": false
  },
  {
+  "province_id": "",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "タイ国内の移動を探す（バス・列車・フェリー・飛行機）",
+  "url": "https://12go.asia/jp?z=16726565&sub_id=web_events",
+  "ad": true
+ },
+ {
   "province_id": "TH-10",
   "kind": "ホテル",
   "service": "Agoda",
@@ -2053,6 +2061,14 @@
   "service": "Trip.com",
   "name": "ナラーティワートのホテルを探す",
   "url": "https://www.trip.com/t/rqKA5mPCzV2",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "タイ国内の移動を探す（バス・列車・フェリー・飛行機）",
+  "url": "https://12go.asia/jp?z=16726565&sub_id=web_bangkok",
   "ad": true
  },
  {
