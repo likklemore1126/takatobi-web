@@ -349,7 +349,8 @@ def text_w(t, fs):
     return sum(fs * (0.6 if ord(c) < 128 else 1.0) for c in t)
 
 def place_labels(items, vb, fs):
-    """県名を重ならないように置く。置けない時は近くの空いた場所へずらし、県の中の点と線で結ぶ。
+    """県名を重ならないように置く。置けない時は近くの空いた場所へずらす。ずらした先が自分の県の外で、
+    県の点にもかかっていない時だけ、県の中の点と線で結ぶ。
     items: [{"name","rep","rings","area"}] → 各itemに x, y, box, lead(bool) を足して返す"""
     vx, vy, vw, vh = vb
     gap = fs * 0.18
@@ -377,7 +378,7 @@ def place_labels(items, vb, fs):
         rx, ry = it["rep"]
         cands = [(0, 0)] + [(fs * k * math.cos(math.radians(a)), fs * k * math.sin(math.radians(a)) * 0.8)
                             for k in (0.7, 1.2, 1.8, 2.5, 3.3, 4.2, 5.2, 6.5, 8, 10) for a in range(0, 360, 20)]
-        best = None
+        best = plain = leader = None
         for dx, dy in cands:
             cx, cy = rx + dx, ry + dy
             b = (cx - w / 2, cy - h / 2, w, h)
@@ -388,10 +389,17 @@ def place_labels(items, vb, fs):
             inside = all(in_rings(px, cy, it["rings"]) for px in (b[0], cx, b[0] + w))
             if near and inside:
                 best = (cx, cy, b, False); break
-            if best is None:
-                best = (cx, cy, b, True)
-            if not near:
+            # 県名の中心が自分の県の中にある、または県名が県の点の上にかかっている時は、
+            # どの県の名前か見て分かるので、ピンと線は付けない
+            covers = b[0] <= rx <= b[0] + w and b[1] <= ry <= b[1] + h
+            if plain is None and (covers or in_rings(cx, cy, it["rings"])):
+                plain = (cx, cy, b, False)
+            if leader is None:
+                leader = (cx, cy, b, True)
+            if plain is not None:
                 break
+        if best is None:
+            best = plain or leader
         if best is None:  # どうしても置けない時は中心に置く
             best = (rx, ry, (rx - w / 2, ry - h / 2, w, h), False)
         it["x"], it["y"], it["box"], it["lead"] = best
