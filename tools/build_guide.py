@@ -762,7 +762,10 @@ def booking_html(p, booking):
                 if rest else "")
         parts.append(f'<div class="g-bkg"><h3>ツアー・体験</h3><div class="g-bks g-bks-1">{book_buttons(first)}</div>{more}</div>')
     if moves:
-        parts.append(f'<div class="g-bkg"><h3>移動（バス・列車・フェリー）</h3><div class="g-bks">{book_buttons(moves)}</div></div>')
+        first, rest = moves[:6], moves[6:]
+        more = (f'<details class="g-bkmore"><summary>ほかの行き先・予約先（{len(rest)}件）</summary><div class="g-bks">{book_buttons(rest)}</div></details>'
+                if rest else "")
+        parts.append(f'<div class="g-bkg"><h3>移動（バス・列車・フェリー）</h3><div class="g-bks">{book_buttons(first)}</div>{more}</div>')
     return (f'<section class="g-sec" id="booking"><h2 class="g-h2">ホテル・ツアー・移動の予約<span class="g-adlbl">広告を含みます</span></h2>'
             + "".join(parts) + AD_NOTE + '</section>')
 
@@ -780,7 +783,8 @@ def ev_card(e, PV, booking, S, events_url):
     for x in e["province_ids"]:
         mine = [b for b in booking if b["province_id"] == x]
         hotels = [b for b in mine if b["kind"] == "ホテル"][:4]
-        moves = [b for b in mine if b["kind"] == "移動"][:2]
+        # バンコクの12Goは「バンコク発」なので、バンコクで開かれるイベントへの行き方としては出さない
+        moves = [] if x == "TH-10" else [b for b in mine if b["kind"] == "移動"][:2]
         tours = interleave([b for b in mine if b["kind"] == "ツアー"])
         if not (hotels or moves or tours):
             continue

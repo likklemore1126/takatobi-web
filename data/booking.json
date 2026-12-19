@@ -2054,5 +2054,173 @@
   "name": "ナラーティワートのホテルを探す",
   "url": "https://www.trip.com/t/rqKA5mPCzV2",
   "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → チェンマイ",
+  "url": "https://12go.asia/jp/travel/Bangkok/Chiang-Mai/?z=16726565&sub_id=web_chiangmai",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → パタヤ",
+  "url": "https://12go.asia/jp/travel/Bangkok/Pattaya/?z=16726565&sub_id=web_pattaya",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → プーケット",
+  "url": "https://12go.asia/jp/travel/Bangkok/Phuket/?z=16726565&sub_id=web_phuket",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → カンチャナブリー",
+  "url": "https://12go.asia/jp/travel/Bangkok/Kanchanaburi/?z=16726565&sub_id=web_kanchanaburi",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → アユタヤ",
+  "url": "https://12go.asia/jp/travel/Bangkok/Ayutthaya/?z=16726565&sub_id=web_ayutthaya",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ホアヒン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Hua-Hin/?z=16726565&sub_id=web_huahin",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → クラビ",
+  "url": "https://12go.asia/jp/travel/Bangkok/Krabi/?z=16726565&sub_id=web_krabi",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → サムイ島",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Samui/?z=16726565&sub_id=web_kohsamui",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → チェンライ",
+  "url": "https://12go.asia/jp/travel/Bangkok/Chiang-Rai/?z=16726565&sub_id=web_chiangrai",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → サメット島",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Samet/?z=16726565&sub_id=web_kohsamet",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → スコータイ",
+  "url": "https://12go.asia/jp/travel/Bangkok/Sukhothai/?z=16726565&sub_id=web_sukhothai",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → スラータニー",
+  "url": "https://12go.asia/jp/travel/Bangkok/Surat-Thani/?z=16726565&sub_id=web_suratthani",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → タオ島",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Tao/?z=16726565&sub_id=web_kohtao",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → トラート",
+  "url": "https://12go.asia/jp/travel/Bangkok/Trat/?z=16726565&sub_id=web_trat",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ナコンラチャシマ",
+  "url": "https://12go.asia/jp/travel/Bangkok/Nakhon-Ratchasima/?z=16726565&sub_id=web_nakhonratchasima",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ハートヤイ",
+  "url": "https://12go.asia/jp/travel/Bangkok/Hat-Yai/?z=16726565&sub_id=web_hatyai",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → パンガン島",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Phangan/?z=16726565&sub_id=web_kohphangan",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ペッチャブリー",
+  "url": "https://12go.asia/jp/travel/Bangkok/Phetchaburi/?z=16726565&sub_id=web_phetchaburi",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ラヨーン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Rayong/?z=16726565&sub_id=web_rayong",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → リペ島",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Lipe-Immigration-point/?z=16726565&sub_id=web_kohlipe",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ロッブリー",
+  "url": "https://12go.asia/jp/travel/Bangkok/Lopburi/?z=16726565&sub_id=web_lopburi",
+  "ad": true
  }
 ]
