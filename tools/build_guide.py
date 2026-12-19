@@ -14,7 +14,7 @@ TakaTobi タイ観光ガイド ジェネレーター
   - 写真は「採用」かつライセンス確認済み・原典URLあり・画像ファイルありのものだけ公開
   - 原典ページURL（クレジット用）と画像ファイルURL（表示用）は別管理
 """
-import argparse, datetime, html, json, math, os, re, sys
+import argparse, datetime, html, itertools, json, math, os, re, sys
 
 import openpyxl
 
@@ -370,8 +370,9 @@ REGION_LABEL = {"北部": {"at": (150, 190)}, "東北部（イサーン）": {"a
                 "東部": {"at": (345, 520)}, "西部": {"at": (95, 480)}, "南部": {"at": (182, 830)}}
 MAP_SCREEN_W = 335   # 地域ページの地図がスマホで表示される幅（px）。県名の文字の大きさの基準
 LABEL_PX = 11        # 県名の文字の大きさ（スマホでのpx）
+REGION_LABEL_PX = {"東北部（イサーン）": 10}   # 県が多く名前の長い地域だけ、県名を少し小さくする
 LABEL_HALO = 0.6     # 県名の縁取りの太さ（文字の大きさに対する比）
-MAP_NUMBER_BELOW = 0.4  # 県名が自分の県の中に収まる県がこの割合より少ない地域は、地図に番号を置き下に一覧を出す
+MAP_NUMBER_BELOW = 0.25 # 県名が自分の県の中に収まる県がこの割合より少ない地域は、地図に番号を置き下に一覧を出す
 
 def map_rings(d):
     return [[tuple(map(float, pt.split(","))) for pt in r.rstrip("Z").split("L")] for r in d.split("M") if r]
@@ -391,9 +392,9 @@ def text_w(t, fs):
 
 LINE_H = 1.1   # 2行にした県名の行の間隔（文字の大きさに対する比）
 # 県名を2行に分ける位置（意味の切れ目）。ここに無い県名は2行にしない
-MAP_BREAK = {"ナコーンラーチャシーマー": "ナコーン|ラーチャシーマー", "ウボンラーチャターニー": "ウボン|ラーチャターニー",
-             "アムナートチャルーン": "アムナート|チャルーン", "ノーンブアランプー": "ノーンブア|ランプー",
-             "ウドーンターニー": "ウドーン|ターニー", "マハーサーラカーム": "マハー|サーラカーム", "サコンナコーン": "サコン|ナコーン",
+MAP_BREAK = {"ナコーンラーチャシーマー": "ナコーン|ラーチャ|シーマー", "ウボンラーチャターニー": "ウボン|ラーチャ|ターニー",
+             "アムナートチャルーン": "アムナート|チャルーン", "ノーンブアランプー": "ノーン|ブア|ランプー",
+             "ウドーンターニー": "ウドーン|ターニー", "マハーサーラカーム": "マハー|サーラ|カーム", "サコンナコーン": "サコン|ナコーン",
              "ナコーンパノム": "ナコーン|パノム", "ムクダーハーン": "ムクダー|ハーン", "チャイヤプーム": "チャイヤ|プーム",
              "シーサケート": "シー|サケート", "コーンケーン": "コーン|ケーン", "ローイエット": "ローイ|エット",
              "ノーンカーイ": "ノーン|カーイ", "カーラシン": "カーラ|シン", "ヤソートーン": "ヤソー|トーン",
@@ -409,8 +410,15 @@ MAP_BREAK = {"ナコーンラーチャシーマー": "ナコーン|ラーチャ�
 def label_lines(name):
     """県名の並べ方の候補：1行、2行（5文字以上の時）"""
     out = [[name]]
-    if name in MAP_BREAK:
-        out.append(MAP_BREAK[name].split("|"))
+    parts = MAP_BREAK.get(name, name).split("|")
+    n = len(parts)
+    # 切れ目の位置の組み合わせで、2行・3行の並べ方を作る（各行は切れ目でだけ分ける）
+    for k in (2, 3):
+        if n < k:
+            continue
+        for cut in itertools.combinations(range(1, n), k - 1):
+            b = (0,) + cut + (n,)
+            out.append(["".join(parts[b[i]:b[i + 1]]) for i in range(k)])
     return out
 
 def place_labels(items, vb, fs):
@@ -441,6 +449,13 @@ def place_labels(items, vb, fs):
         return True
     cands = [(0, 0)] + [(fs * k * math.cos(math.radians(a)), fs * k * math.sin(math.radians(a)) * 0.8)
                         for k in (0.7, 1.2, 1.8, 2.5, 3.3, 4.2, 5.2, 6.5, 8, 10) for a in range(0, 360, 20)]
+    def inside_rate(it, b, lines):
+        """県名の文字の部分のうち、自分の県の中にある割合（行ごとに横5点×縦2点を調べる）"""
+        x, y, w, h = b
+        cy = y + h / 2
+        pts = [(x + w * (i + .5) / 5, cy + fs * LINE_H * (k - (len(lines) - 1) / 2) + e)
+               for k in range(len(lines)) for e in (-fs * 0.3, fs * 0.3) for i in range(5)]
+        return sum(in_rings(px, py, it["rings"]) for px, py in pts) / len(pts)
     def search(it, lines):
         """この並べ方での (中に収まる位置, 線なしで分かる位置, 線で結ぶ位置)"""
         w = max(text_w(t, fs) for t in lines)
@@ -458,10 +473,12 @@ def place_labels(items, vb, fs):
             if inside:
                 return (cx, cy, b, False), plain, leader
             # 県名の中心が自分の県の中にある、または県名が県の点の上にかかっている時は、
-            # どの県の名前か見て分かるので、ピンと線は付けない
+            # どの県の名前か見て分かるので、ピンと線は付けない。その中では、県の中に入る部分が多く、点に近い所を選ぶ
             covers = b[0] <= rx <= b[0] + w and b[1] <= ry <= b[1] + h
-            if plain is None and (covers or in_rings(cx, cy, it["rings"])):
-                plain = (cx, cy, b, False)
+            if covers or in_rings(cx, cy, it["rings"]):
+                sc = inside_rate(it, b, lines) - math.hypot(dx, dy) / fs * 0.02
+                if plain is None or sc > plain[0]:
+                    plain = (sc, (cx, cy, b, False))
             if leader is None:
                 leader = (cx, cy, b, True)
         return None, plain, leader
@@ -479,12 +496,18 @@ def place_labels(items, vb, fs):
     for it in sorted((i for i in items if "box" not in i), key=lambda i: i["area"]):
         res = [(lines, search(it, lines)) for lines in label_lines(it["name"])]
         best = None
-        for kind in (0, 1, 2):
+        for lines, r in res:
+            if r[0] is not None:
+                best = (lines, r[0], 0); break
+        if best is None:   # 線なしで分かる位置：県の中に入る部分がいちばん多い並べ方（同じなら行の少ない方）
+            pl = [(r[1][0] - len(lines) * 0.03, lines, r[1][1]) for lines, r in res if r[1] is not None]
+            if pl:
+                sc, lines, pos = max(pl, key=lambda t: t[0])
+                best = (lines, pos, 1)
+        if best is None:
             for lines, r in res:
-                if r[kind] is not None:
-                    best = (lines, r[kind], kind); break
-            if best:
-                break
+                if r[2] is not None:
+                    best = (lines, r[2], 2); break
         if best is None:  # どうしても置けない時は中心に置く
             rx, ry = it["rep"]; w, h = text_w(it["name"], fs), fs * 1.15
             best = ([it["name"]], (rx, ry, (rx - w / 2, ry - h / 2, w, h), False), 9)
@@ -533,10 +556,11 @@ def svg_region_map(M, provs, region):
     """地域ページの地図：地域を拡大し、県ごとにリンク。県名は重ならないように配置"""
     x0, y0, x1, y1 = M["regions"][region]["bbox"]
     vw0 = x1 - x0
-    fs = LABEL_PX * (vw0 * 1.2) / MAP_SCREEN_W
+    lpx = REGION_LABEL_PX.get(region, LABEL_PX)
+    fs = lpx * (vw0 * 1.2) / MAP_SCREEN_W
     pad = max(fs * 2.5, vw0 * 0.08)
     vb = (x0 - pad, y0 - pad, x1 - x0 + 2 * pad, y1 - y0 + 2 * pad)
-    fs = LABEL_PX * vb[2] / MAP_SCREEN_W
+    fs = lpx * vb[2] / MAP_SCREEN_W
     s = []
     for pid, g in M["provinces"].items():   # 周りの県（薄く）
         if provs[pid]["region"] == region:
