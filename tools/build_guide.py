@@ -1149,9 +1149,14 @@ def build_pages(data, site, footer_html):
         info = [("地理・自然", p["geography"]), ("歴史・文化", p["history"]), ("食・特産品", p["food"]),
                 ("旅のスタイル", p["travel"]), ("注意点", p["notes"])]
         info_html = "".join(f'<div class="g-info"><h3>{E(h)}</h3><p>{nl(v)}</p></div>' for h, v in info if v)
+        def go12(a):   # バンコク発のアクセスには、この県行きの12Go（アフィリエイト）を先頭に出す
+            if "バンコク" not in a["from"] or p["id"] == "TH-10":
+                return []
+            return [b for b in data["booking"] if b["province_id"] == p["id"] and b["service"] == "12Go"]
         acc = "".join(f'<tr><th>{E(a["from"])}<br><span class="g-muted">{E(a["mode"])}</span></th>'
                       f'<td>{nl(a["route"])}<div class="g-muted g-small">所要時間：{E(a["time"]) or "要確認"} ／ 運賃：{E(a["fare"]) or "要確認"}</div>'
-                      + ('<div class="g-book">' + "".join(f'<a href="{E(b["url"])}" target="_blank" rel="noopener">{E(b["name"])} ↗</a>' for b in a["booking"]) + '</div>' if a.get("booking") else "")
+                      + ('<div class="g-book">' + "".join(f'<a href="{E(b["url"])}" target="_blank" rel="sponsored noopener">12Go：{E(b["name"].replace("（バス・列車・フェリー）", ""))} ↗</a>' for b in go12(a))
+                         + "".join(f'<a href="{E(b["url"])}" target="_blank" rel="noopener">{E(b["name"])} ↗</a>' for b in a["booking"]) + '</div>' if a.get("booking") or go12(a) else "")
                       + '</td></tr>'
                       for a in p["access"])
         acc_html = (f'<section class="g-sec"><h2 class="g-h2">アクセス</h2><table class="g-tbl">{acc}</table>'
