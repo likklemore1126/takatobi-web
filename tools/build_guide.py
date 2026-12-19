@@ -374,6 +374,10 @@ REGION_LABEL_PX = {"東北部（イサーン）": 10, "南部": 10}   # 県が�
 LABEL_HALO = 0.6     # 県名の縁取りの太さ（文字の大きさに対する比）
 MAP_NUMBER_BELOW = 0.25 # 県名が自分の県の中に収まる県がこの割合より少ない地域は、地図に番号を置き下に一覧を出す
 
+def ken(members):
+    """地域の県の数につける単位。バンコク都がある地域だけ「都県」、ほかは「県」"""
+    return "都県" if any("都" in (p.get("unit") or "") for p in members) else "県"
+
 def map_rings(d):
     return [[tuple(map(float, pt.split(","))) for pt in r.rstrip("Z").split("L")] for r in d.split("M") if r]
 
@@ -539,7 +543,8 @@ def svg_top_map(M, provs, region_pages):
         g = M["regions"][r]; L = REGION_LABEL[r]; x, y = L["at"]; on = r in region_pages
         n = sum(1 for p in provs.values() if p["region"] == r)
         pub = sum(1 for p in provs.values() if p["region"] == r and p["has_page"])
-        sub = (f"{n}都県" if pub == n else f"{pub}/{n}都県") if on else "準備中"
+        u = ken([p for p in provs.values() if p["region"] == r])
+        sub = (f"{n}{u}" if pub == n else f"{pub}/{n}{u}") if on else "準備中"
         name = r.replace("（イサーン）", "")
         lab = ""
         if "lead" in L:
@@ -549,7 +554,7 @@ def svg_top_map(M, provs, region_pages):
                 f'<text class="mp-rs" x="{x}" y="{y + 36}">{sub}</text>')
         if on:
             slug = REGION_INFO[r][0]
-            s.append(f'<g class="mp-ln" data-href="/{GUIDE_ROOT}/{slug}/" role="link" tabindex="0" aria-label="{E(r)}の都県を見る"><path class="mp-hit" d="{g["d"]}"/>{lab}</g>')
+            s.append(f'<g class="mp-ln" data-href="/{GUIDE_ROOT}/{slug}/" role="link" tabindex="0" aria-label="{E(r)}の{u}を見る"><path class="mp-hit" d="{g["d"]}"/>{lab}</g>')
         else:
             s.append(f'<g class="mp-off">{lab}</g>')
     return (f'<svg class="mp mp-top" viewBox="0 0 {M["vw"]} {M["vh"]}" role="img" aria-label="タイの地域地図">'
@@ -1164,10 +1169,10 @@ def build_pages(data, site, footer_html):
             slug = REGION_INFO[r][0]
             btns = "".join(f'<a class="g-pbtn" data-pid="{p["id"]}" href="/{GUIDE_ROOT}/{p["slug"]}/">{E(p["name_ja"])}</a>' for p in pub)
             btns += "".join(f'<span class="g-pbtn is-off" data-pid="{p["id"]}">{E(p["name_ja"])}</span>' for p in members if not p["has_page"])
-            regs.append(f'<section class="g-treg"><h2 class="g-treg-h"><a href="/{GUIDE_ROOT}/{slug}/">{E(r)}<span class="g-treg-n">{len(members)}都県</span><span class="g-treg-go">地域ページ ›</span></a></h2>'
+            regs.append(f'<section class="g-treg"><h2 class="g-treg-h"><a href="/{GUIDE_ROOT}/{slug}/">{E(r)}<span class="g-treg-n">{len(members)}{ken(members)}</span><span class="g-treg-go">地域ページ ›</span></a></h2>'
                         f'<div class="g-pbtns">{btns}</div></section>')
         else:
-            regs.append(f'<section class="g-treg is-off"><h2 class="g-treg-h"><span>{E(r)}<span class="g-treg-n">{len(members)}都県・準備中</span></span></h2></section>')
+            regs.append(f'<section class="g-treg is-off"><h2 class="g-treg-h"><span>{E(r)}<span class="g-treg-n">{len(members)}{ken(members)}・準備中</span></span></h2></section>')
     pending = [p for p in provs if p["region"] not in region_names]
     pend_html = ""
     if pending:
@@ -1209,12 +1214,12 @@ def build_pages(data, site, footer_html):
         body = f'''<section class="g-wrap g-intro">
   <p class="g-lbl">{en}</p>
   <h1 class="g-h1">{E(r)}</h1>
-  <p class="g-lead">{len(members)}都県。地図か下の一覧から県を選んでください。</p>
+  <p class="g-lead">{len(members)}{ken(members)}。地図か下の一覧から県を選んでください。</p>
 </section>
 <div class="g-wrap"><div class="g-map g-map-reg">{map_svg}</div>{map_leg}
-<section class="g-sec"><h2 class="g-h2">{E(r)}の都県</h2><div class="g-region-b">{"".join(lis)}</div></section>
+<section class="g-sec"><h2 class="g-h2">{E(r)}の{ken(members)}</h2><div class="g-region-b">{"".join(lis)}</div></section>
 <p class="g-back"><a href="/{GUIDE_ROOT}/">‹ タイ観光ガイド（地図）へ戻る</a></p></div>'''
-        write(f"{slug}/index.html", page(f"{r}の観光ガイド（{len(members)}都県）｜TakaTobi", f"タイ{r}の{len(members)}都県を地図から選べる観光ガイド。",
+        write(f"{slug}/index.html", page(f"{r}の観光ガイド（{len(members)}{ken(members)}）｜TakaTobi", f"タイ{r}の{len(members)}{ken(members)}を地図から選べる観光ガイド。",
                                          body, [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), (None, r)], footer_html))
 
     # --- イベントカレンダー（/thailand/events/）：地図＋一覧 ---
