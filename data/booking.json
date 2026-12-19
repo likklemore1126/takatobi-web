@@ -2526,5 +2526,261 @@
   "name": "バンコク → ムクダーハーン",
   "url": "https://12go.asia/jp/travel/Bangkok/Mukdahan/?z=16726565&sub_id=web_mukdahan",
   "ad": true
+ },
+ {
+  "province_id": "TH-80",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ナコーンシータンマラート",
+  "url": "https://12go.asia/jp/travel/Bangkok/Nakhon-Si-Thammarat/?z=16726565&sub_id=web_nakhonsithammarat",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → アオナン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Ao-Nang/?z=16726565&sub_id=web_aonang",
+  "ad": true
+ },
+ {
+  "province_id": "TH-81",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ランタ島",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Lanta/?z=16726565&sub_id=web_kohlanta",
+  "ad": true
+ },
+ {
+  "province_id": "TH-82",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → パンガー",
+  "url": "https://12go.asia/jp/travel/Bangkok/Phang-Nga/?z=16726565&sub_id=web_phangnga",
+  "ad": true
+ },
+ {
+  "province_id": "TH-82",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → カオラック",
+  "url": "https://12go.asia/jp/travel/Bangkok/Khao-Lak/?z=16726565&sub_id=web_khaolak",
+  "ad": true
+ },
+ {
+  "province_id": "TH-85",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ラノーン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Ranong/?z=16726565&sub_id=web_ranong",
+  "ad": true
+ },
+ {
+  "province_id": "TH-85",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → パヤーム島",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Phayam/?z=16726565&sub_id=web_kohphayam",
+  "ad": true
+ },
+ {
+  "province_id": "TH-86",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → チュンポーン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Chumphon/?z=16726565&sub_id=web_chumphon",
+  "ad": true
+ },
+ {
+  "province_id": "TH-91",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → サトゥーン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Satun/?z=16726565&sub_id=web_satun",
+  "ad": true
+ },
+ {
+  "province_id": "TH-92",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → トラン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Trang/?z=16726565&sub_id=web_trang",
+  "ad": true
+ },
+ {
+  "province_id": "TH-93",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → パッタルン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Phatthalung/?z=16726565&sub_id=web_phatthalung",
+  "ad": true
+ },
+ {
+  "province_id": "TH-94",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → パッタニー",
+  "url": "https://12go.asia/jp/travel/Bangkok/Pattani/?z=16726565&sub_id=web_pattani",
+  "ad": true
+ },
+ {
+  "province_id": "TH-95",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ヤラー",
+  "url": "https://12go.asia/jp/travel/Bangkok/Yala/?z=16726565&sub_id=web_yala",
+  "ad": true
+ },
+ {
+  "province_id": "TH-95",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ベートン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Betong/?z=16726565&sub_id=web_betong",
+  "ad": true
+ },
+ {
+  "province_id": "TH-96",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ナラーティワート",
+  "url": "https://12go.asia/jp/travel/Bangkok/Narathiwat/?z=16726565&sub_id=web_narathiwat",
+  "ad": true
+ },
+ {
+  "province_id": "TH-96",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → スガイコーロク",
+  "url": "https://12go.asia/jp/travel/Bangkok/Sungai-Kolok/?z=16726565&sub_id=web_sungaikolok",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ナコーンシータンマラート",
+  "url": "https://12go.asia/jp/travel/Bangkok/Nakhon-Si-Thammarat/?z=16726565&sub_id=web_nakhonsithammarat",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → アオナン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Ao-Nang/?z=16726565&sub_id=web_aonang",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ランタ島",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Lanta/?z=16726565&sub_id=web_kohlanta",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → パンガー",
+  "url": "https://12go.asia/jp/travel/Bangkok/Phang-Nga/?z=16726565&sub_id=web_phangnga",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → カオラック",
+  "url": "https://12go.asia/jp/travel/Bangkok/Khao-Lak/?z=16726565&sub_id=web_khaolak",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ラノーン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Ranong/?z=16726565&sub_id=web_ranong",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → パヤーム島",
+  "url": "https://12go.asia/jp/travel/Bangkok/Koh-Phayam/?z=16726565&sub_id=web_kohphayam",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → チュンポーン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Chumphon/?z=16726565&sub_id=web_chumphon",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → サトゥーン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Satun/?z=16726565&sub_id=web_satun",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → トラン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Trang/?z=16726565&sub_id=web_trang",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → パッタルン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Phatthalung/?z=16726565&sub_id=web_phatthalung",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → パッタニー",
+  "url": "https://12go.asia/jp/travel/Bangkok/Pattani/?z=16726565&sub_id=web_pattani",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ヤラー",
+  "url": "https://12go.asia/jp/travel/Bangkok/Yala/?z=16726565&sub_id=web_yala",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ベートン",
+  "url": "https://12go.asia/jp/travel/Bangkok/Betong/?z=16726565&sub_id=web_betong",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → ナラーティワート",
+  "url": "https://12go.asia/jp/travel/Bangkok/Narathiwat/?z=16726565&sub_id=web_narathiwat",
+  "ad": true
+ },
+ {
+  "province_id": "TH-10",
+  "kind": "移動",
+  "service": "12Go",
+  "name": "バンコク → スガイコーロク",
+  "url": "https://12go.asia/jp/travel/Bangkok/Sungai-Kolok/?z=16726565&sub_id=web_sungaikolok",
+  "ad": true
  }
 ]
