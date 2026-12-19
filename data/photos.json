@@ -2565,6 +2565,25 @@
   "role": "sub"
  },
  {
+  "id": "IMG-OWN-SKT-008",
+  "spot_id": "TH-64-SP-02",
+  "province_ja": "スコータイ",
+  "place": "ワット・シーチュム",
+  "title": "堂の隙間からのぞく大仏",
+  "photographer": "Tak@",
+  "site": "TakaTobi（自分撮影）",
+  "license": "TAKA本人撮影・権利者本人",
+  "license_short": "",
+  "own": true,
+  "source_page_url": "",
+  "image_file_url": "自分撮影（タイ画像フォルダ。長辺1600pxに縮小し位置情報を削除して配信）",
+  "src": "/images/spots/IMG-OWN-SKT-008.jpg",
+  "width": 1600,
+  "height": 1200,
+  "checked": "2026-12-18",
+  "role": "sub"
+ },
+ {
   "id": "IMG-OWN-PBN-003",
   "spot_id": "TH-67-SP-03",
   "province_ja": "ペッチャブーン",
