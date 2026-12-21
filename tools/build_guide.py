@@ -36,7 +36,7 @@ def _css_version():
         return datetime.date.today().strftime("%Y%m%d")
 
 CSS_VER = _css_version()
-NOINDEX = True                    # サンプル期間中は検索エンジンに載せない
+NOINDEX = False                   # True にすると全ページに「検索結果に出さない」指示を入れる（2026-12-21 公開）
 ADOPTED = "採用"                  # 公開してよい採用ステータス（完全一致）
 OWN_SITE = "TakaTobi"             # 素材サイト欄がこれで始まる写真＝TAKA自身の撮影
 TYPE_ORDER = ["寺院・文化", "自然・国立公園", "村・エコツーリズム", "市場・ショッピング", "街歩き・飲食・ショッピング"]
