@@ -238,31 +238,10 @@
   "checked": "2026-12-16"
  },
  {
-  "id": "SRC-TH-55-02",
-  "publisher": "Tourism Authority of Thailand",
-  "title": "Doi Phu Kha National Park attraction page",
-  "url": "https://www.tourismthailand.org/Attraction/doi-phu-kha-national-park",
-  "checked": "2026-12-16"
- },
- {
-  "id": "SRC-TH-57-02",
-  "publisher": "Tourism Authority of Thailand",
-  "title": "Wat Rong Khun attraction page",
-  "url": "https://www.tourismthailand.org/Attraction/wat-rong-khun",
-  "checked": "2026-12-16"
- },
- {
   "id": "SRC-TH-58-02",
   "publisher": "Tourism Authority of Thailand",
   "title": "Mae Hong Son province profile",
   "url": "https://www.tourismthailand.org/Destinations/Provinces/Mae-Hong-Son/106",
-  "checked": "2026-12-16"
- },
- {
-  "id": "SRC-TH-60-02",
-  "publisher": "Tourism Authority of Thailand",
-  "title": "Bueng Boraphet attraction page",
-  "url": "https://www.tourismthailand.org/Attraction/bueng-boraphet",
   "checked": "2026-12-16"
  },
  {
@@ -284,13 +263,6 @@
   "publisher": "Tourism Authority of Thailand",
   "title": "Phichit province profile",
   "url": "https://www.tourismthailand.org/Destinations/Provinces/Phichit/111",
-  "checked": "2026-12-16"
- },
- {
-  "id": "SRC-TH-67-02",
-  "publisher": "Tourism Authority of Thailand",
-  "title": "Si Thep Historical Park attraction page",
-  "url": "https://www.tourismthailand.org/Attraction/si-thep-historical-park",
   "checked": "2026-12-16"
  },
  {
@@ -319,6 +291,34 @@
   "publisher": "Thailand Public Relations Department / DNP",
   "title": "Thailand National Park and Forest Park Seasonal Closure Schedule 2026",
   "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/468202",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-55-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Doi Phu Kha National Park attraction page",
+  "url": "https://www.tourismthailand.org/Attraction/doi-phu-kha-national-park",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-57-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Rong Khun attraction page",
+  "url": "https://www.tourismthailand.org/Attraction/wat-rong-khun",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-60-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Bueng Boraphet attraction page",
+  "url": "https://www.tourismthailand.org/Attraction/bueng-boraphet",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "SRC-TH-67-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Si Thep Historical Park attraction page",
+  "url": "https://www.tourismthailand.org/Attraction/si-thep-historical-park",
   "checked": "2026-12-16"
  },
  {
@@ -1179,8 +1179,8 @@
   "id": "SRC-TH-16-06",
   "publisher": "Tourism Authority of Thailand",
   "title": "Pasak Chonlasit Dam",
-  "url": "https://tourismthailand.org/Attraction/pa-sak-jolasid-dam",
-  "checked": "2026-12-18"
+  "url": "https://www.tourismthailand.org/Attraction/pasak-chonlasit-dam",
+  "checked": "2026-12-21"
  },
  {
   "id": "SRC-TH-70-01",
@@ -3015,5 +3015,173 @@
   "title": "Department of Airports (Thailand)",
   "url": "https://minisite.airports.go.th/",
   "checked": "2026-12-19"
+ },
+ {
+  "id": "SRC-TH-58-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Phrathat Doi Kong Mu",
+  "url": "https://www.tourismthailand.org/Attraction/wat-phrathat-doi-kong-mu",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-58-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Chong Kham and Wat Chong Klang",
+  "url": "https://www.tourismthailand.org/Attraction/wat-chong-kham-and-wat-chong-klang",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-58-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Su Tong Pe Bridge, Tham Phu Sama Park",
+  "url": "https://www.tourismthailand.org/Attraction/su-tong-pe-bridge-tham-phu-sama-park",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-58-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Ban Rak Thai (Ban Mae O)",
+  "url": "https://www.tourismthailand.org/Attraction/ban-rak-thai",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-57-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Rong Suea Ten",
+  "url": "https://www.tourismthailand.org/Attraction/wat-rong-suea-ten",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-57-06",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Golden Triangle Park (Sop Ruak)",
+  "url": "https://www.tourismthailand.org/Attraction/golden-triangle-park",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-57-07",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Doi Mae Salong (Santikhiri)",
+  "url": "https://www.tourismthailand.org/Attraction/doi-mae-salong",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-64-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Si Satchanalai Historical Park",
+  "url": "https://www.tourismthailand.org/Attraction/si-satchanalai-historical-park",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-64-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Ramkhamhaeng National Museum",
+  "url": "https://www.tourismthailand.org/Attraction/ramkhamhaeng-national-museum",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-64-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Phra Phai Luang",
+  "url": "https://www.tourismthailand.org/Attraction/wat-phra-phai-luang",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-55-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Phrathat Chae Haeng",
+  "url": "https://www.tourismthailand.org/Attraction/wat-phrathat-chae-haeng",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-55-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Nong Bua",
+  "url": "https://www.tourismthailand.org/Attraction/wat-nong-bua",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-55-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Sao Din Na Noi",
+  "url": "https://www.tourismthailand.org/Attraction/sao-din-na-noi",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-52-02",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Thai Elephant Conservation Center",
+  "url": "https://www.tourismthailand.org/Attraction/thai-elephant-conservation-centre",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-52-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Phra Kaeo Don Tao",
+  "url": "https://www.tourismthailand.org/Attraction/wat-phra-kaeo-don-tao",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-52-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Chae Son National Park",
+  "url": "https://www.tourismthailand.org/Attraction/chae-son-national-park",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-54-03",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Luang",
+  "url": "https://www.tourismthailand.org/Attraction/wat-luang",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-54-04",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Phra That Suthon Mongkhon Khiri",
+  "url": "https://www.tourismthailand.org/Attraction/wat-phra-that-suthon-mongkhon-khiri",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-54-05",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Chom Sawan",
+  "url": "https://www.tourismthailand.org/Attraction/wat-chom-sawan",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-14-09",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Yai Chaimongkhon",
+  "url": "https://www.tourismthailand.org/Attraction/wat-yai-chaimongkhon",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-14-10",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Bang Pa-In Palace",
+  "url": "https://www.tourismthailand.org/Attraction/bang-pa-in-palace",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-14-11",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Na Phramen",
+  "url": "https://www.tourismthailand.org/Attraction/wat-na-phramen",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-16-07",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "San Phra Kan",
+  "url": "https://www.tourismthailand.org/Attraction/san-phra-kan",
+  "checked": "2026-12-21"
+ },
+ {
+  "id": "SRC-TH-16-08",
+  "publisher": "Tourism Authority of Thailand",
+  "title": "Wat Sao Thong Thong",
+  "url": "https://www.tourismthailand.org/Attraction/wat-sao-thong-thong",
+  "checked": "2026-12-21"
  }
 ]

@@ -232,6 +232,13 @@ def build_data(xlsx, site):
                if r["地域区分"] != "合計" and re.match(r"^\d+$", r["想定単位数"] or "")]
 
     booking, events = build_events(T, provinces, sources, {x["id"] for x in spots}, warnings)
+    # イベントの写真：写真台帳で「紐づくスポットID」にイベントIDを入れた写真（祭りの写真）。
+    # 無ければ、関連スポット（会場）の写真。どちらも無ければ写真なし
+    SPD = {x["id"]: x for x in spots}
+    for e in events:
+        own = sorted([p for p in photos if p["spot_id"] == e["id"]], key=lambda p: p["id"])
+        venue = next((SPD[x]["photo_ids"][0] for x in e["spot_ids"] if SPD[x]["photo_ids"]), "")
+        e["photo_id"] = own[0]["id"] if own else venue
     data = {"provinces": provinces, "spots": spots, "photos": photos,
             "sources": list(sources.values()), "regions": regions, "events": events, "booking": booking}
     return data, warnings
@@ -908,7 +915,7 @@ def booking_html(p, booking):
     return (f'<section class="g-sec" id="booking"><h2 class="g-h2">ホテル・ツアー・移動の予約<span class="g-adlbl">広告を含みます</span></h2>'
             + "".join(parts) + AD_NOTE + '</section>')
 
-def ev_card(e, PV, booking, S, events_url):
+def ev_card(e, PV, booking, S, events_url, P=None):
     regions = sorted({PV[x]["region"] for x in e["province_ids"]})
     guides = []
     for x in e["province_ids"]:
@@ -946,16 +953,25 @@ def ev_card(e, PV, booking, S, events_url):
     srcs = ", ".join(f'<a href="{E(S[i]["url"])}" target="_blank" rel="noopener">{E(S[i]["publisher"])}</a>' for i in e["source_ids"] if i in S and S[i]["url"])
     venue = "・".join(v for v in (e["place"], e["venue"]) if v)
     return f'''<article class="ev-card" id="{e["id"].lower()}" data-start="{e["start"]}" data-end="{e["end"]}" data-est="{1 if e["certainty"] == "例年" else 0}" data-pids="{" ".join(e["province_ids"])}" data-regions="{E(" ".join(r.replace("（イサーン）", "") for r in regions) or "全国")}">
+{ev_photo(P.get(e.get("photo_id")) if P else None, e["name_ja"])}<div class="ev-head">
 <p class="ev-date"><span class="ev-when">{ev_when(e)}</span><span class="ev-badge" hidden></span>{cert_note(e)}</p>
 <h3 class="ev-name">{E(e["name_ja"])}</h3>
 <p class="ev-offn">{E(e["name_official"])}</p>
-<p class="ev-place"><span class="g-tag">{E(e["type"])}</span>{E(venue)}</p>
+<p class="ev-place"><span class="g-tag">{E(e["type"])}</span>{E(venue)}</p></div>
 <p class="ev-sum">{nl(e["summary"])}</p>
 {f'<p class="ev-tip"><b>旅のヒント</b>{nl(e["tips"])}</p>' if e["tips"] else ""}
 <div class="ev-links">{"".join(guides)}{off}</div>
 {"".join(bk)}
 {f'<p class="ev-src">情報源：{srcs}（{E(e["checked"])}確認）</p>' if srcs else ""}
 </article>'''
+
+def ev_photo(p, alt):
+    """イベントカードの写真（右上。スマホでは上）とクレジット"""
+    if not p:
+        return ""
+    src = "" if p.get("own") else f' <a href="{E(p["source_page_url"])}" target="_blank" rel="noopener">原典</a>'
+    return (f'<figure class="ev-ph"><div class="g-ph g-ph-32">{img_tag(p, "g-img", alt)}</div>'
+            f'<figcaption>{credit(p, short=True)}{src}</figcaption></figure>')
 
 def svg_event_map(M, PV, events):
     """イベントページの地図：イベントのある県を明るくし、県の中心に件数の丸を置く。丸を押すとその県で絞り込む"""
@@ -1074,15 +1090,18 @@ TOP_START = "<!-- TAKATOBI-EVENTS:START（tools/build_guide.py が自動で作�
 TOP_END = "<!-- TAKATOBI-EVENTS:END -->"
 TOP_MAX = 12   # トップに埋め込む候補の数（終わったものはJSで隠すので多めに）
 
-def top_events_block(events, PV, guide=""):
+def top_events_block(events, PV, guide="", P=None):
     today = datetime.date.today().isoformat()
     cand = [e for e in events if e["end"] >= today][:TOP_MAX]
     cards = []
     for e in cand:
         place = e["place"] or "・".join(PV[x]["name_ja"] for x in e["province_ids"]) or "全国"
-        cards.append(f'<a class="te-card" href="/{GUIDE_ROOT}/events/#{e["id"].lower()}" data-start="{e["start"]}" data-end="{e["end"]}" data-est="{1 if e["certainty"] == "例年" else 0}" hidden>'
-                     f'<span class="ev-badge" hidden></span><span class="te-when">{ev_when(e)}</span>'
-                     f'<b class="te-name">{E(e["name_ja"])}</b><span class="te-place">{E(place)}</span></a>')
+        ph = (P or {}).get(e.get("photo_id"))
+        thumb = (f'<span class="te-ph"><img src="{E(ph["src"])}" alt="" loading="lazy" decoding="async" width="160" height="120"></span>'
+                 if ph else "")
+        cards.append(f'<a class="te-card{" has-ph" if ph else ""}" href="/{GUIDE_ROOT}/events/#{e["id"].lower()}" data-start="{e["start"]}" data-end="{e["end"]}" data-est="{1 if e["certainty"] == "例年" else 0}" hidden>'
+                     f'{thumb}<span class="te-tx"><span class="ev-badge" hidden></span><span class="te-when">{ev_when(e)}</span>'
+                     f'<b class="te-name">{E(e["name_ja"])}</b><span class="te-place">{E(place)}</span></span></a>')
     css = """<style>
 .te{max-width:820px;margin:0 auto;padding:56px 24px 8px;box-sizing:border-box}
 .te-lbl{margin:0 0 12px;font-size:13px;letter-spacing:.4em;color:#D9B26A}
@@ -1090,6 +1109,11 @@ def top_events_block(events, PV, guide=""):
 .te-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .te-card{display:flex;flex-direction:column;gap:4px;padding:16px 18px;background:#151D33;border:1px solid rgba(217,178,106,.35);border-radius:14px;text-decoration:none;color:#F5EBDD;transition:transform .2s}
 .te-card[hidden],.te [hidden]{display:none}
+.te-tx{display:flex;flex-direction:column;gap:4px;min-width:0}
+.te-card.has-ph{flex-direction:row;align-items:flex-start;gap:14px}
+.te-ph{flex:0 0 96px;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#0E1424}
+.te-ph img{display:block;width:100%;height:100%;object-fit:cover}
+.te-card.is-next .te-ph{flex-basis:200px}
 .te-card:hover{transform:translateY(-3px);color:#F5EBDD;border-color:#D9B26A}
 .te-card.is-next{grid-column:1/-1;border-color:#D9B26A;background:linear-gradient(135deg,#1E2744,#151D33);padding:20px 22px}
 .te-card.is-next .te-name{font-size:24px}
@@ -1100,7 +1124,7 @@ def top_events_block(events, PV, guide=""):
 .te .ev-badge.is-now{background:#D9B26A;color:#0E1424}.te .ev-badge.is-soon{background:#C0563F;color:#fff}.te .ev-badge.is-est{background:transparent;border:1px dashed rgba(217,178,106,.5)}
 .te-more{display:inline-block;margin-top:18px;padding:10px 22px;border:1px solid #D9B26A;border-radius:999px;color:#D9B26A;text-decoration:none;font-size:14px}
 .te-more:hover{background:#D9B26A;color:#0E1424}
-@media (max-width:640px){.te{padding:40px 20px 0}.te-h{font-size:27px}.te-list{grid-template-columns:1fr;gap:8px}.te-card{padding:14px 16px}.te-card.is-next .te-name{font-size:21px}}
+@media (max-width:640px){.te-ph{flex-basis:84px}.te-card.is-next .te-ph{flex-basis:120px}.te{padding:40px 20px 0}.te-h{font-size:27px}.te-list{grid-template-columns:1fr;gap:8px}.te-card{padding:14px 16px}.te-card.is-next .te-name{font-size:21px}}
 .tg-lead{margin:0 0 20px;font-size:15px;line-height:1.9;color:#EDE3D3;line-break:strict}
 @supports (word-break:auto-phrase){.tg-lead{word-break:auto-phrase}}
 .tg-nw{display:inline-block}
@@ -1154,7 +1178,7 @@ def update_top_page(site, data):
     path = os.path.join(site, "index.html")
     src = open(path, encoding="utf-8").read()
     PV = {p["id"]: p for p in data["provinces"]}
-    block = top_events_block(data["events"], PV, top_guide_block(data))
+    block = top_events_block(data["events"], PV, top_guide_block(data), {p["id"]: p for p in data["photos"]})
     if TOP_START in src and TOP_END in src:
         a = src.index(TOP_START); b = src.index(TOP_END) + len(TOP_END)
         new = src[:a] + block + src[b:]
@@ -1286,7 +1310,7 @@ def build_pages(data, site, footer_html):
             regs_ev.append("全国")
         chips = '<button type="button" class="ev-chip is-on" data-region="">すべて</button>' + "".join(
             f'<button type="button" class="ev-chip" data-region="{E(n)}">{E(n)}</button>' for n in regs_ev)
-        cards = "".join(ev_card(e, PV, data["booking"], S, None) for e in evs)
+        cards = "".join(ev_card(e, PV, data["booking"], S, None, P) for e in evs)
         trav = [b for b in data["booking"] if not b["province_id"]]
         body = f'''<section class="g-wrap g-intro">
   <p class="g-lbl">EVENTS IN THAILAND</p>
