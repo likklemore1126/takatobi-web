@@ -247,7 +247,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          'family=Kanit:wght@400&amp;family=Shippori+Mincho:wght@600;800&amp;'
          'family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap" rel="stylesheet">')
 
-MENU = [("/thailand/events/", "タイのイベントカレンダー"), ("/#apps", "アプリ"), ("/#books", "Kindle本"), ("/#photos", "タイの写真"), ("/#about", "TakaTobiとは"),
+MENU = [("/thailand/", "タイ77都県 観光ガイド"), ("/thailand/events/", "タイのイベントカレンダー"), ("/#apps", "アプリ"), ("/#books", "Kindle本"), ("/#photos", "タイの写真"), ("/#about", "TakaTobiとは"),
         ("https://kankoutaishi.hatenablog.com/", "旅ブログ「勝手に観光大使w」"),
         ("https://www.instagram.com/likklemore_taka/", "Instagram"),
         ("https://www.threads.com/@takatobi_thailand", "Threads")]
@@ -1074,7 +1074,7 @@ TOP_START = "<!-- TAKATOBI-EVENTS:START（tools/build_guide.py が自動で作�
 TOP_END = "<!-- TAKATOBI-EVENTS:END -->"
 TOP_MAX = 12   # トップに埋め込む候補の数（終わったものはJSで隠すので多めに）
 
-def top_events_block(events, PV):
+def top_events_block(events, PV, guide=""):
     today = datetime.date.today().isoformat()
     cand = [e for e in events if e["end"] >= today][:TOP_MAX]
     cards = []
@@ -1101,6 +1101,16 @@ def top_events_block(events, PV):
 .te-more{display:inline-block;margin-top:18px;padding:10px 22px;border:1px solid #D9B26A;border-radius:999px;color:#D9B26A;text-decoration:none;font-size:14px}
 .te-more:hover{background:#D9B26A;color:#0E1424}
 @media (max-width:640px){.te{padding:40px 20px 0}.te-h{font-size:27px}.te-list{grid-template-columns:1fr;gap:8px}.te-card{padding:14px 16px}.te-card.is-next .te-name{font-size:21px}}
+.tg-lead{margin:0 0 20px;font-size:15px;line-height:1.9;color:#EDE3D3;line-break:strict}
+@supports (word-break:auto-phrase){.tg-lead{word-break:auto-phrase}}
+.tg-nw{display:inline-block}
+.tg-regs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tg-reg{display:flex;flex-direction:column;gap:2px;padding:16px 18px;background:#151D33;border:1px solid rgba(217,178,106,.35);border-radius:14px;text-decoration:none;color:#F5EBDD;transition:transform .2s}
+.tg-reg:hover{transform:translateY(-3px);color:#F5EBDD;border-color:#D9B26A}
+.tg-en{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:13px;letter-spacing:.2em;color:#D9B26A}
+.tg-reg b{font-family:'Shippori Mincho',serif;font-weight:800;font-size:19px;line-height:1.45}
+.tg-n{font-size:12px;color:#CFC6B8}
+@media (max-width:640px){.tg-lead{font-size:14px}.tg-regs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tg-reg{padding:12px 14px}.tg-reg b{font-size:16px}}
 </style>"""
     js = "<script>" + EVENTS_JS + r"""
 (function(){
@@ -1117,15 +1127,34 @@ def top_events_block(events, PV):
   if(!pick.length)document.getElementById('events').hidden=true;
 })();
 </script>"""
-    return (f'{TOP_START}\n{css}\n<section id="events" class="te">\n'
+    return (f'{TOP_START}\n{css}\n{guide}<section id="events" class="te">\n'
             f'<p class="te-lbl">EVENTS IN THAILAND</p>\n<h2 class="te-h">もうすぐ開催の<br class="e-brm">タイのイベント</h2>\n'
             f'<div class="te-list">{"".join(cards)}</div>\n'
             f'<a class="te-more" href="/{GUIDE_ROOT}/events/">イベントカレンダー（一覧・地図）を見る ›</a>\n</section>\n{js}\n{TOP_END}')
 
-def update_top_page(site, events, PV):
+def top_guide_block(data):
+    """トップページの「タイ77都県 観光ガイド」の欄：地域ごとのボタン（県の数はマスターから）とガイドのトップへのボタン"""
+    provs = data["provinces"]
+    regs = []
+    for rg in data["regions"]:
+        r = rg["name"]; members = [p for p in provs if p["region"] == r]
+        if r not in REGION_INFO or not any(p["has_page"] for p in members):
+            continue
+        slug, en = REGION_INFO[r]
+        regs.append(f'<a class="tg-reg" href="/{GUIDE_ROOT}/{slug}/"><span class="tg-en">{en}</span>'
+                    f'<b>{re.sub(r"（(.+)）", r'<span class="tg-nw">（\1）</span>', E(r))}</b><span class="tg-n">{len(members)}{ken(members)}</span></a>')
+    return (f'<section id="guide" class="te tg">\n<p class="te-lbl">THAILAND TRAVEL GUIDE</p>\n'
+            f'<h2 class="te-h">タイ{len(provs)}都県の<br class="e-brm">観光ガイド</h2>\n'
+            f'<p class="tg-lead">県ごとの見どころ・観光スポット・アクセス・泊まるエリアを、地図から探せます。'
+            f'観光スポットは{len(data["spots"])}か所を紹介しています。</p>\n'
+            f'<div class="tg-regs">{"".join(regs)}</div>\n'
+            f'<a class="te-more" href="/{GUIDE_ROOT}/">地図から県を選ぶ ›</a>\n</section>\n')
+
+def update_top_page(site, data):
     path = os.path.join(site, "index.html")
     src = open(path, encoding="utf-8").read()
-    block = top_events_block(events, PV)
+    PV = {p["id"]: p for p in data["provinces"]}
+    block = top_events_block(data["events"], PV, top_guide_block(data))
     if TOP_START in src and TOP_END in src:
         a = src.index(TOP_START); b = src.index(TOP_END) + len(TOP_END)
         new = src[:a] + block + src[b:]
@@ -1433,7 +1462,7 @@ def main():
         with open(os.path.join(site, "data", f"{k}.json"), "w", encoding="utf-8") as f:
             json.dump(data[k], f, ensure_ascii=False, indent=1)
 
-    if update_top_page(site, data["events"], {p["id"]: p for p in data["provinces"]}):
+    if update_top_page(site, data):
         print("トップページ（index.html）の「もうすぐ開催のタイのイベント」を更新")
     # フッターはトップページ（index.html）と同じものを毎回そのまま使う（デザインの二重管理を防ぐ）
     with open(os.path.join(site, "index.html"), encoding="utf-8") as f:
