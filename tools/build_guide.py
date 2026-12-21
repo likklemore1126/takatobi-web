@@ -23,6 +23,7 @@ import openpyxl
 IMAGE_BASE = "/images/spots/"
 FALLBACK_IMAGE = "/images/spots/noimage.svg"
 GUIDE_ROOT = "thailand"          # 公開URL: https://takatobi.jp/thailand/
+SITE_URL = "https://takatobi.jp"  # 共有用の表示（OGP）・正式なURL・サイトマップに使う
 
 def _css_version():
     """guide.css の中身から短い版番号を作る。CSSを直すと番号が変わり、ブラウザが古いCSSを使い続けなくなる。"""
@@ -251,11 +252,19 @@ MENU = [("/thailand/events/", "タイのイベントカレンダー"), ("/#apps"
         ("https://www.instagram.com/likklemore_taka/", "Instagram"),
         ("https://www.threads.com/@takatobi_thailand", "Threads")]
 
-def page(title, desc, body, crumbs, footer_html):
+def page(title, desc, body, crumbs, footer_html, path="", image=None):
+    """path：/thailand/ から先のURL（例 "phichit/"）。image：共有時に出す写真（/images/... のパス）"""
     menu = "".join(f'<a href="{h}" class="menu-link">{t}</a>' for h, t in MENU)
     bc = " <span>›</span> ".join(f'<a href="{h}">{E(t)}</a>' if h else f'<span aria-current="page">{E(t)}</span>'
                                 for h, t in crumbs)
     robots = '<meta name="robots" content="noindex, nofollow">\n' if NOINDEX else ""
+    url = f"{SITE_URL}/{GUIDE_ROOT}/{path}"
+    og = (f'<link rel="canonical" href="{E(url)}">\n'
+          f'<meta property="og:type" content="website">\n<meta property="og:site_name" content="TakaTobi">\n'
+          f'<meta property="og:locale" content="ja_JP">\n<meta property="og:title" content="{E(title)}">\n'
+          f'<meta property="og:description" content="{E(desc)}">\n<meta property="og:url" content="{E(url)}">\n'
+          + (f'<meta property="og:image" content="{E(SITE_URL + image)}">\n<meta name="twitter:card" content="summary_large_image">\n'
+             if image else '<meta name="twitter:card" content="summary">\n'))
     return f'''<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -263,7 +272,7 @@ def page(title, desc, body, crumbs, footer_html):
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
-{robots}<meta name="theme-color" content="#0E1424">
+{robots}{og}<meta name="theme-color" content="#0E1424">
 <link rel="icon" href="/images/favicon-192.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 {FONTS}
@@ -1149,9 +1158,16 @@ def build_pages(data, site, footer_html):
     def main_photo(spot):
         return P.get(spot["photo_ids"][0]) if spot["photo_ids"] else None
 
+    def pimg(p):   # 県ページの上の写真と同じもの（共有時の表示用）：県の写真、なければ写真のある最初のスポット
+        if p.get("photo_id") in P:
+            return P[p["photo_id"]]["src"]
+        x = next((SP[i] for i in sorted(p.get("spot_ids") or []) if i in SP and SP[i]["photo_ids"]), None)
+        return main_photo(x)["src"] if x and main_photo(x) else ""
+
     # --- 地域ガイド（/thailand/）：地図＋地域ごとの県名ボタン ---
     provs = data["provinces"]
     PV = {p["id"]: p for p in provs}
+    default_img = pimg(PV["TH-10"]) if "TH-10" in PV else ""   # ガイドのトップ・イベントの共有用写真（バンコク都の写真）
     M = json.load(open(MAP_JSON, encoding="utf-8"))
     C = json.load(open(CLIMATE_JSON, encoding="utf-8"))
     ST = json.load(open(STATS_JSON, encoding="utf-8"))
@@ -1194,7 +1210,7 @@ def build_pages(data, site, footer_html):
 <div class="g-wrap g-top"><div class="g-map">{svg_top_map(M, PV, region_pages)}</div><div class="g-tregs">{"".join(regs)}</div></div>
 <div class="g-wrap">{pend_html}</div>'''
     write("index.html", page("タイ77都県 観光ガイド｜TakaTobi", "タイ77都県の観光スポットを地域別に紹介するTakaTobiの旅行ガイド。",
-                             body, [("/", "TakaTobi"), (None, "タイ観光ガイド")], footer_html))
+                             body, [("/", "TakaTobi"), (None, "タイ観光ガイド")], footer_html, "", default_img))
 
     # --- 地域ページ（/thailand/<地域>/）：拡大地図＋県カード ---
     for rg in data["regions"]:
@@ -1226,7 +1242,8 @@ def build_pages(data, site, footer_html):
 <section class="g-sec"><h2 class="g-h2">{E(r)}の{ken(members)}</h2><div class="g-region-b">{"".join(lis)}</div></section>
 <p class="g-back"><a href="/{GUIDE_ROOT}/">‹ タイ観光ガイド（地図）へ戻る</a></p></div>'''
         write(f"{slug}/index.html", page(f"{r}の観光ガイド（{len(members)}{ken(members)}）｜TakaTobi", f"タイ{r}の{len(members)}{ken(members)}を地図から選べる観光ガイド。",
-                                         body, [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), (None, r)], footer_html))
+                                         body, [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), (None, r)], footer_html,
+                                         f"{slug}/", next((pimg(m) for m in members if pimg(m)), default_img)))
 
     # --- イベントカレンダー（/thailand/events/）：地図＋一覧 ---
     evs = data["events"]
@@ -1259,7 +1276,7 @@ def build_pages(data, site, footer_html):
 </div></div>'''
         write("events/index.html", page("タイのイベントカレンダー（祭り・フェス）｜TakaTobi",
                                         "タイ各地の祭り・フェス・アートイベントを開催の近い順に。地図と一覧で探して、県の観光ガイドや宿・ツアーの予約へ。",
-                                        body, [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), (None, "イベントカレンダー")], footer_html))
+                                        body, [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), (None, "イベントカレンダー")], footer_html, "events/", default_img))
 
     def rcrumb(p):   # パンくずの地域（地域ページがある時だけ）
         return [(f"/{GUIDE_ROOT}/{REGION_INFO[p['region']][0]}/", p["region"])] if p["region"] in region_pages else []
@@ -1353,7 +1370,8 @@ def build_pages(data, site, footer_html):
 {f'<p class="g-muted g-small">最終更新：{E(p["updated"])}</p>' if p["updated"] else ""}</section>
 </div>'''
         write(f'{p["slug"]}/index.html', page(f'{p["name_ja"]}の観光ガイド｜TakaTobi', p["title"], body,
-                                              [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), *rcrumb(p), (None, p["name_ja"])], footer_html))
+                                              [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), *rcrumb(p), (None, p["name_ja"])], footer_html,
+                                              f'{p["slug"]}/', pimg(p) or default_img))
 
         for x in spots:
             ph = [P[i] for i in x["photo_ids"]]
@@ -1386,10 +1404,22 @@ def build_pages(data, site, footer_html):
             write(f'{p["slug"]}/{x["id"].lower()}/index.html',
                   page(f'{x["name_ja"]}（{p["name_ja"]}）｜TakaTobi', x["highlights"], body,
                        [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), *rcrumb(p), (f"/{GUIDE_ROOT}/{p['slug']}/", p["name_ja"]), (None, x["name_ja"])],
-                       footer_html))
+                       footer_html, f'{p["slug"]}/{x["id"].lower()}/', (main_photo(x) or {}).get("src") or pimg(p) or default_img))
     return written
 
 # ===== main =====================================================
+def write_sitemap(site, written):
+    """サイトマップ（sitemap.xml）と robots.txt をサイトの一番上に書く。
+    NOINDEX の間はページ側の「検索結果に出さない」指示が優先されるので、置いておいても検索結果には出ない。"""
+    urls = [f"{SITE_URL}/"] + [f"{SITE_URL}/" + w.replace(os.sep, "/")[:-len("index.html")]
+                               for w in sorted(written) if w.endswith("index.html")]
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+           + "".join(f"  <url><loc>{E(u)}</loc></url>\n" for u in urls) + "</urlset>\n")
+    with open(os.path.join(site, "sitemap.xml"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(xml)
+    with open(os.path.join(site, "robots.txt"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("xlsx")
@@ -1410,6 +1440,7 @@ def main():
         m = re.search(r"<footer[\s\S]*?</footer>", f.read())
     footer_html = m.group(0)
     written = build_pages(data, site, footer_html)
+    write_sitemap(site, written)
 
     print(f"県ページ: {sum(p['has_page'] for p in data['provinces'])} / 都県マスター: {len(data['provinces'])}")
     print(f"スポット: {len(data['spots'])} / 公開写真: {len(data['photos'])}")
