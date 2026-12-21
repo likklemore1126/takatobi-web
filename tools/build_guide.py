@@ -247,7 +247,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          'family=Kanit:wght@400&amp;family=Shippori+Mincho:wght@600;800&amp;'
          'family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap" rel="stylesheet">')
 
-MENU = [("/thailand/", "タイ77都県 観光ガイド"), ("/thailand/events/", "タイのイベントカレンダー"), ("/#apps", "アプリ"), ("/#books", "Kindle本"), ("/#photos", "タイの写真"), ("/#about", "TakaTobiとは"),
+MENU = [("/", "トップ"), ("/thailand/", "タイ77都県 観光ガイド"), ("/thailand/events/", "タイのイベントカレンダー"), ("/#apps", "アプリ"), ("/#books", "Kindle本"), ("/#photos", "タイの写真"), ("/#about", "TakaTobiとは"),
         ("https://kankoutaishi.hatenablog.com/", "旅ブログ「勝手に観光大使w」"),
         ("https://www.instagram.com/likklemore_taka/", "Instagram"),
         ("https://www.threads.com/@takatobi_thailand", "Threads")]
