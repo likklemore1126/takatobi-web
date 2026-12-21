@@ -357,3 +357,18 @@ a.g-pbtn:hover{border-color:#D9B26A;color:#D9B26A}
 .g-tbl .g-bks{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
 .g-info .g-bks{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
 .g-tours{margin-top:28px}
+
+/* アクセス欄：出発地 → 到着地 と交通手段。日本語の改行を整える（対応しないブラウザでも崩れない） */
+.g-acc{line-break:strict;word-break:normal;overflow-wrap:normal}
+@supports (word-break:auto-phrase){.g-acc{word-break:auto-phrase}}
+.g-acc th{width:210px}
+.g-acc-od{display:block;font-weight:600;color:#F5EBDD}
+.g-acc-pl{display:inline-block}
+.g-acc-ar{display:inline-block;margin:0 .4em;color:#D9B26A}
+.g-acc-md{display:block;margin-top:2px;font-size:13px;color:rgba(237,227,211,.72)}
+.g-acc-nt{margin:0 0 6px;font-size:13px;line-height:1.7;color:#D9B26A}
+@media (max-width:640px){
+ .g-acc tr,.g-acc th,.g-acc td{display:block;width:auto}
+ .g-acc th{padding:14px 0 4px;border-bottom:0}
+ .g-acc td{padding:0 0 14px}
+}

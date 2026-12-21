@@ -71,6 +71,10 @@ def unset(v):
     """未確認・未設定・空欄 など、表示できない値か"""
     return (not v) or v.startswith("未確認") or v.startswith("未設定") or v.startswith("未選定") or v == "要確認"
 
+def vague(v):
+    """所要時間・運賃の欄で、中身のない値（未確認・要確認・「〜により異なる」など）か"""
+    return unset(v) or "要確認" in v or bool(re.search(r"により(大きく)?異なる$", v))
+
 def slugify(en):
     return re.sub(r"[^a-z0-9]+", "-", en.lower()).strip("-")
 
@@ -206,8 +210,10 @@ def build_data(xlsx, site):
                 "updated": it["更新日"] if re.match(r"^\d{4}-\d{2}-\d{2}$", it["更新日"] or "") else "",
                 "spot_ids": [x["id"] for x in psp],
                 "access": [{"from": a["起点"], "mode": a["交通手段"], "route": a["主要ルート・乗降地点"],
-                            "time": "" if unset(a["所要時間"]) else a["所要時間"],
-                            "fare": "" if unset(a["運賃"]) else a["運賃"],
+                            "to": a.get("到着地（表示）") or re.sub(r"都$", "", a["県名"] or ""),
+                            "note": a.get("起点の補足") or "",
+                            "time": "" if vague(a["所要時間"]) else a["所要時間"],
+                            "fare": "" if vague(a["運賃"]) else a["運賃"],
                             "booking": booking_links(a.get("予約先URL")),
                             "source_ids": split_ids(a["情報源ID"])}
                            for a in T["access"] if a["県ID"] == pid],
@@ -1293,14 +1299,18 @@ def build_pages(data, site, footer_html):
             if moves and p["id"] != "TH-10" and "バンコク" in a["from"]:   # バンコク発の行に、この県行きの12Go
                 bs += moves; g12_used = True
             bs += [official_link(x) for x in a["booking"]]
-            acc_rows.append(f'<tr><th>{E(a["from"])}<br><span class="g-muted">{E(a["mode"])}</span></th>'
-                            f'<td>{nl(a["route"])}<div class="g-muted g-small">所要時間：{E(a["time"]) or "要確認"} ／ 運賃：{E(a["fare"]) or "要確認"}</div>'
+            tf = " ／ ".join(f"{k}：{E(v)}" for k, v in (("所要時間", a["time"]), ("運賃", a["fare"])) if v)
+            acc_rows.append(f'<tr><th><span class="g-acc-od"><span class="g-acc-pl">{E(a["from"])}</span>'
+                            f'<span class="g-acc-ar" aria-label="から">→</span><span class="g-acc-pl">{E(a["to"])}</span></span>'
+                            f'<span class="g-acc-md">{E(a["mode"])}</span></th>'
+                            f'<td>{f"""<p class="g-acc-nt">※{E(a["note"])}</p>""" if a["note"] else ""}{nl(a["route"])}'
+                            f'{f"""<div class="g-muted g-small">{tf}</div>""" if tf else ""}'
                             f'{bk_block(bs, "予約・公式サイト")}</td></tr>')
         acc_more = ""
         if moves and not g12_used:
             lab = f'バンコクから地方へ（{E(moves[0]["service"])}）' if p["id"] == "TH-10" else "バス・列車・フェリーの予約"
             acc_more = bk_block(moves, lab, wide=True)
-        acc_html = (f'<section class="g-sec"><h2 class="g-h2">アクセス</h2><table class="g-tbl">{"".join(acc_rows)}</table>{acc_more}'
+        acc_html = (f'<section class="g-sec"><h2 class="g-h2">アクセス</h2><table class="g-tbl g-acc">{"".join(acc_rows)}</table>{acc_more}'
                     f'<p class="g-note">所要時間・運賃・便は変わります。旅行前に運行会社などの最新情報をご確認ください。</p></section>') if (acc_rows or acc_more) else ""
         # ホテル：エリア名に地名が入っていればそのエリアへ。どのエリア名にも当たらないもの（県全体の検索など）はすべてのエリアへ
         hkey = lambda x: re.sub(r"のホテルを探す$", "", x["name"])
