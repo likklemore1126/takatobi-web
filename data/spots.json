@@ -6857,5 +6857,443 @@
   "photo_ids": [
    "IMG-LRI-006"
   ]
+ },
+ {
+  "id": "TH-51-SP-04",
+  "province_id": "TH-51",
+  "name_ja": "ハリプンチャイ国立博物館",
+  "name_official": "Hariphunchai National Museum / พิพิธภัณฑสถานแห่งชาติ หริภุญไชย",
+  "type": "博物館",
+  "area": "ムアンラムプーン郡（インタヨンヨット通り、ワット・プラタート・ハリプンチャイの近く）",
+  "facts": "ワット・プラタート・ハリプンチャイの近くにある国立博物館です。1927年に建てられ、1975年に芸術局が新しい建物を完成させました。",
+  "highlights": "先史時代・ハリプンチャイ時代・ラーンナー時代の仏像や神像のほか、ラーンナーの民芸品や木彫り、12世紀からの石碑を展示しています。ワット・プラタート・ハリプンチャイと合わせて回れます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/hariphunchai-national-museum",
+  "source_ids": [
+   "SRC-TH-51-02"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-LPH-002"
+  ]
+ },
+ {
+  "id": "TH-51-SP-05",
+  "province_id": "TH-51",
+  "name_ja": "ドーイクンターン国立公園",
+  "name_official": "Doi Khun Tan National Park / อุทยานแห่งชาติดอยขุนตาน",
+  "type": "国立公園・山岳",
+  "area": "メーター郡（ランパーン県にまたがる）",
+  "facts": "ラムプーン県とランパーン県にまたがる山の国立公園です。タイでいちばん長い鉄道トンネル「クンターン・トンネル」（長さ1,352m、1918年完成）があります。",
+  "highlights": "鉄道のクンターン駅から山頂へ歩く登山道があり、途中に松林や、ククリット・プラモート氏の山荘などがあります。いちばん高い所は「モンソンクローン」と呼ばれます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/doi-khun-tan-national-park",
+  "source_ids": [
+   "SRC-TH-51-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-LPH-003"
+  ]
+ },
+ {
+  "id": "TH-51-SP-06",
+  "province_id": "TH-51",
+  "name_ja": "メーピン国立公園",
+  "name_official": "Mae Ping National Park / อุทยานแห่งชาติแม่ปิง",
+  "type": "国立公園・自然",
+  "area": "リー郡（公園事務所。チェンマイ県・ターク県にまたがる）",
+  "facts": "1981年に国立公園になった、約1,003km²の公園です。チェンマイ・ラムプーン・タークの3県にまたがり、園内をピン川が流れます。",
+  "highlights": "ピン川沿いには島や崖が続き、ボートやいかだでの川下りができます。鍾乳洞のタム・ヤーンウィーや、野生のランが咲く草原トゥン・キックなどがあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/mae-ping-national-park",
+  "source_ids": [
+   "SRC-TH-51-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-LPH-004"
+  ]
+ },
+ {
+  "id": "TH-56-SP-04",
+  "province_id": "TH-56",
+  "name_ja": "ワット・プラタート・チョムトーン",
+  "name_official": "Wat Phrathat Chom Thong / วัดพระธาตุจอมทอง",
+  "type": "寺院・展望地",
+  "area": "ムアンパヤオ郡（ドーイチョムトーンの山上）",
+  "facts": "パヤオの町から約3km、ドーイチョムトーンの山の上にある寺です。仏陀の髪と右手の骨の仏舎利を祀る寺として伝えられています。",
+  "highlights": "高さ30mのラーンナー様式の仏塔が見どころで、土台には十二支の模様が刻まれています。山の上まで車で上がる道もあります。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-phrathat-chom-thong",
+  "source_ids": [
+   "SRC-TH-56-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PYO-005"
+  ]
+ },
+ {
+  "id": "TH-56-SP-05",
+  "province_id": "TH-56",
+  "name_ja": "ワット・ナンターラーム",
+  "name_official": "Wat Nantaram / วัดนันตาราม",
+  "type": "寺院・文化",
+  "area": "チエンカム郡（チエンカムの市場の近く）",
+  "facts": "チエンカムにある、ミャンマー（タイヤイ）様式の寺です。建物は重いチーク材だけで造られています。",
+  "highlights": "窓や破風、ベランダの細かな透かし彫りが見事です。チーク材で作られた仏像や、昔のお金や道具、布、絵画の展示もあります。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/the-nantaram-temple",
+  "source_ids": [
+   "SRC-TH-56-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PYO-006"
+  ]
+ },
+ {
+  "id": "TH-56-SP-06",
+  "province_id": "TH-56",
+  "name_ja": "プーサーン国立公園",
+  "name_official": "Phu Sang National Park / อุทยานแห่งชาติภูซาง",
+  "type": "国立公園・自然",
+  "area": "プーサーン郡",
+  "facts": "280km²を超える国立公園で、ラオスと約30kmの国境を接しています。パヤオの町から約90kmです。",
+  "highlights": "絶滅が心配されるカメ「プールー」が暮らす森で、温泉や滝、洞窟、石灰岩の山があります。園内には宿泊施設やキャンプ場もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phu-sang-national-park",
+  "source_ids": [
+   "SRC-TH-56-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PYO-007"
+  ]
+ },
+ {
+  "id": "TH-60-SP-04",
+  "province_id": "TH-60",
+  "name_ja": "ワット・キーリーウォン",
+  "name_official": "Wat Khiriwong / วัดคีรีวงศ์",
+  "type": "寺院・展望地",
+  "area": "ナコーンサワン市内（ダーオワドゥン山）",
+  "facts": "スコータイ時代の終わりごろに建てられ、約600年荒れたままになっていた寺です。1961年に旅の僧侶が見つけ、修復されました。",
+  "highlights": "ダーオワドゥン山の上の大きな仏塔（4階建て）からは、ブン・ボラペットやチャオプラヤー川が始まる合流点など、ナコーンサワンの町を見渡せます。夕日の景色がとくにきれいです。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-khiriwong",
+  "source_ids": [
+   "SRC-TH-60-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-60-SP-05",
+  "province_id": "TH-60",
+  "name_ja": "ワット・ウォラナートバンポット（カオコップ）",
+  "name_official": "Wat Woranat Banphot / วัดวรนาถบรรพต",
+  "type": "寺院・文化",
+  "area": "ムアンナコーンサワン郡（パークナムポー地区）",
+  "facts": "以前はワット・カオコップと呼ばれたスコータイ時代からの寺で、1419年に建てられたと伝えられています。",
+  "highlights": "439段の階段か車道で山の上へ上がれます。仏足跡の模造品や、仏舎利を納めたスコータイ時代の仏塔があり、山のふもとにも同じ時代の大きな仏塔があります。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-woranat-banphot",
+  "source_ids": [
+   "SRC-TH-60-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-NSW-002"
+  ]
+ },
+ {
+  "id": "TH-60-SP-06",
+  "province_id": "TH-60",
+  "name_ja": "チャンセーン博物館",
+  "name_official": "Chan Sen Museum / พิพิธภัณฑ์จันเสน",
+  "type": "博物館",
+  "area": "タークリー郡（チャンセーン地区、ワット・チャンセーンの中）",
+  "facts": "ワット・チャンセーンの境内、大きな仏塔の1階にある博物館です。チャンセーンの町の歴史と文化を伝えています。",
+  "highlights": "古代都市から見つかった品々や、地域の暮らしの展示があり、天井には仏教の歴史を描いた絵があります。週末と祝日には、地元の学生がボランティアで案内をしています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/chan-sen-museum",
+  "source_ids": [
+   "SRC-TH-60-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-65-SP-04",
+  "province_id": "TH-65",
+  "name_ja": "ワット・チュラーマニー",
+  "name_official": "Wat Chulamani / วัดจุฬามณี",
+  "type": "寺院・遺跡",
+  "area": "ムアンピッサヌローク郡（ターントーン地区）",
+  "facts": "ピッサヌロークでいちばん古い寺の一つで、昔のピッサヌロークの町があった場所と考えられています。トライローカナート王が出家した寺とされています。",
+  "highlights": "白鳥の模様の漆喰が残るクメール様式の塔や、ナーラーイ王の時代の石碑、アユタヤ様式の古いお堂などが見どころです。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-chulamani",
+  "source_ids": [
+   "SRC-TH-65-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PLK-006"
+  ]
+ },
+ {
+  "id": "TH-65-SP-05",
+  "province_id": "TH-65",
+  "name_ja": "ワット・ラーチャブラナ（ピッサヌローク）",
+  "name_official": "Wat Ratchaburana / วัดราชบูรณะ",
+  "type": "寺院・文化",
+  "area": "ムアンピッサヌローク郡（ナイムアン地区、ナーン川沿い）",
+  "facts": "スコータイ時代に建てられたと考えられている、ピッサヌロークの古い寺です。トライローカナート王が「ラーチャブラナ」と名付けたと伝えられています。",
+  "highlights": "スリランカ様式の丸い大きな仏塔は、ナーン川の対岸からも見えます。本堂の壁にはラーマキエン物語の絵が描かれています。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-ratchaburana",
+  "source_ids": [
+   "SRC-TH-65-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PLK-007"
+  ]
+ },
+ {
+  "id": "TH-65-SP-06",
+  "province_id": "TH-65",
+  "name_ja": "トゥンサレーンルアン国立公園",
+  "name_official": "Thung Salaeng Luang National Park / อุทยานแห่งชาติทุ่งแสลงหลวง",
+  "type": "国立公園・自然",
+  "area": "ナコーンタイ郡（ペッチャブーン県とも接する）",
+  "facts": "高い山々に囲まれた草原が広がる国立公園で、自然の松林や野の花が見られます。ピッサヌロークとペッチャブーンを流れる川の水源になっています。",
+  "highlights": "10〜12月には草原に野の花が咲きます。トレッキングのほか、ケーン・ワンナムイェンの急流でのラフティングも楽しめます。キャンプは事前に公園への申し込みが必要です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/thung-salaeng-luang-national-park",
+  "source_ids": [
+   "SRC-TH-65-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PLK-008"
+  ]
+ },
+ {
+  "id": "TH-66-SP-04",
+  "province_id": "TH-66",
+  "name_ja": "ワット・タールアン",
+  "name_official": "Wat Tha Luang / วัดท่าหลวง",
+  "type": "寺院・文化",
+  "area": "ムアンピチット郡（ナイムアン地区、ナーン川沿い）",
+  "facts": "ピチットでとても大切にされている古い寺で、仏像「ルアンポー・ペット」が祀られています。",
+  "highlights": "ルアンポー・ペットは800年以上前のチエンセーン様式の青銅の仏像で、幅1.40m・高さ1.60mです。ナコーンチュムの寺から移されてきたと伝えられています。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-tha-luang",
+  "source_ids": [
+   "SRC-TH-66-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-66-SP-05",
+  "province_id": "TH-66",
+  "name_ja": "ワット・ナコーンチュム",
+  "name_official": "Wat Nakhon Chum / วัดนครชุม",
+  "type": "寺院・遺跡",
+  "area": "ムアンピチット郡（ピチット〜ワンチック道路沿い、町から約9km）",
+  "facts": "約800年前のスコータイ時代に建てられた寺で、レンガと漆喰で造られた古い本堂（ウボソット）が残っています。",
+  "highlights": "本堂には窓の代わりに細い通気口が開けられています。中には、昔の忠誠の誓いの儀式で使われたスコータイ様式の大きな仏像があります。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-nakhon-chum",
+  "source_ids": [
+   "SRC-TH-66-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-66-SP-06",
+  "province_id": "TH-66",
+  "name_ja": "チャオメー・タプティム廟（ターロー）",
+  "name_official": "Chao Mae Thap Thim Shrine (Ta Lor) / ศาลเจ้าแม่ทับทิม ท่าฬ่อ",
+  "type": "寺院・文化",
+  "area": "ムアンピチット郡（ターロー、ナーン川の東岸）",
+  "facts": "ナーン川の東岸、ターロー村にある中国の廟です。1867年に中国（海南島・広東）から女神チャオメー・タプティムと関羽の像が迎えられたと伝えられています。",
+  "highlights": "中国から運ばれた、花や動物の彫刻で埋め尽くされた木の御輿（みこし）が大切に残されています。ターロー村の歴史とともに歩んできた廟です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/chao-mae-thap-thim-shrine",
+  "source_ids": [
+   "SRC-TH-66-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-67-SP-04",
+  "province_id": "TH-67",
+  "name_ja": "ブン・サームパン",
+  "name_official": "Bueng Sam Phan / บึงสามพัน",
+  "type": "湖・自然",
+  "area": "ブンサームパン郡（郡役所から約5km）",
+  "facts": "長さ約3kmの、一年中きれいな水をたたえる湖です。周りの農業や魚の養殖に使われています。",
+  "highlights": "毎年11月に、王室のトロフィーをかけたロングテールボートのレースが開かれます。湖の近くには食堂もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/bueng-sam-phan",
+  "source_ids": [
+   "SRC-TH-67-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-67-SP-05",
+  "province_id": "TH-67",
+  "name_ja": "カオコー",
+  "name_official": "Khao Kho / เขาค้อ",
+  "type": "山岳・展望地",
+  "area": "カオコー郡",
+  "facts": "一年を通して涼しく、景色のよさで知られるペッチャブーンの山あいです。山に多い木「トン・コー」が名前の由来です。",
+  "highlights": "松林や常緑の森が広がります。この地で亡くなった兵士たちの慰霊碑や、戦いで使われた大砲や戦車を展示する武器の博物館もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/khao-kho",
+  "source_ids": [
+   "SRC-TH-67-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PBN-004"
+  ]
+ },
+ {
+  "id": "TH-67-SP-06",
+  "province_id": "TH-67",
+  "name_ja": "ナムナオ国立公園",
+  "name_official": "Nam Nao National Park / อุทยานแห่งชาติน้ำหนาว",
+  "type": "国立公園・自然",
+  "area": "ナムナオ郡（ロムサックから国道12号で西へ約50km）",
+  "facts": "ほとんど手つかずの森が残る広い国立公園で、松林や草原、深い森に多くの動物と100種類以上の鳥が暮らしています。",
+  "highlights": "12〜1月には気温が2〜5℃まで下がります。夕日の見える洞窟タム・パーホン、松林のプークムカオ、滝などが見どころです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/nam-nao-national-park",
+  "source_ids": [
+   "SRC-TH-67-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PBN-005"
+  ]
+ },
+ {
+  "id": "TH-63-SP-04",
+  "province_id": "TH-63",
+  "name_ja": "タークシン大王国立公園",
+  "name_official": "King Taksin the Great National Park / อุทยานแห่งชาติสมเด็จพระเจ้าตากสินมหาราช",
+  "type": "国立公園・自然",
+  "area": "ムアンターク郡（メートー地区）",
+  "facts": "ターク県の国立公園で、公園事務所から約2.5kmのところに、幹の周り16.10m・高さ50mの大きなクラバックの木があります。",
+  "highlights": "大木の周りには400mの自然観察路があります。一年中水が流れるパーンアーノーイ滝や、2つの崖を結ぶ天然の石の橋、洞窟の中を流れる滝などがあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/king-taksin-the-great-national-park",
+  "source_ids": [
+   "SRC-TH-63-03"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-TAK-003"
+  ]
+ },
+ {
+  "id": "TH-63-SP-05",
+  "province_id": "TH-63",
+  "name_ja": "ラーンサーン国立公園",
+  "name_official": "Lan Sang National Park / อุทยานแห่งชาติลานสาง",
+  "type": "国立公園・自然",
+  "area": "ムアンターク郡（メートー地区）",
+  "facts": "山々が重なり、いくつもの川が流れるターク県の大切な国立公園です。タークシン王の伝説が名前の由来です。",
+  "highlights": "園内にはごみ箱がなく、入園時に受け取る袋にごみを入れて、帰りに職員へ返す決まりです。自然を守るためのルールを守って歩きましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/lan-sang-national-park",
+  "source_ids": [
+   "SRC-TH-63-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-TAK-004"
+  ]
+ },
+ {
+  "id": "TH-63-SP-06",
+  "province_id": "TH-63",
+  "name_ja": "リムメーイ市場",
+  "name_official": "Rim Moei Market / ตลาดริมเมย",
+  "type": "市場・ショッピング",
+  "area": "メーソート郡（ターサイルアット地区、メーイ川沿い）",
+  "facts": "メーイ川のほとり、対岸にミャンマーのミャワディを望む市場です。タイとミャンマーの品物が並びます。",
+  "highlights": "干したタケノコや魚、シイタケ、豆、布などのほか、ミャンマーの翡翠やルビーなどの宝石も売られています。国境の状況は変わることがあるので、出かける前に最新の情報を確認しましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/rim-moei-market",
+  "source_ids": [
+   "SRC-TH-63-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-17-SP-04",
+  "province_id": "TH-17",
+  "name_ja": "ワット・ムアン（インブリー）",
+  "name_official": "Wat Muang / วัดม่วง",
+  "type": "寺院・文化",
+  "area": "インブリー郡",
+  "facts": "1822年ごろ、ラッタナコーシン時代の初めに建てられたと考えられている寺です。マンゴーの木が多かったことが名前の由来で、インブリーで最初の寺とも言われています。",
+  "highlights": "古いお堂の中には、ラーマ4世の時代に地元の絵師が描いたとされる、仏陀の生涯と昔の暮らしの壁画が残っています。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-muang-chum",
+  "source_ids": [
+   "SRC-TH-17-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SRI-003"
+  ]
+ },
+ {
+  "id": "TH-17-SP-05",
+  "province_id": "TH-17",
+  "name_ja": "インブリー国立博物館",
+  "name_official": "In Buri National Museum / พิพิธภัณฑสถานแห่งชาติ อินทร์บุรี",
+  "type": "博物館",
+  "area": "インブリー郡（ワット・ボートの境内）",
+  "facts": "ワット・ボートの境内に1940年に作られた博物館です。県内の遺跡（バーンクームアン、メーナムノーイの窯跡）から出土した品々を展示しています。",
+  "highlights": "仏像や僧侶の扇のほか、タイと中国の陶磁器、伝統楽器、機織り機、漁の網など、地域の暮らしを伝える品も見られます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/inburi-national-museum",
+  "source_ids": [
+   "SRC-TH-17-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-17-SP-06",
+  "province_id": "TH-17",
+  "name_ja": "ワット・ピクントーン",
+  "name_official": "Wat Phikun Thong / วัดพิกุลทอง",
+  "type": "寺院・大仏",
+  "area": "ターチャーン郡（ウィハーンカーオ地区）",
+  "facts": "シンブリーの町から約16km、ワット・プラノーン・チャクシーから約9kmの寺で、地元では「ワット・ルアンポー・ペー」と呼ばれています。",
+  "highlights": "祝福の姿をした、タイでいちばん大きな仏像「ルアンポー・ヤイ」が見どころで、24金のモザイクで飾られています。高僧ルアンポー・ペーの博物館もあります。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-phikun-thong",
+  "source_ids": [
+   "SRC-TH-17-07"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
  }
 ]
