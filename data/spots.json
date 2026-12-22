@@ -7259,7 +7259,7 @@
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
-   "IMG-SRI-003"
+   "IMG-SBR-001"
   ]
  },
  {
@@ -7291,6 +7291,396 @@
   "official_url": "https://www.tourismthailand.org/Attraction/wat-phikun-thong",
   "source_ids": [
    "SRC-TH-17-07"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-11-SP-04",
+  "province_id": "TH-11",
+  "name_ja": "タイ闘魚博物館（バーンクラチャオ）",
+  "name_official": "Pla Kat Thai Museum (Siamese Fighting Fish Gallery) / พิพิธภัณฑ์ปลากัดไทย",
+  "type": "博物館・自然",
+  "area": "プラ・プラデーン郡（バーンクラチャオ、ソイ・ワット・ラートランサン）",
+  "facts": "緑の多いバーンクラチャオにある、タイの闘魚（ベタ）を中心に紹介する博物館です。自然の中で学ぶ「生きた学びの場」として作られました。",
+  "highlights": "さまざまな種類の闘魚のほか、チャオプラヤー川の魚も展示しています。周りには自然の散策路があり、バーンクラチャオの緑を歩いて楽しめます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/pla-kat-thai-museum",
+  "source_ids": [
+   "SRC-TH-11-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-11-SP-05",
+  "province_id": "TH-11",
+  "name_ja": "ワット・アソーカーラーム",
+  "name_official": "Wat Asokaram / วัดอโศการาม",
+  "type": "寺院・瞑想",
+  "area": "ムアンサムットプラーカーン郡（スクンビット通り、町から約6km）",
+  "facts": "1962年にアチャン・リー・タンマタロー師が開いた寺で、瞑想の修行の場として知られています。緑の多い落ち着いた境内です。",
+  "highlights": "僧侶の13の修行を表す13の仏塔が集まった「プラ・トゥタンカ・チェディ」が見どころです。アチャン・リー師の遺骨を祀るお堂もあります。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-asokaram",
+  "source_ids": [
+   "SRC-TH-11-07"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SPK-004"
+  ]
+ },
+ {
+  "id": "TH-11-SP-06",
+  "province_id": "TH-11",
+  "name_ja": "バーンプー",
+  "name_official": "Bang Pu Recreation Center / สถานตากอากาศบางปู",
+  "type": "海辺・自然",
+  "area": "ムアンサムットプラーカーン郡（バーンプーマイ地区）",
+  "facts": "昔からバンコクの人たちに親しまれてきた海辺の保養地です。11月から4月の終わりごろまで、たくさんのカモメが渡ってきます。",
+  "highlights": "カモメの観察と夕日の眺めが人気で、マングローブについて学べる自然教育センターもあります。土曜の夜にはダンスの催しが今も続いています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/bang-pu-recreation-center",
+  "source_ids": [
+   "SRC-TH-11-08"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SPK-005"
+  ]
+ },
+ {
+  "id": "TH-12-SP-04",
+  "province_id": "TH-12",
+  "name_ja": "ワンタキアン水上マーケット",
+  "name_official": "Wang Takien Floating Market / ตลาดน้ำวัดตะเคียน",
+  "type": "市場・水上マーケット",
+  "area": "バーンクルアイ郡（バーンクーウィアン地区）",
+  "facts": "今も残る数少ない運河の一つ、ワンタキアン運河にある水上マーケットで、2009年5月2日に開かれました。昔の運河の暮らしを伝えるために始められました。",
+  "highlights": "岸の店や小舟で、果物、焼きココナッツ、タイのお菓子、船の麺などが売られています。舟で運河をめぐり、昔ながらのタイの家並みを眺めることもできます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wang-takien",
+  "source_ids": [
+   "SRC-TH-12-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-12-SP-05",
+  "province_id": "TH-12",
+  "name_ja": "タイ伝統医学博物館",
+  "name_official": "Museum and the Thai Traditional Medical Training Centre / พิพิธภัณฑ์การแพทย์แผนไทย",
+  "type": "博物館",
+  "area": "ムアンノンタブリー郡（保健省の敷地内、ティワーノン通り）",
+  "facts": "保健省の敷地にある、タイの伝統医学を紹介する博物館です。国民芸術家が設計したタイ様式の3階建ての建物です。",
+  "highlights": "7つの展示室で、伝統医学の歴史と考え方、地方ごとの医術、タイ・マッサージ、季節に合った料理、薬草などを紹介しています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/museum-and-the-thai-traditional-medical-training-c",
+  "source_ids": [
+   "SRC-TH-12-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-12-SP-06",
+  "province_id": "TH-12",
+  "name_ja": "モントリー・トラーモート氏の家（バーン・ソムソンセーン）",
+  "name_official": "Montri Tramote's House (Ban Som Song Saeng) / บ้านส้มซ่าแสง",
+  "type": "文化・音楽",
+  "area": "ムアンノンタブリー郡（タラートクワン地区）",
+  "facts": "タイの音楽家モントリー・トラーモート氏（1985年に国民芸術家）の家で、一般に公開されています。200曲以上を作曲し、代表曲が「ソムソンセーン」です。",
+  "highlights": "敷地内に、氏の生涯や作品、自筆の楽譜を紹介する展示があります。週末にはタイ音楽の教室が開かれ、毎年2月の第2日曜日には音楽の師に敬意を表す儀式が行われます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/montri-tramote-s-house-or-ban-som-song-saeng",
+  "source_ids": [
+   "SRC-TH-12-07"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-13-SP-04",
+  "province_id": "TH-13",
+  "name_ja": "ワット・ボート（パトゥムターニー）",
+  "name_official": "Wat Bot / วัดโบสถ์",
+  "type": "寺院・文化",
+  "area": "ムアンパトゥムターニー郡（バーンクラーン地区、チャオプラヤー川の東岸）",
+  "facts": "1621年に、ペグー（ハンサワディー）から移ってきたモン族の人たちが建てた寺です。",
+  "highlights": "お堂の3つの仏像と、教育にも力を注いだ高僧ルアンプー・ティアンの像に、地元の人たちがお参りに来ます。モン様式の古い仏像もあります。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-bot-3",
+  "source_ids": [
+   "SRC-TH-13-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PTE-003"
+  ]
+ },
+ {
+  "id": "TH-13-SP-05",
+  "province_id": "TH-13",
+  "name_ja": "ワット・サケー",
+  "name_official": "Wat Sakae / วัดแสแก",
+  "type": "寺院・文化",
+  "area": "サームコーク郡（町から約6km）",
+  "facts": "16世紀後半、アユタヤ時代のマハータンマラーチャー王の時代に建てられたとされる寺です。もとはモン族の人たちが住んでいた土地にあります。",
+  "highlights": "仏塔の群れや中国風の仏塔、鐘楼、古いお堂など、アユタヤ時代の建物が残っています。サームコークはモンの人たちが作った焼き物の甕（かめ）でも知られています。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-sakae",
+  "source_ids": [
+   "SRC-TH-13-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PTE-004"
+  ]
+ },
+ {
+  "id": "TH-13-SP-06",
+  "province_id": "TH-13",
+  "name_ja": "ドリームワールド",
+  "name_official": "Dream World / ดรีมเวิลด์",
+  "type": "テーマパーク",
+  "area": "タンヤブリー郡",
+  "facts": "160ライ（約26ha）の広さの遊園地です。4つのゾーンに分かれています。",
+  "highlights": "庭園と湖のあるドリーム・ガーデン（ケーブルカーで全体を見渡せます）、お城やお菓子の家があるファンタジーランド、乗り物が楽しめるアドベンチャーランドなどがあります。週末にはパレードがあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/dream-world",
+  "source_ids": [
+   "SRC-TH-13-07"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-PTE-005"
+  ]
+ },
+ {
+  "id": "TH-18-SP-04",
+  "province_id": "TH-18",
+  "name_ja": "チャイナートムニー国立博物館",
+  "name_official": "Chai Nat Muni National Museum / พิพิธภัณฑสถานแห่งชาติ ชัยนาทมุนี",
+  "type": "博物館",
+  "area": "ムアンチャイナート郡（ワット・プラボーロマタート・ウォーラウィハーンの境内）",
+  "facts": "ワット・プラボーロマタートの境内にある、タイ様式の2階建ての博物館です。高僧プラ・チャイナートムニー師が集めて寄贈した品々がもとになっています。",
+  "highlights": "1階にはドヴァーラヴァティーからラッタナコーシン時代までの仏像や道具、装飾品を、2階には同じ時代の仏教の奉納板（プラ・クルアン）を展示しています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/chai-nat-muni-national-museum",
+  "source_ids": [
+   "SRC-TH-18-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-18-SP-05",
+  "province_id": "TH-18",
+  "name_ja": "ワット・カルナー",
+  "name_official": "Wat Karuna / วัดการุณ",
+  "type": "寺院・文化",
+  "area": "サッパヤー郡（チャオプラヤー・ダムの向かい）",
+  "facts": "チャオプラヤー・ダムの向かいにある寺です。アユタヤ時代の初めごろに造られたとされる、砂岩の大きな仏像「プラ・プッタマハーシラー」を祀っています。",
+  "highlights": "この仏像はチャイナートでいちばん美しい仏像と言われ、1957年のダムの開通のときには国王夫妻もお参りしました。チャオプラヤー・ダムと合わせて訪れられます。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-karuna",
+  "source_ids": [
+   "SRC-TH-18-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-18-SP-06",
+  "province_id": "TH-18",
+  "name_ja": "ワット・ソンサウーイ",
+  "name_official": "Song Sawoei Temple / วัดทรงเสวย",
+  "type": "寺院・歴史",
+  "area": "ワットシン郡（ノーンノーイ地区、バーンノーンケー）",
+  "facts": "1908年にラーマ5世がターチン川を船で視察した時に泊まった村の寺です。村人が用意した料理を王がたくさん食べたことから、寺の名前が生まれたと伝えられています。",
+  "highlights": "ラーマ5世から贈られた鉢や食器、扇、ランプ、小舟などが、寺の博物館に大切に保管されています。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/song-sawoei-temple",
+  "source_ids": [
+   "SRC-TH-18-07"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-19-SP-04",
+  "province_id": "TH-19",
+  "name_ja": "ワット・パー・サワーンブン",
+  "name_official": "Wat Pa Sawangbun / วัดป่าสว่างบุญ",
+  "type": "寺院・文化",
+  "area": "ケーンコーイ郡（チャオム地区）",
+  "facts": "1985年にルアンポー・ソムチャイ師が開いた、約400ライの広い森の寺です。",
+  "highlights": "2007年に完成した仏塔は、500の尖塔を持つことから「チェディ・ハーローイヨート（500の頂の仏塔）」と呼ばれます。内部は赤いガラスで飾られ、ネパール・インド・スリランカから迎えた仏舎利が祀られています。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-pa-sawangbun",
+  "source_ids": [
+   "SRC-TH-19-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SRI-004"
+  ]
+ },
+ {
+  "id": "TH-19-SP-05",
+  "province_id": "TH-19",
+  "name_ja": "タム・プラポーティサット（ワット・タム・プラポーティサット）",
+  "name_official": "Phra Phothisat Cave / ถ้ำพระโพธิสัตว์",
+  "type": "洞窟・寺院",
+  "area": "ケーンコーイ郡",
+  "facts": "鍾乳石や石筍が見られる洞窟のある寺です。三方を山に囲まれた丘の上にあり、静かな雰囲気です。",
+  "highlights": "プラポーティサット洞窟の壁には、説法する仏陀とヒンドゥーの神々を刻んだドヴァーラヴァティー時代の浮き彫りがあり、国の古代遺跡に登録されています。洞窟の入り口や鐘楼からは周りの山々を見渡せます。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phra-phothisat-cave",
+  "source_ids": [
+   "SRC-TH-19-07"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-19-SP-06",
+  "province_id": "TH-19",
+  "name_ja": "ムアックレック樹木園",
+  "name_official": "Muak Lek Arboretum / สวนรุกขชาติมวกเหล็ก",
+  "type": "自然・公園",
+  "area": "ムアックレック郡（ミットラパープ通り沿い、サラブリーの町から約37km）",
+  "facts": "サラブリー県とナコーンラーチャシーマー県にまたがる樹木園です。カオヤイ国立公園から流れてくる川が園内を通っています。",
+  "highlights": "岩の斜面を流れる小さな滝や早瀬があり、川には橋が架かり、岸には花が咲いています。ミットラパープ通り沿いにあり、立ち寄りやすい場所です。",
+  "official_url": "https://www.tourismthailand.org/Attraction/muak-lek-arboretum",
+  "source_ids": [
+   "SRC-TH-19-08"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-27-SP-04",
+  "province_id": "TH-27",
+  "name_ja": "プラサート・スドック・コック・トム",
+  "name_official": "Prasat Sdok Kok Thom / ปราสาทสด๊กก๊อกธม",
+  "type": "遺跡",
+  "area": "コークスーン郡コークスーン地区（バーンノーンサメット）",
+  "facts": "東部でいちばん大きなクメールの遺跡です。神像を祀り、宗教の儀式を行う場所として建てられたと考えられています。",
+  "highlights": "東を向いた3つの砂岩の祠堂を、ラテライトと砂岩の2重の壁が囲んでいます。見つかったクメール文字の石碑から、建てられた目的や1052年の修復のことが分かっています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/prasat-sadok-kok-thom",
+  "source_ids": [
+   "SRC-TH-27-04"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SKA-004"
+  ]
+ },
+ {
+  "id": "TH-27-SP-05",
+  "province_id": "TH-27",
+  "name_ja": "ターパヤー国立公園",
+  "name_official": "Ta Phraya National Park / อุทยานแห่งชาติตาพระยา",
+  "type": "国立公園・自然",
+  "area": "ターパヤー郡（タップラート地区）",
+  "facts": "1996年に国立公園になった、594km²の森の公園です。パノムドンラック山脈の一部です。",
+  "highlights": "西はパーンシーダー国立公園、東はカンボジアとの国境に接し、北はタップラーン国立公園やブリーラム県に続いています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/ta-phraya-national-park",
+  "source_ids": [
+   "SRC-TH-27-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [
+   "IMG-SKA-005"
+  ]
+ },
+ {
+  "id": "TH-27-SP-06",
+  "province_id": "TH-27",
+  "name_ja": "タクラバーク貯水池",
+  "name_official": "Takrabark Reservoir / อ่างเก็บน้ำท่ากระบาก",
+  "type": "湖・自然",
+  "area": "ムアンサケーオ郡（ターイェーク地区、郡から約32km）",
+  "facts": "高さ17.5m・長さ720mのダムでできた大きな貯水池で、1979年から1981年にかけて造られました。",
+  "highlights": "周りには森が広がり、自然の中でゆっくり過ごせます。農業や生活の水を支え、淡水魚の養殖や洪水を防ぐ役目もあります。",
+  "official_url": "https://www.tourismthailand.org/Attraction/takrabark-reservoir",
+  "source_ids": [
+   "SRC-TH-27-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-37-SP-04",
+  "province_id": "TH-37",
+  "name_ja": "プーシン・プーパーフン森林公園",
+  "name_official": "Phu Sing - Phu Pha Phueng Forest Park / วนอุทยานภูสิงห์-ภูผาผึ้ง",
+  "type": "自然・奇岩",
+  "area": "ムアンアムナートチャルーン郡（バーンバーチャルーン）",
+  "facts": "約16km²の森林公園で、岩山と落葉樹の森が広がっています。アムナートチャルーンの町から国道202号などで約24kmです。",
+  "highlights": "日差しや風、水に削られた不思議な形の砂岩が並ぶ「ラーン・クワーイ・トゥー」や、スッポンの形をした岩「タパープ・ヒン」が見どころです。",
+  "official_url": "https://www.tourismthailand.org/Attraction/phu-sing-phu-pha-phueng-forest-park",
+  "source_ids": [
+   "SRC-TH-37-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-37-SP-05",
+  "province_id": "TH-37",
+  "name_ja": "ワット・プララーオ・テープニミット",
+  "name_official": "Wat Phra Lao Thep Nimit / วัดพระเหลาเทพนิมิตร",
+  "type": "寺院・文化",
+  "area": "パナー地区（国道2134号沿い）",
+  "facts": "1720年ごろに建てられたとされる寺で、本堂はラーンナー様式です。",
+  "highlights": "本堂の仏像「プララーオ・テープニミット」（高さ2.7m）は、ラーンサーン様式の漆塗り・金箔の仏像で、東北部でいちばん美しい県の仏像と言われています。寺院では肩やひざを覆う服装で訪れましょう。",
+  "official_url": "https://www.tourismthailand.org/Attraction/wat-phra-lao-thep-nimit",
+  "source_ids": [
+   "SRC-TH-37-06"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-44-SP-04",
+  "province_id": "TH-44",
+  "name_ja": "ケーダムの木の橋",
+  "name_official": "Kae Dam Wooden Bridge / สะพานไม้แกดำ",
+  "type": "自然・景観",
+  "area": "ケーダム（バーンケーダムとバーンフアクア）",
+  "facts": "バーンケーダムとバーンフアクアの村を結ぶ、長さ約1kmの古い木の橋です。",
+  "highlights": "ハスなどの水草に覆われたケーダムの沼を渡る景色が美しく、写真を撮る人たちにとても人気です。橋は地元の人たちの協力で修理され、守られています。",
+  "official_url": "https://www.tourismthailand.org/Attraction/kae-dam-wooden-bridge",
+  "source_ids": [
+   "SRC-TH-44-05"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": []
+ },
+ {
+  "id": "TH-44-SP-05",
+  "province_id": "TH-44",
+  "name_ja": "サドゥー・イサーン",
+  "name_official": "Sadue Isan / สะดืออีสาน",
+  "type": "湖・公園",
+  "area": "コースムピサイ郡（県の町から約27km）",
+  "facts": "東北部（イサーン）の中心、「へそ（サドゥー）」とされる場所に整備された、約2,700ライの水辺の観光地です。",
+  "highlights": "マハーサーラカームの町からコースムピサイへ向かう道で約27kmです。イサーンのまん中に立ち寄る記念の場所として訪れられます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/sadue-isan",
+  "source_ids": [
+   "SRC-TH-44-06"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
