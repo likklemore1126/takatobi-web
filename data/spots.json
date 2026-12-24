@@ -1195,14 +1195,17 @@
   "highlights": "金属の釘を使わない伝統的な木組みの技法で建設と修復が続けられていて、木彫りの作業場も見学できます。",
   "official_url": "https://www.tourismthailand.org/Attraction/the-sanctuary-of-truth-museum",
   "source_ids": [
-   "SRC-TH-20-02"
+   "SRC-TH-20-02",
+   "SRC-TH-20-16"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-OWN-CBI-001",
    "IMG-OWN-CBI-002"
-  ]
+  ],
+  "access": "北パタヤの海辺にあり、パタヤの中心部からタクシーなどで行けます。",
+  "tips": "今も建設が続いているので、ヘルメットをかぶって見学します。"
  },
  {
   "id": "TH-20-SP-02",
@@ -1215,13 +1218,18 @@
   "highlights": "山の周囲には手入れの行き届いた庭園が広がり、巨大な仏像を正面から眺められます。",
   "official_url": "https://www.tourismthailand.org/Attraction/khao-chi-chan-buddha-mountain",
   "source_ids": [
-   "SRC-TH-20-03"
+   "SRC-TH-20-03",
+   "SRC-TH-20-17",
+   "SRC-TH-20-18"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-OWN-CBI-003"
-  ]
+  ],
+  "access": "パタヤの中心部から車で約30〜35分です。タクシーや配車アプリが便利です。",
+  "duration": "30分〜1時間",
+  "tips": "肌の露出が多い服は避け、肩やひざを覆う服装で。日陰が少ないので、帽子や飲み物があると安心です。"
  },
  {
   "id": "TH-20-SP-03",
@@ -1234,13 +1242,16 @@
   "highlights": "島の反対側にはサンゴ礁があり、シュノーケリングやグラスボートでの観察も楽しめます。パタヤのバリハイ桟橋からフェリーが出ています。",
   "official_url": "https://www.tourismthailand.org/Attraction/ko-lan",
   "source_ids": [
-   "SRC-TH-20-04"
+   "SRC-TH-20-04",
+   "SRC-TH-20-19"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-OWN-CBI-004"
-  ]
+  ],
+  "access": "パタヤ・ビーチの南にあるバリハイ桟橋から、フェリーかスピードボートで渡ります。フェリーで約40分です。",
+  "tips": "帰りの船の時間を先に確認しておきましょう。行き先の港は便によって違います。"
  },
  {
   "id": "TH-20-SP-04",
@@ -1254,13 +1265,16 @@
   "official_url": "https://www.tourismthailand.org/Attraction/khao-sam-muk",
   "source_ids": [
    "SRC-TH-20-05",
-   "SRC-TH-20-01"
+   "SRC-TH-20-01",
+   "SRC-TH-20-20"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-CBI-001"
-  ]
+  ],
+  "access": "バンコクのエカマイ・バスターミナルからチョンブリーまでバスで約1時間半、そこから車で約20分です。",
+  "tips": "野生の猿がいるので、食べ物や手荷物に気をつけましょう。"
  },
  {
   "id": "TH-20-SP-05",
@@ -1273,13 +1287,16 @@
   "highlights": "海沿いの道には飲食店や宿が並び、休日には近隣の町から多くの人が訪れてにぎわいます。",
   "official_url": "https://www.tourismthailand.org/Attraction/bang-saen-beach",
   "source_ids": [
-   "SRC-TH-20-06"
+   "SRC-TH-20-06",
+   "SRC-TH-20-21"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-CBI-002"
-  ]
+  ],
+  "access": "バンコクのエカマイ・バスターミナルからチョンブリーまでバスで約1時間半、そこから車で約20分です。",
+  "tips": "週末は地元の人でにぎわいます。静かに過ごすなら平日が向いています。"
  },
  {
   "id": "TH-20-SP-06",
@@ -1292,13 +1309,18 @@
   "highlights": "動物の展示や蝶の庭園もあり、園内を巡りながら様々な植物を楽しめます。",
   "official_url": "https://www.tourismthailand.org/Attraction/nong-nooch-tropical",
   "source_ids": [
-   "SRC-TH-20-07"
+   "SRC-TH-20-07",
+   "SRC-TH-20-22",
+   "SRC-TH-20-23"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-CBI-004"
-  ]
+  ],
+  "access": "パタヤの中心部から車で約20〜40分です。帰りの車が見つかりにくいことがあるので、往復で頼んでおくと安心です。",
+  "duration": "1時間半〜3時間（ショーを見る場合を含む）",
+  "tips": "園内は広いので、歩きやすい靴で。"
  },
  {
   "id": "TH-21-SP-01",
@@ -7996,5 +8018,139 @@
   "photo_ids": [],
   "access": "チェンマイ中心部から車で約20分です。",
   "tips": "工房が開いているのは昼間です。"
+ },
+ {
+  "id": "TH-20-SP-07",
+  "province_id": "TH-20",
+  "name_ja": "パタヤ・ビーチ",
+  "name_official": "Pattaya Beach / หาดพัทยา",
+  "type": "ビーチ",
+  "area": "バーンラムン郡（パタヤ中心部）",
+  "facts": "南北に約4km、弓のような形に続くパタヤのメインビーチです。",
+  "highlights": "カラフルなパラソルが並び、パラセイリングやバナナボートなどのマリンスポーツを楽しめます。沖の島へ向かう船の発着地でもあります。",
+  "official_url": "https://www.thailandtravel.or.jp/pattaya-beach/",
+  "source_ids": [
+   "SRC-TH-20-08"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "パタヤの中心部にあります。海沿いの道には、乗り合いのソンテウが走っています。",
+  "tips": "マリンスポーツは、始める前に料金をしっかり確認しましょう。"
+ },
+ {
+  "id": "TH-20-SP-08",
+  "province_id": "TH-20",
+  "name_ja": "ジョムティエン・ビーチ",
+  "name_official": "Jomtien Beach / หาดจอมเทียน",
+  "type": "ビーチ",
+  "area": "バーンラムン郡（パタヤの南）",
+  "facts": "パタヤの南に約6km続くビーチです。パタヤ・ビーチより落ち着いた雰囲気です。",
+  "highlights": "家族連れやゆっくり過ごしたい人に向いています。ウインドサーフィンやシーカヌーなどのマリンスポーツも盛んです。",
+  "official_url": "https://www.thailandtravel.or.jp/jomtien-beach/",
+  "source_ids": [
+   "SRC-TH-20-09"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "パタヤ・ビーチから車で約10〜15分です。"
+ },
+ {
+  "id": "TH-20-SP-09",
+  "province_id": "TH-20",
+  "name_ja": "パタヤ水上マーケット",
+  "name_official": "Pattaya Floating Market / ตลาดน้ำ 4 ภาค พัทยา",
+  "type": "市場・水上マーケット",
+  "area": "バーンラムン郡（パタヤの南）",
+  "facts": "昔のタイの水上マーケットを再現した施設で、2008年に開業しました。",
+  "highlights": "水の上にタイの伝統的な建物が並び、小舟で巡ることができます。タイ料理やお菓子、おみやげの店がそろっています。",
+  "official_url": "https://www.thailandtravel.or.jp/pattaya-floating-market/",
+  "source_ids": [
+   "SRC-TH-20-10"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "パタヤの中心部から車で約20分です。",
+  "tips": "観光客向けに造られた施設です。入場料や舟の料金は、入口で確認しましょう。"
+ },
+ {
+  "id": "TH-20-SP-10",
+  "province_id": "TH-20",
+  "name_ja": "ウォーキングストリート",
+  "name_official": "Walking Street / ถนนคนเดินพัทยา",
+  "type": "街歩き・飲食・ショッピング",
+  "area": "バーンラムン郡（南パタヤ）",
+  "facts": "海沿いのビーチロードの南の端から、バリハイ桟橋まで約700m続く通りです。夜は車が入れなくなり、歩行者天国になります。",
+  "highlights": "シーフードレストランやバー、クラブのネオンが並ぶ、パタヤを代表する夜の繁華街です。",
+  "official_url": "",
+  "source_ids": [
+   "SRC-TH-20-14",
+   "SRC-TH-20-15"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "パタヤの中心部から、乗り合いのソンテウやタクシーで行けます。",
+  "tips": "大人向けの店が多い通りです。店に入る前に料金を確認し、貴重品に気をつけましょう。"
+ },
+ {
+  "id": "TH-20-SP-11",
+  "province_id": "TH-20",
+  "name_ja": "カオキアオ動物園",
+  "name_official": "Khao Kheow Open Zoo / สวนสัตว์เปิดเขาเขียว",
+  "type": "動物園・自然",
+  "area": "シーラーチャー郡",
+  "facts": "自然に近い環境で動物を見られる広い動物園です。約250種、約3,000頭がいます。",
+  "highlights": "2024年生まれのコビトカバ「ムーデン」が人気です。キリンのえさやりや、ペンギンの行進も楽しめます。",
+  "official_url": "https://www.thailandtravel.or.jp/khao-khaew-open-zoo/",
+  "source_ids": [
+   "SRC-TH-20-11"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "パタヤの中心部から車で約1時間です。",
+  "tips": "園内はとても広いので、園内列車やゴルフカートを使うと回りやすいです。暑さ対策をして出かけましょう。"
+ },
+ {
+  "id": "TH-20-SP-12",
+  "province_id": "TH-20",
+  "name_ja": "ワット・ヤーナサンワララーム",
+  "name_official": "Wat Yansangwararam / วัดญาณสังวราราม",
+  "type": "寺院・文化",
+  "area": "バーンラムン郡（パタヤの南）",
+  "facts": "第19代大僧正プラヤーンサンウォンが、ラーマ9世（プミポン前国王）に献上した王室寺院です。",
+  "highlights": "静かで景色のよい広い境内に、現代的なタイ様式の建物が建っています。岩山の仏像で知られるカオチーチャンに近く、合わせて回れます。",
+  "official_url": "https://www.thailandtravel.or.jp/wat-yansangwararam/",
+  "source_ids": [
+   "SRC-TH-20-12",
+   "SRC-TH-20-18"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "パタヤの中心部から車で約15〜20分です。",
+  "tips": "肌の露出が多い服は避け、肩やひざを覆う服装で訪れましょう。"
+ },
+ {
+  "id": "TH-20-SP-13",
+  "province_id": "TH-20",
+  "name_ja": "シーチャン島",
+  "name_official": "Ko Sichang / เกาะสีชัง",
+  "type": "島・ビーチ",
+  "area": "シーチャン島郡（シーラーチャーの沖）",
+  "facts": "シーラーチャーの沖にある島で、ラーマ5世の夏の離宮が残っています。",
+  "highlights": "丘の上の展望地やチャオポー・カオヤイ廟、ビーチなどを巡れます。夕日の美しさでも知られています。",
+  "official_url": "https://www.thailandtravel.or.jp/ko-sichang/",
+  "source_ids": [
+   "SRC-TH-20-13"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "バンコクの東バスターミナル（エカマイ）からシーラーチャーまでバスで約2時間。コ・ロイの船着き場からフェリーで約40〜50分です。",
+  "tips": "島では、船着き場でトゥクトゥクを頼んで回るのが便利です。帰りの船の時間を先に確認しましょう。"
  }
 ]

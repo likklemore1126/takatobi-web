@@ -4170,5 +4170,117 @@
   "title": "メーカンポン村観光ガイド",
   "url": "https://chiangmai43.com/mae-kam-pong/",
   "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-08",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "パタヤ・ビーチ",
+  "url": "https://www.thailandtravel.or.jp/pattaya-beach/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-09",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "ジョムティエン・ビーチ",
+  "url": "https://www.thailandtravel.or.jp/jomtien-beach/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-10",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "パタヤ水上マーケット",
+  "url": "https://www.thailandtravel.or.jp/pattaya-floating-market/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-11",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "カオキアオ動物園",
+  "url": "https://www.thailandtravel.or.jp/khao-khaew-open-zoo/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-12",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "ワット・ヤーナサンワララーム",
+  "url": "https://www.thailandtravel.or.jp/wat-yansangwararam/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-13",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "シーチャン島",
+  "url": "https://www.thailandtravel.or.jp/ko-sichang/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-14",
+  "publisher": "JTB",
+  "title": "パタヤ 観光ガイド",
+  "url": "https://www.jtb.co.jp/kaigai_guide/asia/kingdom_of_thailand/PXY/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-15",
+  "publisher": "Thai Holiday Guide",
+  "title": "Pattaya Walking Street",
+  "url": "https://www.thaiholidayguide.com/attraction/pattaya-walking-street/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-16",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "サンクチュアリー・オブ・トゥルース",
+  "url": "https://www.thailandtravel.or.jp/the-sanctuary-of-truth/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-17",
+  "publisher": "RunBKK",
+  "title": "ワットカオシーチャン",
+  "url": "https://runbkk.net/wat-khao-chi-chan/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-18",
+  "publisher": "ボクノートブック",
+  "title": "ワット・カオシーチャン完全ガイド",
+  "url": "https://bokunotebook.com/archives/29741",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-19",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "ラーン島",
+  "url": "https://www.thailandtravel.or.jp/ko-lan/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-20",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "カオサームムック",
+  "url": "https://www.thailandtravel.or.jp/khao-sam-muk/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-21",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "バンセーン・ビーチ",
+  "url": "https://www.thailandtravel.or.jp/bang-saen-beach/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-22",
+  "publisher": "JTB",
+  "title": "ノン・ヌッ・トロピカル・ボタニカル・ガーデン",
+  "url": "https://www.jtb.co.jp/kaigai_guide/asia/kingdom_of_thailand/PXY/101735/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-20-23",
+  "publisher": "RunBKK",
+  "title": "ノンヌット・トロピカル・ガーデン",
+  "url": "https://runbkk.net/nong-nooch-tropical-garden/",
+  "checked": "2026-12-24"
  }
 ]
