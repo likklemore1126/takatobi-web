@@ -1259,7 +1259,7 @@
   "name_ja": "カオサームムック",
   "name_official": "Khao Sam Muk / เขาสามมุข",
   "type": "山・展望",
-  "area": "ムアン・チョンブリー郡（アーンシラーとバーンセーンの間）",
+  "area": "ムアン・チョンブリー郡（アーンシラーとバンセーンの間）",
   "facts": "県の紋章にも描かれている丘で、頂上近くに女神を祀る廟があります。斜面には野生の猿が多く暮らしています。",
   "highlights": "チョンブリーの海を一望できる展望スポットです。",
   "official_url": "https://www.tourismthailand.org/Attraction/khao-sam-muk",
@@ -1279,7 +1279,7 @@
  {
   "id": "TH-20-SP-05",
   "province_id": "TH-20",
-  "name_ja": "バーンセーンビーチ",
+  "name_ja": "バンセーンビーチ",
   "name_official": "Bang Saen Beach / หาดบางแสน",
   "type": "ビーチ",
   "area": "ムアン・チョンブリー郡センスック地区",
@@ -5320,13 +5320,17 @@
   "highlights": "ジェットスキーやバナナボートなどのマリンスポーツが楽しめ、浜沿いには宿、旅行会社、みやげ物店などが並びます。",
   "official_url": "https://www.tourismthailand.org/Attraction/hat-patong",
   "source_ids": [
-   "SRC-TH-83-02"
+   "SRC-TH-83-02",
+   "SRC-TH-83-21",
+   "SRC-TH-83-27"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-OWN-PKT-001"
-  ]
+  ],
+  "access": "プーケット・タウンからソンテウ（乗り合いの車）で約30分、空港から車で約45分です。",
+  "tips": "雨の多い6〜10月ごろは波が高くなります。赤い旗が出ている時は泳がないようにしましょう。"
  },
  {
   "id": "TH-83-SP-02",
@@ -5339,13 +5343,16 @@
   "highlights": "5月〜10月は強い離岸流が起きることがあり、警告の旗を確認してから泳ぐよう呼びかけられています。浜沿いの道には宿や飲食店が並びます。",
   "official_url": "https://www.tourismthailand.org/Attraction/hat-karon",
   "source_ids": [
-   "SRC-TH-83-03"
+   "SRC-TH-83-03",
+   "SRC-TH-83-22",
+   "SRC-TH-83-27"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-PKT-006"
-  ]
+  ],
+  "access": "プーケット・タウンから車やソンテウで約30分、パトン・ビーチから車で約15分です。"
  },
  {
   "id": "TH-83-SP-03",
@@ -5358,13 +5365,15 @@
   "highlights": "ここからロン島、ヘー島、ボン島、ラチャ島などへ船で出かけられます。浜沿いには新鮮な海鮮を出す食堂があります。",
   "official_url": "https://www.tourismthailand.org/Attraction/rawai-beach-lon-island",
   "source_ids": [
-   "SRC-TH-83-04"
+   "SRC-TH-83-04",
+   "SRC-TH-83-27"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-PKT-001"
-  ]
+  ],
+  "access": "プーケット・タウンの市場前から、各ビーチへ向かうソンテウ（乗り合いの車）が出ています。夕方には終わるので、帰りの足を先に確認しましょう。"
  },
  {
   "id": "TH-83-SP-04",
@@ -5377,13 +5386,16 @@
   "highlights": "錫の採掘で栄えたころに建てられた、中国と西洋の様式を合わせた長屋が残り、宿やカフェ、店に生かされています。毎週日曜の夕方にはタラン通りでナイトマーケットが開かれます。",
   "official_url": "https://www.tourismthailand.org/Attraction/phuket-old-town",
   "source_ids": [
-   "SRC-TH-83-05"
+   "SRC-TH-83-05",
+   "SRC-TH-83-27"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-PKT-002"
-  ]
+  ],
+  "access": "ビーチからは、プーケット・タウン行きのソンテウやタクシーで行けます。",
+  "tips": "暮らしている人もいる地区です。写真を撮る時は、店や家の人に気を配りましょう。"
  },
  {
   "id": "TH-83-SP-05",
@@ -5396,13 +5408,16 @@
   "highlights": "いまも多くの人が、高僧たちの像に祈りをささげに訪れます。",
   "official_url": "https://www.tourismthailand.org/Attraction/wat-chalong-wat-chaitaram",
   "source_ids": [
-   "SRC-TH-83-06"
+   "SRC-TH-83-06",
+   "SRC-TH-83-25"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-PKT-003"
-  ]
+  ],
+  "access": "プーケット・タウンの中心部から車で約15〜20分、パトン・ビーチから車で約30分です。",
+  "tips": "お参りの場なので、肩やひざを覆う服装で。"
  },
  {
   "id": "TH-83-SP-06",
@@ -5415,13 +5430,18 @@
   "highlights": "前にはチャロン湾、後ろにはカタやカロンの湾を見渡せる眺めのよい場所です。",
   "official_url": "https://www.tourismthailand.org/Attraction/phra-phuttha-ming-mongkhon-ek-nakkhiri-phuket-big-buddha",
   "source_ids": [
-   "SRC-TH-83-07"
+   "SRC-TH-83-07",
+   "SRC-TH-83-28",
+   "SRC-TH-83-29"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-PKT-004"
-  ]
+  ],
+  "access": "チャロンの環状交差点から案内板に沿って、車で山道を上ります。タクシーや配車アプリが便利です。",
+  "duration": "約1時間",
+  "tips": "肩とひざが隠れる服装で。入口で腰巻きを借りられます（有料）。2024年に土砂崩れの影響で閉鎖されましたが、2026年3月に再開しました。"
  },
  {
   "id": "TH-83-SP-07",
@@ -5434,13 +5454,16 @@
   "highlights": "岬の周りには飲食店やみやげ物の店があり、遊歩道を下ると近くの島や浜を眺められます。",
   "official_url": "https://www.tourismthailand.org/Attraction/laem-phromthep",
   "source_ids": [
-   "SRC-TH-83-08"
+   "SRC-TH-83-08",
+   "SRC-TH-83-26"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-PKT-005"
-  ]
+  ],
+  "access": "プーケット・タウンから車で約40分、パトン・ビーチから約30分です。",
+  "tips": "夕日がよく見えるのは、雨の少ない11〜5月ごろです。日の入りの時間に合わせて、早めに着くと安心です。"
  },
  {
   "id": "TH-83-SP-08",
@@ -5453,13 +5476,18 @@
   "highlights": "カタノーイ、カタ、カロンの3つの浜と、アンダマン海を一度に見渡せることから「3つの浜の展望台」とも呼ばれます。",
   "official_url": "https://www.tourismthailand.org/Attraction/kata-karon-viewpoint",
   "source_ids": [
-   "SRC-TH-83-09"
+   "SRC-TH-83-09",
+   "SRC-TH-83-30",
+   "SRC-TH-83-20"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-PKT-007"
-  ]
+  ],
+  "access": "カタ・ビーチから約3kmの道沿いにあります。タクシーや配車アプリ、トゥクトゥクで行けます。",
+  "duration": "約15分",
+  "tips": "名前にカロンとありますが、場所はカタ側です。夕方は駐車場が混みます。"
  },
  {
   "id": "TH-84-SP-01",
@@ -8152,5 +8180,83 @@
   "photo_ids": [],
   "access": "バンコクの東バスターミナル（エカマイ）からシーラーチャーまでバスで約2時間。コ・ロイの船着き場からフェリーで約40〜50分です。",
   "tips": "島では、船着き場でトゥクトゥクを頼んで回るのが便利です。帰りの船の時間を先に確認しましょう。"
+ },
+ {
+  "id": "TH-83-SP-09",
+  "province_id": "TH-83",
+  "name_ja": "カタ・ビーチ",
+  "name_official": "Kata Beach / หาดกะตะ",
+  "type": "ビーチ",
+  "area": "ムアン・プーケット郡",
+  "facts": "カロン・ビーチの南にある、長さ約2kmのビーチです。小さな岩場をはさんで、北の「カタヤイ」と南の「カタノイ」に分かれています。",
+  "highlights": "カタノイは海の透明度が高く、シュノーケリングに向いています。5〜10月は波が安定し、サーフィンを楽しむ人が集まります。カタヤイには宿や食堂が並びます。",
+  "official_url": "https://www.thailandtravel.or.jp/kata-beach/",
+  "source_ids": [
+   "SRC-TH-83-20",
+   "SRC-TH-83-27"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "プーケット・タウンから車やソンテウで約30分、パトン・ビーチから車で約20分です。",
+  "tips": "雨の多い6〜10月ごろは波が高くなります。赤い旗が出ている時は泳がないようにしましょう。"
+ },
+ {
+  "id": "TH-83-SP-10",
+  "province_id": "TH-83",
+  "name_ja": "バングラー通り",
+  "name_official": "Bangla Road / ถนนบางลา",
+  "type": "街歩き・飲食・ショッピング",
+  "area": "カトゥー郡（パトン）",
+  "facts": "パトン・ビーチの近くにある、プーケットのナイトライフの中心です。",
+  "highlights": "夜になると、バーやクラブのネオンが並んでにぎわいます。",
+  "official_url": "https://www.thailandtravel.or.jp/patong-beach/",
+  "source_ids": [
+   "SRC-TH-83-21",
+   "SRC-TH-83-27"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "パトン・ビーチから歩いて行けます。",
+  "tips": "大人向けの店が多い通りです。店に入る前に料金を確認し、貴重品に気をつけましょう。"
+ },
+ {
+  "id": "TH-83-SP-11",
+  "province_id": "TH-83",
+  "name_ja": "プーケット・タイフア博物館",
+  "name_official": "Phuket Thaihua Museum / พิพิธภัณฑ์ภูเก็ตไทยหัว",
+  "type": "博物館",
+  "area": "ムアン・プーケット郡（旧市街のクラビー通り）",
+  "facts": "1934年に建てられ、2001年まで中国語の学校として使われていた建物を生かした博物館です。",
+  "highlights": "福建省などから渡ってきた人たちの暮らしや、錫の採掘の歴史、食文化を写真などで紹介しています。旧市街の街歩きと合わせて回れます。",
+  "official_url": "https://www.thailandtravel.or.jp/phuket-Thaihua-museum/",
+  "source_ids": [
+   "SRC-TH-83-23"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "プーケット・タウンの中心部にあり、旧市街から歩いて行けます。パトン・ビーチからは車で約30〜40分です。",
+  "tips": "月曜は休館です。"
+ },
+ {
+  "id": "TH-83-SP-12",
+  "province_id": "TH-83",
+  "name_ja": "ワット・プラトーン（埋まった仏像の寺）",
+  "name_official": "Wat Phra Thong / วัดพระทอง",
+  "type": "寺院・文化",
+  "area": "タラーン郡",
+  "facts": "胸から下が地中に埋まった、珍しい仏像がある寺院です。",
+  "highlights": "水牛をつないだ金属の棒を掘ったところ、仏像が現れたという言い伝えがあります。胸までしか掘り出せなかったため、その上にお堂を建てたとされています。仏像は参拝者が貼った金箔で輝いています。",
+  "official_url": "https://www.thailandtravel.or.jp/wat-phra-tong/",
+  "source_ids": [
+   "SRC-TH-83-24"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "空港とプーケット・タウンを結ぶ国道402号線の近くです。ヒロインズ像から北へ約6kmです。",
+  "tips": "お参りの場なので、肩やひざを覆う服装で。"
  }
 ]
