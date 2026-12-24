@@ -1886,13 +1886,18 @@
   "official_url": "https://www.tourismthailand.org/Attraction/the-grand-palace",
   "source_ids": [
    "SRC-TH-10-02",
-   "SRC-TH-CEN-DRESS"
+   "SRC-TH-CEN-DRESS",
+   "SRC-TH-10-09",
+   "SRC-TH-10-11"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-BKK-001"
-  ]
+  ],
+  "access": "チャオプラヤー川の船のターチャーン桟橋から歩いてすぐです。MRTならサナームチャイ駅から行けます。入口は北側のナープララーン通りにあります。",
+  "duration": "2〜3時間（ワット・プラケオを含む）",
+  "tips": "服装の決まりが厳しく、ノースリーブ、短いズボンやスカート、破れたジーンズでは入れません。チケットの販売は閉館より早く終わるので、午前中に行くのがおすすめです。"
  },
  {
   "id": "TH-10-SP-02",
@@ -1905,7 +1910,9 @@
   "highlights": "金色に輝く大きな寝釈迦仏が見どころです。王宮と合わせて歩いて回れます。",
   "official_url": "https://www.tourismthailand.org/Attraction/wat-phra-chetuphon-wimonmangkalaram-ratchaworamahawihan-or-wat-pho",
   "source_ids": [
-   "SRC-TH-10-03"
+   "SRC-TH-10-03",
+   "SRC-TH-10-28",
+   "SRC-TH-10-29"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
@@ -1913,7 +1920,10 @@
    "IMG-OWN-BKK-001",
    "IMG-BKK-002",
    "IMG-OWN-BKK-002"
-  ]
+  ],
+  "access": "MRTサナームチャイ駅の1番出口から歩いて約5〜7分です。",
+  "duration": "1〜2時間",
+  "tips": "肩とひざが隠れる服装で。仏像のある建物では靴を脱ぎます。"
  },
  {
   "id": "TH-10-SP-03",
@@ -1926,7 +1936,9 @@
   "highlights": "川沿いにそびえる仏塔は、対岸や川の上からも眺められます。",
   "official_url": "https://www.tourismthailand.org/Attraction/phraprang-wat-arun-ratchawararam-ratchawora-mahawi",
   "source_ids": [
-   "SRC-TH-10-04"
+   "SRC-TH-10-04",
+   "SRC-TH-10-30",
+   "SRC-TH-10-31"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
@@ -1934,7 +1946,10 @@
    "IMG-OWN-BKK-003",
    "IMG-BKK-003",
    "IMG-OWN-BKK-004"
-  ]
+  ],
+  "access": "MRTサナームチャイ駅から北へ約5分歩き、ターティアン桟橋から渡し船で対岸へ渡ります。船に乗っている時間は数分です。",
+  "duration": "1〜2時間",
+  "tips": "肩とひざが隠れる服装で。ひざ上のズボンやスカート、透ける服は断られます。入口で羽織るものを借りられます（有料）。"
  },
  {
   "id": "TH-10-SP-04",
@@ -1947,13 +1962,18 @@
   "highlights": "320段の階段を上った頂上から、ラタナコーシン島（旧市街）を一望できます。毎年ロイクラトンの時期には、仏舎利をたたえる7日7夜の祭りが開かれます。",
   "official_url": "https://www.tourismthailand.org/Attraction/wat-saket-and-the-golden-mount",
   "source_ids": [
-   "SRC-TH-10-05"
+   "SRC-TH-10-05",
+   "SRC-TH-10-32",
+   "SRC-TH-10-33"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-BKK-004"
-  ]
+  ],
+  "access": "MRTサムヨート駅から歩いて約15分です。センセーブ運河の船なら、パーンファー・リーラート桟橋から歩いて約5〜10分です。",
+  "duration": "約1時間（階段の上り下りを含む）",
+  "tips": "階段で上るので、歩きやすい靴で。肩とひざが隠れる服装で。仏像のある建物では靴を脱ぎます。"
  },
  {
   "id": "TH-10-SP-05",
@@ -1966,13 +1986,16 @@
   "highlights": "衣類やバッグ、手工芸品、みやげ物、食べ物のほか、花や植物、骨董品、古書も見つかります。BTSモーチット駅やMRTの駅から歩いて行けます。",
   "official_url": "https://www.tourismthailand.org/Attraction/chatuchak-weekend-market",
   "source_ids": [
-   "SRC-TH-10-06"
+   "SRC-TH-10-06",
+   "SRC-TH-10-27"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-BKK-005"
-  ]
+  ],
+  "access": "BTSモーチット駅の1番出口、またはMRTカムペーンペット駅の2番出口からすぐです。",
+  "tips": "市場が全体で開くのは土曜・日曜です（一部の区画は金曜の午後も営業）。暑さを避けるなら、朝の早い時間か夕方が向いています。"
  },
  {
   "id": "TH-11-SP-01",
@@ -7685,5 +7708,155 @@
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": []
+ },
+ {
+  "id": "TH-10-SP-06",
+  "province_id": "TH-10",
+  "name_ja": "ワット・プラケオ（エメラルド寺院）",
+  "name_official": "Wat Phra Kaew (Temple of the Emerald Buddha) / วัดพระศรีรัตนศาสดาราม",
+  "type": "寺院・文化",
+  "area": "プラナコーン区（王宮の敷地内）",
+  "facts": "王宮の敷地内にある寺院で、エメラルド仏と呼ばれる高さ66cmの仏像が祀られています。1785年にラーマ1世が、ここに仏像を安置しました。",
+  "highlights": "エメラルド仏の衣装は、暑季・雨季・寒季に合わせて年3回替えられます。回廊には、タイの叙事詩「ラーマキエン」の壁画が続きます。王宮と同じチケットで入れます。",
+  "official_url": "https://www.royalgrandpalace.th/en/home",
+  "source_ids": [
+   "SRC-TH-10-09",
+   "SRC-TH-10-10",
+   "SRC-TH-10-11"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "チャオプラヤー川の船のターチャーン桟橋から歩いてすぐです。MRTならサナームチャイ駅から行けます。",
+  "duration": "2〜3時間（王宮を含む）",
+  "tips": "ノースリーブや短いズボン、短いスカートでは入れません。エメラルド仏のある本堂の中は撮影禁止です。"
+ },
+ {
+  "id": "TH-10-SP-07",
+  "province_id": "TH-10",
+  "name_ja": "ワット・パークナム（大仏と緑の仏塔）",
+  "name_official": "Wat Paknam Phasi Charoen / วัดปากน้ำ ภาษีเจริญ",
+  "type": "寺院・文化",
+  "area": "パーシーチャルーン区",
+  "facts": "高さ69mの大仏が立つ寺院です。大仏は銅製で、瞑想の姿をしています。隣には高さ約80mの白い大仏塔があります。",
+  "highlights": "大仏塔の5階には緑色のガラスの仏塔があり、天井の絵とあわせて幻想的な眺めです。",
+  "official_url": "",
+  "source_ids": [
+   "SRC-TH-10-12",
+   "SRC-TH-10-13",
+   "SRC-TH-10-14"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "MRTバーンパイ駅の1番出口から歩いて約10〜15分です。タクシーやバイクタクシーも使えます。",
+  "duration": "1〜1時間半",
+  "tips": "肩とひざが隠れる服装で。仏像のある建物では靴を脱ぎます。"
+ },
+ {
+  "id": "TH-10-SP-08",
+  "province_id": "TH-10",
+  "name_ja": "ワット・トライミット（黄金仏）",
+  "name_official": "Wat Traimit Witthayaram / วัดไตรมิตรวิทยาราม",
+  "type": "寺院・文化",
+  "area": "サムパンタウォン区（ヤワラートの東の入口）",
+  "facts": "重さ約5.5トン、高さ約3mの黄金仏が祀られている寺院です。",
+  "highlights": "黄金仏は長い間しっくいで覆われていました。1955年に運ぶ途中で落ち、しっくいが割れて、中が金だと分かったと伝えられています。ヤワラート（中華街）の街歩きと合わせて回れます。",
+  "official_url": "",
+  "source_ids": [
+   "SRC-TH-10-15",
+   "SRC-TH-10-16",
+   "SRC-TH-10-17"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "MRTフアランポーン駅の1番出口から歩いて約5分です。",
+  "tips": "肩とひざが隠れる服装で。仏像のある建物では靴を脱ぎます。仏像とは別の階の展示は、月曜が休みです。"
+ },
+ {
+  "id": "TH-10-SP-09",
+  "province_id": "TH-10",
+  "name_ja": "ヤワラート（バンコクの中華街）",
+  "name_official": "Yaowarat (Chinatown) / เยาวราช",
+  "type": "市場・街歩き",
+  "area": "サムパンタウォン区",
+  "facts": "長さ約1.5kmのヤワラート通りを中心に広がる、バンコクの中華街です。金を売る店が多く、夜は屋台の街になります。",
+  "highlights": "クイジャップ（巻いた米麺のスープ）、魚のつみれ麺、カニチャーハン、パートンコー（揚げパン）などの屋台が並びます。旧正月には通りが歩行者天国になり、祭りでにぎわいます。",
+  "official_url": "https://www.tourismthailand.org/Attraction/china-town",
+  "source_ids": [
+   "SRC-TH-10-07",
+   "SRC-TH-10-08",
+   "SRC-TH-10-18",
+   "SRC-TH-10-19",
+   "SRC-TH-10-20"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "MRTワット・マンコン駅が最寄りです。フアランポーン駅からも行けます。",
+  "tips": "屋台を楽しむなら夜がおすすめです。店によって休みの曜日が違います。"
+ },
+ {
+  "id": "TH-10-SP-10",
+  "province_id": "TH-10",
+  "name_ja": "カオサン通り",
+  "name_official": "Khao San Road / ถนนข้าวสาร",
+  "type": "街歩き・飲食・ショッピング",
+  "area": "プラナコーン区バーンラムプー",
+  "facts": "長さ約400mの通りで、1980年代から世界の個人旅行者が集まる場所として知られています。「カオサン」は精米した米という意味で、昔は米の市場でした。",
+  "highlights": "バーや屋台、宿が並びます。昼は静かで、夕方から深夜にかけて音楽と人でにぎわいます。王宮からは歩いて15〜20分です。",
+  "official_url": "https://www.am2026thailand.go.th/explore-bangkok/khao-san-road",
+  "source_ids": [
+   "SRC-TH-10-21",
+   "SRC-TH-10-22"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "チャオプラヤー川の船のプラアーティット桟橋から歩いて約5分です。直結の駅はなく、MRTを使う場合は駅からタクシーが便利です。",
+  "tips": "にぎわうのは夕方5時ごろから深夜です。"
+ },
+ {
+  "id": "TH-10-SP-11",
+  "province_id": "TH-10",
+  "name_ja": "アイコンサイアム",
+  "name_official": "ICONSIAM / ไอคอนสยาม",
+  "type": "市場・ショッピング",
+  "area": "クローンサーン区（チャオプラヤー川の西岸）",
+  "facts": "2018年11月に開業した、チャオプラヤー川沿いの大型ショッピングモールです。",
+  "highlights": "1階の「スックサイアム」は屋内の水上マーケット風の売り場で、タイの4つの地方の料理や工芸品がそろいます。川沿いの眺めも楽しめます。",
+  "official_url": "https://www.iconsiam.com/en/getting-here",
+  "source_ids": [
+   "SRC-TH-10-23",
+   "SRC-TH-10-24"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "BTSゴールドラインのチャルンナコン駅からすぐです。シーロム線のクルントンブリー駅で乗り換えます。サートーン桟橋などから船でも行けます。",
+  "duration": "半日（食事を含む）",
+  "tips": "船の運賃や時刻は変わることがあるので、乗り場で確認しましょう。"
+ },
+ {
+  "id": "TH-10-SP-12",
+  "province_id": "TH-10",
+  "name_ja": "ジム・トンプソンの家",
+  "name_official": "Jim Thompson House Museum / พิพิธภัณฑ์บ้านจิม ทอมป์สัน",
+  "type": "博物館",
+  "area": "パトゥムワン区（ソイ・カセムサン2）",
+  "facts": "「タイシルクの王」と呼ばれたアメリカ人、ジム・トンプソンが暮らした家です。タイの伝統的なチーク材の家6棟を組み合わせて、1959年に完成しました。",
+  "highlights": "アジアの美術品のコレクションとともに、緑に囲まれたタイ式の家を見学できます。トンプソンは1967年にマレーシアで行方が分からなくなりました。",
+  "official_url": "https://jimthompsonhouse.org/visitor-information/",
+  "source_ids": [
+   "SRC-TH-10-25",
+   "SRC-TH-10-26"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "BTSナショナル・スタジアム駅の1番出口から歩いて約3分です。",
+  "duration": "約1時間",
+  "tips": "家の中はガイドツアーで見学します（日本語のツアーもあります）。入る前に靴を脱ぎます。家の中はフラッシュや自撮り、動画の撮影ができません。"
  }
 ]

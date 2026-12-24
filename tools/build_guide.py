@@ -179,6 +179,8 @@ def build_data(xlsx, site):
             "official_url": r["公式URL"], "source_ids": split_ids(r["情報源ID"]),
             "fee_status": r["料金・営業時間確認日"], "status": r["公開状況"],
             "photo_ids": [p["id"] for p in ph],
+            # 任意の項目（書いてある時だけデータとページに出す）
+            **{k: r[c] for k, c in (("access", "行き方"), ("duration", "所要時間の目安"), ("tips", "服装・注意点")) if r.get(c)},
         })
 
     # --- 県 ---
@@ -1441,6 +1443,8 @@ def build_pages(data, site, footer_html):
             others = "".join(f'<a class="g-mini" href="/{GUIDE_ROOT}/{p["slug"]}/{o["id"].lower()}/"><div class="g-ph g-ph-32">{img_tag(main_photo(o), "g-img", o["name_ja"])}</div><span>{E(o["name_ja"])}</span></a>'
                              for o in spots if o["id"] != x["id"])
             fee = '<p class="g-note">料金・営業時間・開催日は変わることがあります。訪問前に公式情報で最新の内容をご確認ください。</p>'
+            more = "".join(f'\n<div class="g-info"><h3>{h}</h3><p>{nl(x[k])}</p></div>'
+                           for k, h in (("access", "行き方"), ("duration", "所要時間の目安"), ("tips", "服装・注意点")) if x.get(k))
             olabel = "公式観光情報（TAT）を見る" if "tourismthailand.org" in x["official_url"] else "公式情報を見る"
             official = f'<a class="g-btn" href="{E(x["official_url"])}" target="_blank" rel="noopener">{olabel} ↗</a>' if x["official_url"].startswith("http") else ""
             body = f'''<div class="g-wrap g-spot">
@@ -1451,7 +1455,7 @@ def build_pages(data, site, footer_html):
 <section class="g-sec"><div class="g-infos">
 <div class="g-info"><h3>概要</h3><p>{nl(x["facts"])}</p></div>
 <div class="g-info"><h3>見どころ</h3><p>{nl(x["highlights"])}</p></div>
-<div class="g-info"><h3>所在地</h3><p>{E(x["area"])}</p></div>
+<div class="g-info"><h3>所在地</h3><p>{E(x["area"])}</p></div>{more}
 </div>{fee}{official}</section>
 <section class="g-sec"><h2 class="g-h2">{E(p["name_ja"])}のほかのスポット</h2><div class="g-minis">{others}</div>
 <p class="g-back"><a href="/{GUIDE_ROOT}/{p["slug"]}/">← {E(p["name_ja"])}の観光ガイドへ</a></p></section>
