@@ -1088,7 +1088,18 @@ def prov_events_html(p, events):
 # トップは手書きのページなので、印の間だけを毎回作り直す（印が無ければ #apps の前に入れる）
 TOP_START = "<!-- TAKATOBI-EVENTS:START（tools/build_guide.py が自動で作る部分。ここは手で直さない） -->"
 TOP_END = "<!-- TAKATOBI-EVENTS:END -->"
-TOP_MAX = 12   # トップに埋め込む候補の数（終わったものはJSで隠すので多めに）
+TOP_MAX = 24   # トップに埋め込む候補の数（終わったものはJSで隠すので多めに。年末のように短い催しが重なっても足りるよう24件）
+
+def top_when(e):
+    """トップのカード用の短い日付（12/29（火）〜31（木））。横に2〜3つ並べても折り返しにくいように年を省く"""
+    if e["certainty"] == "例年" and e["date_label"]:
+        return E(e["date_label"])
+    a, b = datetime.date.fromisoformat(e["start"]), datetime.date.fromisoformat(e["end"])
+    w = f"{a.month}/{a.day}（{WD[a.weekday()]}）"
+    if a != b:
+        w += "〜" + (f"{b.month}/" if (a.year, a.month) != (b.year, b.month) else "") + f"{b.day}（{WD[b.weekday()]}）"
+    note = {"見込み": "日程は見込み", "要確認": "日程は要確認"}.get(e["certainty"], e["date_label"])
+    return w + (f'<small>{E(note)}</small>' if note else "")
 
 def top_events_block(events, PV, guide="", P=None):
     today = datetime.date.today().isoformat()
@@ -1100,31 +1111,32 @@ def top_events_block(events, PV, guide="", P=None):
         thumb = (f'<span class="te-ph"><img src="{E(ph["src"])}" alt="" loading="lazy" decoding="async" width="160" height="120"></span>'
                  if ph else "")
         cards.append(f'<a class="te-card{" has-ph" if ph else ""}" href="/{GUIDE_ROOT}/events/#{e["id"].lower()}" data-start="{e["start"]}" data-end="{e["end"]}" data-est="{1 if e["certainty"] == "例年" else 0}" hidden>'
-                     f'{thumb}<span class="te-tx"><span class="ev-badge" hidden></span><span class="te-when">{ev_when(e)}</span>'
+                     f'{thumb}<span class="te-tx"><span class="ev-badge" hidden></span><span class="te-when">{top_when(e)}</span>'
                      f'<b class="te-name">{E(e["name_ja"])}</b><span class="te-place">{E(place)}</span></span></a>')
     css = """<style>
 .te{max-width:820px;margin:0 auto;padding:56px 24px 8px;box-sizing:border-box}
 .te-lbl{margin:0 0 12px;font-size:13px;letter-spacing:.4em;color:#D9B26A}
 .te-h{margin:0 0 20px;font-family:'Shippori Mincho',serif;font-weight:800;font-size:36px;line-height:1.4}
-.te-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.te-card{display:flex;flex-direction:column;gap:4px;padding:16px 18px;background:#151D33;border:1px solid rgba(217,178,106,.35);border-radius:14px;text-decoration:none;color:#F5EBDD;transition:transform .2s}
+.te-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.te-card{display:flex;flex-direction:column;overflow:hidden;background:#151D33;border:1px solid rgba(217,178,106,.35);border-radius:14px;text-decoration:none;color:#F5EBDD;transition:transform .2s}
 .te-card[hidden],.te [hidden]{display:none}
-.te-tx{display:flex;flex-direction:column;gap:4px;min-width:0}
-.te-card.has-ph{flex-direction:row;align-items:flex-start;gap:14px}
-.te-ph{flex:0 0 96px;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#0E1424}
+.te-tx{display:flex;flex-direction:column;gap:4px;min-width:0;padding:14px 16px 16px}
+/* 写真はカードの背景に敷く（写真の有無で高さが変わると、横に並べた時に大きな空きができるため） */
+.te-card.has-ph{position:relative}.te-card.has-ph .te-tx{position:relative;text-shadow:0 1px 4px rgba(0,0,0,.9)}
+.te-ph{position:absolute;inset:0;overflow:hidden;background:#0E1424}
+.te-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(14,20,36,.66),rgba(14,20,36,.8))}
+.te-card.has-ph .ev-badge{text-shadow:none}.te-card.has-ph .te-when small,.te-card.has-ph .te-place{color:#F5EBDD}
 .te-ph img{display:block;width:100%;height:100%;object-fit:cover}
-.te-card.is-next .te-ph{flex-basis:200px}
 .te-card:hover{transform:translateY(-3px);color:#F5EBDD;border-color:#D9B26A}
-.te-card.is-next{grid-column:1/-1;border-color:#D9B26A;background:linear-gradient(135deg,#1E2744,#151D33);padding:20px 22px}
-.te-card.is-next .te-name{font-size:24px}
-.te-when{font-size:13px;color:#D9B26A}.te-when small{margin-left:6px;color:#CFC6B8}
+.te-card.is-next{border-color:#D9B26A;background:linear-gradient(135deg,#1E2744,#151D33)}
+.te-when{font-size:13px;color:#D9B26A}.te-when small{display:block;color:#CFC6B8}
 .te-name{font-family:'Shippori Mincho',serif;font-weight:800;font-size:18px;line-height:1.45}
 .te-place{font-size:12px;color:#CFC6B8}
 .te .ev-badge{align-self:flex-start;font-size:11px;font-weight:700;padding:2px 10px;border-radius:999px;background:rgba(217,178,106,.18);color:#D9B26A}
 .te .ev-badge.is-now{background:#D9B26A;color:#0E1424}.te .ev-badge.is-soon{background:#C0563F;color:#fff}.te .ev-badge.is-est{background:transparent;border:1px dashed rgba(217,178,106,.5)}
 .te-more{display:inline-block;margin-top:18px;padding:10px 22px;border:1px solid #D9B26A;border-radius:999px;color:#D9B26A;text-decoration:none;font-size:14px}
 .te-more:hover{background:#D9B26A;color:#0E1424}
-@media (max-width:640px){.te-ph{flex-basis:84px}.te-card.is-next .te-ph{flex-basis:120px}.te{padding:40px 20px 0}.te-h{font-size:27px}.te-list{grid-template-columns:1fr;gap:8px}.te-card{padding:14px 16px}.te-card.is-next .te-name{font-size:21px}}
+@media (max-width:640px){.te{padding:40px 20px 0}.te-h{font-size:27px}.te-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.te-tx{padding:12px 12px 14px}.te-name{font-size:15px}.te-card.is-next{grid-column:1/-1}.te-card.is-next .te-tx{padding:16px}.te-card.is-next .te-name{font-size:21px}.te-card.is-pc{display:none}}
 .tg-lead{margin:0 0 20px;font-size:15px;line-height:1.9;color:#EDE3D3;line-break:strict}
 @supports (word-break:auto-phrase){.tg-lead{word-break:auto-phrase}}
 .tg-nw{display:inline-block}
@@ -1145,9 +1157,9 @@ def top_events_block(events, PV, guide="", P=None):
   var now=cs.filter(function(c){return c.getAttribute('data-start')<=today&&c.getAttribute('data-est')!=='1';});
   now.sort(function(a,b){return a.getAttribute('data-end')<b.getAttribute('data-end')?-1:1;});   // 終わりが近い順
   var pick=[];if(next)pick.push(next);
-  now.concat(up).forEach(function(c){if(pick.length<5&&pick.indexOf(c)<0)pick.push(c);});
+  now.concat(up).forEach(function(c){if(pick.length<6&&pick.indexOf(c)<0)pick.push(c);});
   var box=document.querySelector('.te-list');
-  pick.forEach(function(c,i){c.hidden=false;if(i===0&&c===next)c.classList.add('is-next');window.tkEvBadge(c);box.appendChild(c);});
+  pick.forEach(function(c,i){c.hidden=false;if(i===0&&c===next)c.classList.add('is-next');if(i===5)c.classList.add('is-pc');window.tkEvBadge(c);box.appendChild(c);});
   if(!pick.length)document.getElementById('events').hidden=true;
 })();
 </script>"""
