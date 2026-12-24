@@ -100,6 +100,81 @@
   "photo_id": ""
  },
  {
+  "id": "EV-2026-010",
+  "name_ja": "セントラルワールドの年越しカウントダウン",
+  "name_official": "centralwOrld Bangkok Countdown 2027",
+  "province_ids": [
+   "TH-10"
+  ],
+  "place": "バンコク",
+  "venue": "セントラルワールド前の広場",
+  "start": "2026-12-21",
+  "end": "2026-12-31",
+  "date_label": "カウントダウンは31日",
+  "certainty": "確定",
+  "type": "年越し",
+  "summary": "12/21から無料コンサートが続き、12/31の夜にカウントダウンと花火があります。31日の入場には「CENTRAL X」アプリでの登録が必要と報じられています。",
+  "tips": "",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-61",
+   "SRC-EV-62",
+   "SRC-EV-63"
+  ],
+  "checked": "2026-12-24",
+  "photo_id": ""
+ },
+ {
+  "id": "EV-2026-015",
+  "name_ja": "プーケット・クリスマス・カウントダウン",
+  "name_official": "Phuket Christmas Countdown 2027",
+  "province_ids": [
+   "TH-83"
+  ],
+  "place": "プーケット",
+  "venue": "リズム・パーク（タラーン郡チューンタレー）",
+  "start": "2026-12-24",
+  "end": "2026-12-31",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "年越し",
+  "summary": "プーケット県行政機構がEDCタイランドと開くイベントです。無料で乗れる観覧車やパレードがあり、31日の夜にカウントダウンと花火が予定されています。",
+  "tips": "",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-68",
+   "SRC-EV-69"
+  ],
+  "checked": "2026-12-24",
+  "photo_id": ""
+ },
+ {
+  "id": "EV-2026-017",
+  "name_ja": "コラート・カウントダウン",
+  "name_official": "Korat Countdown 2027",
+  "province_ids": [
+   "TH-30"
+  ],
+  "place": "コラート（ナコーンラーチャシーマー）",
+  "venue": "ナコーンラーチャシーマー県庁前の広場と周辺の通り",
+  "start": "2026-12-24",
+  "end": "2027-01-04",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "年越し",
+  "summary": "ナコーンラーチャシーマー県が開く、12日間の年末年始のイベントです。入場無料です。",
+  "tips": "",
+  "spot_ids": [],
+  "official_url": "https://korat.cdd.go.th/th/content/page/index/id/450189",
+  "source_ids": [
+   "SRC-EV-72"
+  ],
+  "checked": "2026-12-24",
+  "photo_id": ""
+ },
+ {
   "id": "EV-2026-006",
   "name_ja": "チェンライのASEAN花の博覧会",
   "name_official": "มหกรรมไม้ดอกอาเซียนเชียงราย 2026 / Chiang Rai Flower and Art Festival 2026",
@@ -125,6 +200,57 @@
   "photo_id": ""
  },
  {
+  "id": "EV-2026-009",
+  "name_ja": "アイコンサイアムの年越しカウントダウン",
+  "name_official": "Amazing Thailand Countdown 2027",
+  "province_ids": [
+   "TH-10"
+  ],
+  "place": "バンコク",
+  "venue": "アイコンサイアム（チャオプラヤー川沿いのリバーパーク）",
+  "start": "2026-12-27",
+  "end": "2026-12-31",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "年越し",
+  "summary": "チャオプラヤー川沿いで開かれるカウントダウンイベントです。大晦日には川の上の花火が予定されています。リバーパークの会場に入るには、会場で配られる無料の入場券などが必要です（12/31は受け取り時間が決まっています）。",
+  "tips": "",
+  "spot_ids": [],
+  "official_url": "https://iconsiam.com/th/promotions/amazing-thailand-countdown-2027-how-to-get-ticket",
+  "source_ids": [
+   "SRC-EV-60",
+   "SRC-EV-61"
+  ],
+  "checked": "2026-12-24",
+  "photo_id": ""
+ },
+ {
+  "id": "EV-2026-014",
+  "name_ja": "チェンマイの年越し（ワンニマン）",
+  "name_official": "One Nimman Glow Countdown 2027",
+  "province_ids": [
+   "TH-50"
+  ],
+  "place": "チェンマイ",
+  "venue": "ワンニマン（ニマンヘミン地区）",
+  "start": "2026-12-27",
+  "end": "2026-12-31",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "年越し",
+  "summary": "ニマンヘミン地区の商業施設ワンニマンで、15時から音楽ライブなどが開かれます。31日の夜には約1,400発の花火が予定されています。12/31はセントラル・チェンマイでも無料コンサートと花火があると報じられています。",
+  "tips": "",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-67",
+   "SRC-EV-64",
+   "SRC-EV-62"
+  ],
+  "checked": "2026-12-24",
+  "photo_id": ""
+ },
+ {
   "id": "EV-2026-007",
   "name_ja": "バンコク都の年越しの祭り（タイの服で来場を呼びかけ）",
   "name_official": "เทศกาลส่งท้ายปีเก่าต้อนรับปีใหม่กรุงเทพมหานคร 2570",
@@ -147,6 +273,57 @@
    "SRC-EV-51"
   ],
   "checked": "2026-12-17",
+  "photo_id": ""
+ },
+ {
+  "id": "EV-2026-013",
+  "name_ja": "パタヤ・カウントダウン・フェスティバル",
+  "name_official": "Pattaya Countdown Festival 2027",
+  "province_ids": [
+   "TH-20"
+  ],
+  "place": "パタヤ",
+  "venue": "パタヤ・ビーチロード（12/31はラーン島にも別ステージ）",
+  "start": "2026-12-29",
+  "end": "2026-12-31",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "年越し",
+  "summary": "パタヤ市とチョンブリー県行政機構が開く、3日間の無料コンサートです。毎日17時から、ビーチ沿いのステージで開かれます。",
+  "tips": "",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-65",
+   "SRC-EV-66"
+  ],
+  "checked": "2026-12-24",
+  "photo_id": ""
+ },
+ {
+  "id": "EV-2026-016",
+  "name_ja": "パヤオの年越しフェス（パヤオ・オリジンズ）",
+  "name_official": "Phayao Origins: The First Light of 2027",
+  "province_ids": [
+   "TH-56"
+  ],
+  "place": "パヤオ",
+  "venue": "ポークンガムムアン広場（パヤオ湖のほとり）",
+  "start": "2026-12-29",
+  "end": "2026-12-31",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "年越し",
+  "summary": "北部パヤオの湖のほとりで、3日間開かれる年越しイベントです。入場無料と報じられています。",
+  "tips": "",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-64",
+   "SRC-EV-70",
+   "SRC-EV-71"
+  ],
+  "checked": "2026-12-24",
   "photo_id": ""
  },
  {
@@ -179,6 +356,31 @@
   "photo_id": ""
  },
  {
+  "id": "EV-2026-018",
+  "name_ja": "ハートヤイ・カウントダウン",
+  "name_official": "Hatyai Countdown: The Magical 2027",
+  "province_ids": [
+   "TH-90"
+  ],
+  "place": "ハートヤイ（ソンクラー）",
+  "venue": "タムマヌーンウィティ通りとハートヤイ市の公園",
+  "start": "2026-12-30",
+  "end": "2027-01-01",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "年越し",
+  "summary": "ハートヤイ市が開く、南部の年越しイベントです。無料コンサートと花火が予定されています。",
+  "tips": "",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-73",
+   "SRC-EV-74"
+  ],
+  "checked": "2026-12-24",
+  "photo_id": ""
+ },
+ {
   "id": "EV-2026-008",
   "name_ja": "年越し（大晦日のカウントダウン）",
   "name_official": "Countdown / เคานต์ดาวน์",
@@ -190,7 +392,7 @@
   "date_label": "",
   "certainty": "確定",
   "type": "祝日・年越し",
-  "summary": "大晦日の夜、各地で花火やコンサートのカウントダウン。12/31と1/1は祝日。",
+  "summary": "大晦日の夜は、各地で花火やコンサートのカウントダウンがあります。12/31と1/1は祝日です。\n【バンコク】アイコンサイアム（12/27〜31）、バンコク都の祭り（12/29〜31・サンティチャイプラカン公園）、セントラルワールド、ワン・バンコク、アジアティーク（12/31）\n【パタヤ】ビーチロード（12/29〜31）\n【チェンマイ】ワンニマン（12/27〜31）、セントラル・チェンマイ（12/31）\n【プーケット】リズム・パーク（12/24〜31）\n【パヤオ】湖のほとり（12/29〜31）\n【コラート】県庁前（12/24〜1/4）\n【ハートヤイ】市の中心部（12/30〜1/1）\n会場ごとの詳しい内容は、それぞれのイベントのカードをご覧ください。",
   "tips": "",
   "spot_ids": [],
   "official_url": "",
@@ -201,6 +403,56 @@
    "SRC-EV-54"
   ],
   "checked": "2026-11-16",
+  "photo_id": ""
+ },
+ {
+  "id": "EV-2026-011",
+  "name_ja": "アジアティークの年越しカウントダウン",
+  "name_official": "ASIATIQUE The Riverfront Countdown",
+  "province_ids": [
+   "TH-10"
+  ],
+  "place": "バンコク",
+  "venue": "アジアティーク・ザ・リバーフロント",
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "年越し",
+  "summary": "チャオプラヤー川沿いの商業施設での年越しイベントです。12/31は16時から翌2時までで、入場無料、川沿いで花火があると報じられています。",
+  "tips": "",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-61",
+   "SRC-EV-63"
+  ],
+  "checked": "2026-12-24",
+  "photo_id": ""
+ },
+ {
+  "id": "EV-2026-012",
+  "name_ja": "ワン・バンコクの年越しカウントダウン",
+  "name_official": "One Bangkok Countdown Celebration 2027",
+  "province_ids": [
+   "TH-10"
+  ],
+  "place": "バンコク",
+  "venue": "ワン・バンコク・パーク",
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "年越し",
+  "summary": "大晦日のカウントダウンイベントです。一般エリアは無料、スタンディングエリアは会員のポイントが必要と報じられています。",
+  "tips": "",
+  "spot_ids": [],
+  "official_url": "",
+  "source_ids": [
+   "SRC-EV-61",
+   "SRC-EV-64"
+  ],
+  "checked": "2026-12-24",
   "photo_id": ""
  },
  {
