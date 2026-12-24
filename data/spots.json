@@ -2218,14 +2218,18 @@
   "official_url": "https://www.tourismthailand.org/Articles/nine-temples-in-ayutthaya-exotic-pilgrimage-in-the-historical-city",
   "source_ids": [
    "SRC-TH-14-01",
-   "SRC-TH-14-02"
+   "SRC-TH-14-02",
+   "SRC-TH-14-19",
+   "SRC-TH-14-16"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-OWN-AYA-001",
    "IMG-AYA-001"
-  ]
+  ],
+  "access": "アユタヤの中心部（島の中）にあります。市内からトゥクトゥクで数分、自転車でも回れます。",
+  "tips": "肌の露出が多い服は避け、肩やひざを覆う服装で。日没後にはライトアップされます。日陰が少ないので、帽子と飲み物を用意しましょう。"
  },
  {
   "id": "TH-14-SP-02",
@@ -2239,14 +2243,18 @@
   "official_url": "https://www.tourismthailand.org/Articles/discover-9-sacred-mahathat-temples-for-blessings",
   "source_ids": [
    "SRC-TH-14-04",
-   "SRC-TH-14-02"
+   "SRC-TH-14-02",
+   "SRC-TH-14-22",
+   "SRC-TH-14-16"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-OWN-AYA-005",
    "IMG-AYA-005"
-  ]
+  ],
+  "access": "アユタヤの中心部（島の中）にあり、ワット・プラシーサンペットから自転車やトゥクトゥクで回れます。",
+  "tips": "仏頭と写真を撮る時は、仏頭より頭が高くならないようにしゃがみます。肌の露出が多い服は避け、肩やひざを覆う服装で。"
  },
  {
   "id": "TH-14-SP-03",
@@ -2260,13 +2268,17 @@
   "official_url": "https://www.tourismthailand.org/Attraction/wat-chaiwatthanaram",
   "source_ids": [
    "SRC-TH-14-05",
-   "SRC-TH-14-02"
+   "SRC-TH-14-02",
+   "SRC-TH-14-18",
+   "SRC-TH-14-16"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-AYA-003"
-  ]
+  ],
+  "access": "島の外、川の西側にあります。市内からトゥクトゥクで約20分です。",
+  "tips": "肌の露出が多い服は避け、肩やひざを覆う服装で。夕方の景色が人気なので、日の入りの時間に合わせるのがおすすめです。"
  },
  {
   "id": "TH-14-SP-04",
@@ -2280,13 +2292,17 @@
   "official_url": "https://www.tourismthailand.org/Articles/spiritural-places-to-visit-for-blessing-in-2025",
   "source_ids": [
    "SRC-TH-14-06",
-   "SRC-TH-14-07"
+   "SRC-TH-14-07",
+   "SRC-TH-14-16",
+   "SRC-TH-14-21"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-AYA-006"
-  ]
+  ],
+  "access": "島の外の南東側にあります。トゥクトゥクを時間で頼んで、ワット・ヤイチャイモンコンと合わせて回ると便利です。",
+  "tips": "今もお参りの人が多い寺院です。肌の露出が多い服は避け、肩やひざを覆う服装で。"
  },
  {
   "id": "TH-15-SP-01",
@@ -6847,13 +6863,17 @@
   "highlights": "仏塔は、ナレースワン大王が象の上での一騎打ちに勝ったことを記念して建てたとされ、「チャイヤモンコン」と名付けられました。寺院では肩やひざを覆う服装で訪れましょう。",
   "official_url": "https://www.tourismthailand.org/Attraction/wat-yai-chaimongkhon",
   "source_ids": [
-   "SRC-TH-14-09"
+   "SRC-TH-14-09",
+   "SRC-TH-14-16",
+   "SRC-TH-14-21"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-AYA-007"
-  ]
+  ],
+  "access": "島の外の南東側にあります。トゥクトゥクを時間で頼んで回ると便利です。",
+  "tips": "肌の露出が多い服は避け、肩やひざを覆う服装で。"
  },
  {
   "id": "TH-14-SP-06",
@@ -6866,13 +6886,17 @@
   "highlights": "今ある建物の多くはラーマ5世の時代のものです。池や水路のある広い庭園に、さまざまな建築様式の建物が並びます。王室の施設なので、肩やひざを覆う服装で訪れましょう。",
   "official_url": "https://www.tourismthailand.org/Attraction/bang-pa-in-palace",
   "source_ids": [
-   "SRC-TH-14-10"
+   "SRC-TH-14-10",
+   "SRC-TH-14-20",
+   "SRC-TH-14-21"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-AYA-008"
-  ]
+  ],
+  "access": "アユタヤの中心から南へ約17km、バンコクからは車で約1時間15分〜1時間半です。",
+  "tips": "王室の施設なので、肩やひざを覆う服装で。チケットの販売は閉館より早く終わるので、午後早めまでに着くと安心です。"
  },
  {
   "id": "TH-14-SP-07",
@@ -6885,13 +6909,17 @@
   "highlights": "王の装いをした本尊の仏像と、小さなお堂にある黒い石の古い仏像が見どころです。寺院では肩やひざを覆う服装で訪れましょう。",
   "official_url": "https://www.tourismthailand.org/Attraction/wat-na-phramen",
   "source_ids": [
-   "SRC-TH-14-11"
+   "SRC-TH-14-11",
+   "SRC-TH-14-16",
+   "SRC-TH-14-21"
   ],
   "fee_status": "未確認（固定値は掲載しない）",
   "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
   "photo_ids": [
    "IMG-AYA-009"
-  ]
+  ],
+  "access": "島の北側、運河の対岸にあります。トゥクトゥクや自転車で行けます。",
+  "tips": "肌の露出が多い服は避け、肩やひざを覆う服装で。"
  },
  {
   "id": "TH-16-SP-04",
@@ -8258,5 +8286,103 @@
   "photo_ids": [],
   "access": "空港とプーケット・タウンを結ぶ国道402号線の近くです。ヒロインズ像から北へ約6kmです。",
   "tips": "お参りの場なので、肩やひざを覆う服装で。"
+ },
+ {
+  "id": "TH-14-SP-08",
+  "province_id": "TH-14",
+  "name_ja": "ワット・ラーチャブーラナ",
+  "name_official": "Wat Ratchaburana / วัดราชบูรณะ",
+  "type": "寺院・文化",
+  "area": "プラナコーンシーアユタヤ郡",
+  "facts": "1424年に8代目の王が、王位をめぐる争いで亡くなった2人の兄のために建てた寺院の遺跡です。",
+  "highlights": "トウモロコシのような形をした塔が目印です。1958年の修復の時に多くの宝物が見つかり、今はチャオサームプラヤー国立博物館に展示されています。",
+  "official_url": "https://www.thailandtravel.or.jp/wat-rajaburana/",
+  "source_ids": [
+   "SRC-TH-14-12",
+   "SRC-TH-14-16"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "アユタヤの中心部（島の中）にあり、自転車やトゥクトゥクで回れます。",
+  "tips": "肌の露出が多い服は避け、肩やひざを覆う服装で。"
+ },
+ {
+  "id": "TH-14-SP-09",
+  "province_id": "TH-14",
+  "name_ja": "ワット・プララーム",
+  "name_official": "Wat Phra Ram / วัดพระราม",
+  "type": "寺院・文化",
+  "area": "プラナコーンシーアユタヤ郡",
+  "facts": "1369年に建てられたとされる、アユタヤ王朝初期の寺院の遺跡です。初代ウートン王の葬儀が行われた場所と伝えられています。",
+  "highlights": "中央にクメール様式の塔堂が立ち、まわりに本堂と7つの礼拝堂の跡が残っています。そばの池は公園になっていて、市民の憩いの場です。",
+  "official_url": "https://www.thailandtravel.or.jp/wat-phra-ram/",
+  "source_ids": [
+   "SRC-TH-14-13",
+   "SRC-TH-14-16"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "アユタヤの中心部（島の中）にあり、市内からトゥクトゥクで数分です。",
+  "tips": "肌の露出が多い服は避け、肩やひざを覆う服装で。"
+ },
+ {
+  "id": "TH-14-SP-10",
+  "province_id": "TH-14",
+  "name_ja": "ワット・ローカヤスターラーム（寝釈迦仏）",
+  "name_official": "Wat Lokaya Sutharam / วัดโลกยสุธาราม",
+  "type": "寺院・文化",
+  "area": "プラナコーンシーアユタヤ郡（島の西側）",
+  "facts": "島の西側の草原に横たわる、高さ5m、全長28mの大きな寝釈迦仏です。今の姿は1956年に復元されたものです。",
+  "highlights": "まわりに建物がなく、青空の下で大きな仏像を間近に見られます。",
+  "official_url": "https://www.thailandtravel.or.jp/wat-lokaya-sutharam/",
+  "source_ids": [
+   "SRC-TH-14-14",
+   "SRC-TH-14-16"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "島の中の西側にあります。自転車やトゥクトゥクで回れます。",
+  "tips": "今もお参りの対象です。仏像に上ったり、もたれたりしないようにしましょう。"
+ },
+ {
+  "id": "TH-14-SP-11",
+  "province_id": "TH-14",
+  "name_ja": "日本人村（アユタヤ日本人町跡）",
+  "name_official": "Japanese Village / หมู่บ้านญี่ปุ่น",
+  "type": "史跡・博物館",
+  "area": "プラナコーンシーアユタヤ郡（島の南東）",
+  "facts": "16世紀ごろから日本人が暮らした町の跡です。御朱印船の貿易などでやって来た人たちが町を築きました。最盛期には2,000〜3,000人以上が暮らしたとされています。",
+  "highlights": "王に仕えて活躍した山田長政ゆかりの地です。記念の石碑や、タイと日本の交流の歴史を伝える記念館があります。",
+  "official_url": "https://www.thailandtravel.or.jp/japanese-settlement/",
+  "source_ids": [
+   "SRC-TH-14-15"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "アユタヤ駅から車やトゥクトゥクで約10分です。"
+ },
+ {
+  "id": "TH-14-SP-12",
+  "province_id": "TH-14",
+  "name_ja": "アヨタヤ水上マーケット",
+  "name_official": "Ayothaya Floating Market / ตลาดน้ำอโยธยา",
+  "type": "市場・水上マーケット",
+  "area": "プラナコーンシーアユタヤ郡（島の東）",
+  "facts": "昔の街並みを再現した水上マーケットで、2010年に開業しました。大きな池のまわりに、みやげ物や食べ物の店が並びます。",
+  "highlights": "船での遊覧や、アユタヤ時代を題材にしたショーも楽しめます。遺跡めぐりの途中の休憩や、おみやげ探しに向いています。",
+  "official_url": "https://www.thailandtravel.or.jp/first-trip-ayutthaya/",
+  "source_ids": [
+   "SRC-TH-14-16",
+   "SRC-TH-14-17"
+  ],
+  "fee_status": "未確認（固定値は掲載しない）",
+  "status": "公開用原稿整備済み（料金・営業時間は訪問前確認）",
+  "photo_ids": [],
+  "access": "遺跡公園から車で約5〜10分です。トゥクトゥクや配車アプリが便利です。",
+  "tips": "観光客向けに造られた施設です。入場料に含まれる内容は、入口で確認しましょう。"
  }
 ]
