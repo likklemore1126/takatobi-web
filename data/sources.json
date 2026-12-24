@@ -4086,5 +4086,89 @@
   "title": "ワット・パークナム",
   "url": "https://www.thailandtravel.or.jp/wat-paknam/",
   "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-50-02",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "ワット・プラシン",
+  "url": "https://www.thailandtravel.or.jp/wat-phra-singh/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-50-03",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "ワット・スアン・ドーク",
+  "url": "https://www.thailandtravel.or.jp/wat-suan-dok/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-50-04",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "ワット・ウモーン",
+  "url": "https://www.thailandtravel.or.jp/wat-umong/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-50-05",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "ワット・シースパン",
+  "url": "https://www.thailandtravel.or.jp/wat-sri-suphan/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-50-06",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "ワローロット市場",
+  "url": "https://www.thailandtravel.or.jp/warorot-market/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-50-07",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "ボーサーン・アンブレラ・ビレッジ",
+  "url": "https://www.thailandtravel.or.jp/bo-sang-umbrella-village/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-50-08",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "5分でわかる、はじめてのチェンマイ旅行でやるべきこと",
+  "url": "https://www.thailandtravel.or.jp/first-chiangmai-trip/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-50-09",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "ワット・プラタート・ドイ・ステープ",
+  "url": "https://www.thailandtravel.or.jp/wat-phra-that-doi-suthep/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-50-10",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "ワット・チェディ・ルアン",
+  "url": "https://www.thailandtravel.or.jp/wat-chedi-luang/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-50-11",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "サンデー・マーケット",
+  "url": "https://www.thailandtravel.or.jp/sunday-market/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-50-12",
+  "publisher": "タイ国政府観光庁（日本語公式）",
+  "title": "ドイ・インタノン国立公園",
+  "url": "https://www.thailandtravel.or.jp/doi-inthanon-national-park/",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "SRC-TH-50-13",
+  "publisher": "チェンマイ43",
+  "title": "メーカンポン村観光ガイド",
+  "url": "https://chiangmai43.com/mae-kam-pong/",
+  "checked": "2026-12-24"
  }
 ]
