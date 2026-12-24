@@ -1101,17 +1101,14 @@ def top_when(e):
     note = {"見込み": "日程は見込み", "要確認": "日程は要確認"}.get(e["certainty"], e["date_label"])
     return w + (f'<small>{E(note)}</small>' if note else "")
 
-def top_events_block(events, PV, guide="", P=None):
+def top_events_block(events, PV, guide=""):
     today = datetime.date.today().isoformat()
     cand = [e for e in events if e["end"] >= today][:TOP_MAX]
     cards = []
     for e in cand:
         place = e["place"] or "・".join(PV[x]["name_ja"] for x in e["province_ids"]) or "全国"
-        ph = (P or {}).get(e.get("photo_id"))
-        thumb = (f'<span class="te-ph"><img src="{E(ph["src"])}" alt="" loading="lazy" decoding="async" width="160" height="120"></span>'
-                 if ph else "")
-        cards.append(f'<a class="te-card{" has-ph" if ph else ""}" href="/{GUIDE_ROOT}/events/#{e["id"].lower()}" data-start="{e["start"]}" data-end="{e["end"]}" data-est="{1 if e["certainty"] == "例年" else 0}" hidden>'
-                     f'{thumb}<span class="te-tx"><span class="ev-badge" hidden></span><span class="te-when">{top_when(e)}</span>'
+        cards.append(f'<a class="te-card" href="/{GUIDE_ROOT}/events/#{e["id"].lower()}" data-start="{e["start"]}" data-end="{e["end"]}" data-est="{1 if e["certainty"] == "例年" else 0}" hidden>'
+                     f'<span class="te-tx"><span class="ev-badge" hidden></span><span class="te-when">{top_when(e)}</span>'
                      f'<b class="te-name">{E(e["name_ja"])}</b><span class="te-place">{E(place)}</span></span></a>')
     css = """<style>
 .te{max-width:820px;margin:0 auto;padding:56px 24px 8px;box-sizing:border-box}
@@ -1121,12 +1118,6 @@ def top_events_block(events, PV, guide="", P=None):
 .te-card{display:flex;flex-direction:column;overflow:hidden;background:#151D33;border:1px solid rgba(217,178,106,.35);border-radius:14px;text-decoration:none;color:#F5EBDD;transition:transform .2s}
 .te-card[hidden],.te [hidden]{display:none}
 .te-tx{display:flex;flex-direction:column;gap:4px;min-width:0;padding:14px 16px 16px}
-/* 写真はカードの背景に敷く（写真の有無で高さが変わると、横に並べた時に大きな空きができるため） */
-.te-card.has-ph{position:relative}.te-card.has-ph .te-tx{position:relative;text-shadow:0 1px 4px rgba(0,0,0,.9)}
-.te-ph{position:absolute;inset:0;overflow:hidden;background:#0E1424}
-.te-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(14,20,36,.66),rgba(14,20,36,.8))}
-.te-card.has-ph .ev-badge{text-shadow:none}.te-card.has-ph .te-when small,.te-card.has-ph .te-place{color:#F5EBDD}
-.te-ph img{display:block;width:100%;height:100%;object-fit:cover}
 .te-card:hover{transform:translateY(-3px);color:#F5EBDD;border-color:#D9B26A}
 .te-card.is-next{border-color:#D9B26A;background:linear-gradient(135deg,#1E2744,#151D33)}
 .te-when{font-size:13px;color:#D9B26A}.te-when small{display:block;color:#CFC6B8}
@@ -1190,7 +1181,7 @@ def update_top_page(site, data):
     path = os.path.join(site, "index.html")
     src = open(path, encoding="utf-8").read()
     PV = {p["id"]: p for p in data["provinces"]}
-    block = top_events_block(data["events"], PV, top_guide_block(data), {p["id"]: p for p in data["photos"]})
+    block = top_events_block(data["events"], PV, top_guide_block(data))
     if TOP_START in src and TOP_END in src:
         a = src.index(TOP_START); b = src.index(TOP_END) + len(TOP_END)
         new = src[:a] + block + src[b:]
