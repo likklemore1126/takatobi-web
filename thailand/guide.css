@@ -392,3 +392,7 @@ a.g-pbtn:hover{border-color:#D9B26A;color:#D9B26A}
 .g-pr-t b{display:block;font-size:14px;line-height:1.5}
 .g-pr-t small{display:block;font-size:12px;line-height:1.6;color:#CFC6B8}
 @media (max-width:760px){.g-pr-l{grid-template-columns:1fr;gap:8px}}
+/* スポットページの「実際に行ってみて」（Tak@の体験） */
+.g-visit p:not([class]){margin:0 0 14px;font-size:15px;line-height:2;color:#EDE3D3}
+.g-visit-w{margin:-8px 0 16px}
+.g-visit-b{margin:10px 0 0;line-height:1.8}

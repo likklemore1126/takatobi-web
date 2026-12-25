@@ -181,7 +181,9 @@ def build_data(xlsx, site):
             "fee_status": r["料金・営業時間確認日"], "status": r["公開状況"],
             "photo_ids": [p["id"] for p in ph],
             # 任意の項目（書いてある時だけデータとページに出す）
-            **{k: r[c] for k, c in (("access", "行き方"), ("duration", "所要時間の目安"), ("tips", "服装・注意点")) if r.get(c)},
+            **{k: r[c] for k, c in (("access", "行き方"), ("duration", "所要時間の目安"), ("tips", "服装・注意点"), ("details", "くわしい見どころ"),
+                                      ("visit", "訪問体験（Tak@）"), ("visit_when", "訪問体験の時期"),
+                                      ("blog_title", "ブログ記事名"), ("blog_url", "ブログ記事URL")) if r.get(c)},
         })
 
     # --- 県 ---
@@ -314,6 +316,26 @@ def spot_seo(x, p):
     tail = f'{"・".join(also)}も紹介。' if also else ""
     head = f'タイ・{short_pref(p)}の{x["name_ja"]}。'
     return title, head + clip_sentences(x["facts"] + x["highlights"], 115 - len(head) - len(tail)) + tail
+
+def spot_details_html(x):
+    """くわしい見どころ：Excelの1行に「見出し｜説明」"""
+    rows = [r.split("｜", 1) for r in (x.get("details") or "").split("\n") if "｜" in r]
+    if not rows:
+        return ""
+    li = "".join(f'<div class="g-info"><h3>{E(h.strip())}</h3><p>{E(t.strip())}</p></div>' for h, t in rows)
+    return f'\n<section class="g-sec"><h2 class="g-h2">{E(x["name_ja"])}をもっと楽しむ</h2><div class="g-infos">{li}</div></section>'
+
+def spot_visit_html(x):
+    """TAKAが実際に行った時の体験と、ブログ記事へのリンク"""
+    if not x.get("visit"):
+        return ""
+    ps = "".join(f"<p>{E(t.strip())}</p>" for t in x["visit"].split("\n") if t.strip())
+    link = (f'<a class="g-btn" href="{E(x["blog_url"])}" target="_blank" rel="noopener">写真と体験をブログで読む ↗</a>'
+            f'<p class="g-muted g-small g-visit-b">旅ブログ「勝手に観光大使w」：{E(x.get("blog_title"))}</p>') if x.get("blog_url") else ""
+    when = f'　/　{E(x["visit_when"])}' if x.get("visit_when") else ""
+    return (f'\n<section class="g-sec g-visit"><h2 class="g-h2">実際に行ってみて</h2>'
+            f'<p class="g-muted g-small g-visit-w">書いた人：Tak@（TakaTobi）{when}</p>{ps}'
+            f'<p class="g-note">訪れた当時の体験です。お店や営業時間は変わっていることがあります。</p>{link}</section>')
 
 def spot_ld(x, p, url, image):
     d = {"@context": "https://schema.org", "@type": "TouristAttraction", "name": x["name_ja"],
@@ -1537,7 +1559,7 @@ def build_pages(data, site, footer_html):
 <div class="g-info"><h3>概要</h3><p>{nl(x["facts"])}</p></div>
 <div class="g-info"><h3>見どころ</h3><p>{nl(x["highlights"])}</p></div>
 <div class="g-info"><h3>所在地</h3><p>{E(x["area"])}</p></div>{more}
-</div>{fee}{official}</section>
+</div>{fee}{official}</section>{spot_details_html(x)}{spot_visit_html(x)}
 <section class="g-sec"><h2 class="g-h2">{E(p["name_ja"])}のほかのスポット</h2><div class="g-minis">{others}</div>
 <p class="g-back"><a href="/{GUIDE_ROOT}/{p["slug"]}/">← {E(p["name_ja"])}の観光ガイドへ</a></p></section>
 <section class="g-sec g-srcs"><h2 class="g-h3">情報源</h2><ul class="g-list g-small">{src_list(x["source_ids"], S)}</ul></section>
