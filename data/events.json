@@ -251,6 +251,32 @@
   "photo_id": ""
  },
  {
+  "id": "EV-2026-019",
+  "name_ja": "アユタヤの年越しカウントダウン",
+  "name_official": "Amazing Thailand Countdown in AYOTHAYA 2027",
+  "province_ids": [
+   "TH-14"
+  ],
+  "place": "アユタヤ",
+  "venue": "ワット・プラシーサンペット（アユタヤ歴史公園）。ウートーン王の記念碑でもライトアップ",
+  "start": "2026-12-27",
+  "end": "2026-12-31",
+  "date_label": "",
+  "certainty": "確定",
+  "type": "年越し",
+  "summary": "タイ国政府観光庁（TAT）とアユタヤ県が開く年越しイベントです。ワット・プラシーサンペットのライトアップ、象をテーマにした展示、光と音で古都の歴史をたどる展示、屋台があります。12/31の夜はコンサートがあり、99人の僧侶が年越しの読経をします。\n入場料：12/27〜30はタイ人10バーツ・外国人80バーツ、12/31は無料（タイ国政府観光庁のタイ語の案内）。",
+  "tips": "",
+  "spot_ids": [],
+  "official_url": "https://www.tatnews.org/2026/12/tat-announces-amazing-thailand-countdown-in-ayothaya-2027-and-nationwide-new-year-celebrations/",
+  "source_ids": [
+   "SRC-EV-75",
+   "SRC-EV-76",
+   "SRC-EV-77"
+  ],
+  "checked": "2026-12-25",
+  "photo_id": ""
+ },
+ {
   "id": "EV-2026-007",
   "name_ja": "バンコク都の年越しの祭り（タイの服で来場を呼びかけ）",
   "name_official": "เทศกาลส่งท้ายปีเก่าต้อนรับปีใหม่กรุงเทพมหานคร 2570",
