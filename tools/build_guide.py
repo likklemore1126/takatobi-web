@@ -26,7 +26,7 @@ IMAGE_BASE = "/images/spots/"
 FALLBACK_IMAGE = "/images/spots/noimage.svg"
 GUIDE_ROOT = "thailand"          # 公開URL: https://takatobi.jp/thailand/
 SITE_URL = "https://takatobi.jp"  # 共有用の表示（OGP）・正式なURL・サイトマップに使う
-GA_ID = ""                        # GA4の測定ID（G-で始まる）。入れて作り直すと、トップを含む全ページにアクセス計測が入る。空の間は何も出ない
+GA_ID = "G-EVCQVTN3MD"          # GA4の測定ID（G-で始まる）。トップを含む全ページに入る。GA4の「TakaTobi」アカウントの「TakaTobi HP」。空にして作り直すと計測が止まる
 
 def _css_version():
     """guide.css の中身から短い版番号を作る。CSSを直すと番号が変わり、ブラウザが古いCSSを使い続けなくなる。"""
@@ -271,7 +271,7 @@ def ga_tag():
     if not GA_ID:
         return ""
     return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
-            f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA_ID}');</script>\n")
+            f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA_ID}',{{allow_google_signals:false,allow_ad_personalization_signals:false}});</script>\n")
 
 def ld_json(obj):
     """構造化データ（JSON-LD）。</script> で途切れないよう < を逃がす"""
@@ -382,13 +382,14 @@ def promo_html():
                  f'<span class="g-pr-t"><b>{E(n)}</b><small>{E(t)}</small></span></a>' for h, im, w, ht, n, t in PROMO)
     return f'<aside class="g-wrap g-pr" aria-label="TakaTobiのアプリと本"><p class="g-pr-h">タイ旅行に役立つ、TakaTobiのアプリと本</p><div class="g-pr-l">{li}</div></aside>'
 
-def page(title, desc, body, crumbs, footer_html, path="", image=None, ld=None):
-    """path：/thailand/ から先のURL（例 "phichit/"）。image：共有時に出す写真（/images/... のパス）"""
+def page(title, desc, body, crumbs, footer_html, path="", image=None, ld=None, root=f"{GUIDE_ROOT}/", extras=True):
+    """path：/thailand/ から先のURL（例 "phichit/"）。image：共有時に出す写真（/images/... のパス）。
+    root：/thailand/ の外に置くページの時だけ "" にする。extras：運営者の紹介とアプリの案内を出すか"""
     menu = "".join(f'<a href="{h}" class="menu-link">{t}</a>' for h, t in MENU)
     bc = " <span>›</span> ".join(f'<a href="{h}">{E(t)}</a>' if h else f'<span aria-current="page">{E(t)}</span>'
                                 for h, t in crumbs)
     robots = '<meta name="robots" content="noindex, nofollow">\n' if NOINDEX else ""
-    url = f"{SITE_URL}/{GUIDE_ROOT}/{path}"
+    url = f"{SITE_URL}/{root}{path}"
     og = (f'<link rel="canonical" href="{E(url)}">\n'
           f'<meta property="og:type" content="website">\n<meta property="og:site_name" content="TakaTobi">\n'
           f'<meta property="og:locale" content="ja_JP">\n<meta property="og:title" content="{E(title)}">\n'
@@ -421,8 +422,7 @@ def page(title, desc, body, crumbs, footer_html, path="", image=None, ld=None):
 <main>
 {body}
 </main>
-{operator_html()}
-{promo_html()}
+{operator_html() + chr(10) + promo_html() if extras else ""}
 {footer_html}
 </div>
 <script>
@@ -1610,6 +1610,40 @@ def build_pages(data, site, footer_html):
                        spot_ld(x, p, f'{SITE_URL}/{GUIDE_ROOT}/{p["slug"]}/{x["id"].lower()}/', (main_photo(x) or {}).get("src"))))
     return written
 
+# ===== プライバシーポリシー（/privacy/） ==========================
+PRIVACY_DATE = "2026年12月25日"   # 内容を変えたら、この日付も直す
+CONTACT_MAIL = "takatobi.th@gmail.com"
+
+def privacy_body():
+    def a(h, t):
+        return f'<a href="{h}" target="_blank" rel="noopener">{t}</a>'
+    secs = [
+        ("基本方針", ["TakaTobi（以下「運営者」）は、ウェブサイト「TakaTobi」（https://takatobi.jp/、以下「本サイト」）を見てくださる方の情報を、次のとおり取り扱います。",
+                  f"「指さしタイ」など、運営者のアプリでの取り扱いは、各アプリのプライバシーポリシーをご覧ください（{a('https://yubisashi.takatobi.jp/privacy.html', '指さしタイのプライバシーポリシー')}）。"]),
+        ("取得する情報", ["本サイトには、会員登録や、お名前・メールアドレスなどを入力していただく欄はありません。",
+                    "お問い合わせのメールをいただいた場合は、メールアドレスとお問い合わせの内容を、お返事のためだけに使います。"]),
+        ("アクセス解析とCookieについて", ["本サイトでは、どのページがよく見られているかを知り、内容の改善に役立てるため、Google LLCが提供する「Googleアナリティクス」を使っています。",
+                    "GoogleアナリティクスはCookieなどを使って、見たページ、どこから来たか、おおよその地域、押した外部リンク、端末やブラウザの種類などの情報を集め、Googleへ送信します。運営者が、この情報からお名前や連絡先など、個人を特定することはありません。広告の表示に使うための機能（Googleシグナル、広告のパーソナライズ）は、本サイトの計測では使わない設定にしています。",
+                    f"Googleでの情報の扱いは、{a('https://policies.google.com/technologies/partner-sites?hl=ja', 'Googleのサービスを使用するサイトやアプリから収集した情報のGoogleによる使用')}をご確認ください。",
+                    f"計測されたくない場合は、ブラウザの設定でCookieを無効にするか、{a('https://tools.google.com/dlpage/gaoptout?hl=ja', 'Googleアナリティクス オプトアウト アドオン')}（パソコンのブラウザ用）をお使いください。無効にしても、本サイトはそのままご覧いただけます。"]),
+        ("そのほかの外部サービス", ["文字の表示に「Google Fonts」、サイトの公開に「GitHub Pages」を使っています。ページを開くと、表示に必要な通信のため、IPアドレスなどの情報がそれぞれの会社（Google LLC、GitHub, Inc.）へ送られます。",
+                    "本サイトには、予約サイト、Amazon、SNS、Googleマップなど、外部サイトへのリンクがあります。リンク先での情報の扱いは、それぞれのサイトの方針をご確認ください。"]),
+        ("広告リンクについて", ["本サイトは、Klookや12Goなどのアフィリエイトプログラムを利用しています。「広告」と表示したリンクから予約や購入をされると、運営者が紹介料を受け取ることがあります。リンク先では、紹介元を確かめるためにCookieなどが使われる場合があります。"]),
+        ("第三者への提供", ["お問い合わせでいただいた情報は、法令に基づく場合を除き、ご本人の同意なく第三者に渡すことはありません。"]),
+        ("お問い合わせ", [f'本サイトの情報の取り扱いについてのご質問や、お問い合わせでいただいた情報の開示・訂正・削除のご希望は、次のメールアドレスまでご連絡ください。<br><a href="mailto:{CONTACT_MAIL}">{CONTACT_MAIL}</a>']),
+        ("改定について", ["内容を変えることがあります。変更後の内容は、このページに載せた時点から有効です。"]),
+    ]
+    out = "".join(f'\n<section class="g-sec"><h2 class="g-h2">{E(h)}</h2>{"".join(f"<p>{t}</p>" for t in ps)}</section>' for h, ps in secs)
+    return f'<div class="g-wrap g-doc"><h1 class="g-h1">プライバシーポリシー</h1><p class="g-muted g-small">最終更新日：{PRIVACY_DATE}</p>{out}\n</div>'
+
+def build_privacy(site, footer_html):
+    rel = os.path.join("privacy", "index.html")
+    os.makedirs(os.path.join(site, "privacy"), exist_ok=True)
+    with open(os.path.join(site, rel), "w", encoding="utf-8") as f:
+        f.write(page("プライバシーポリシー｜TakaTobi", "TakaTobi（takatobi.jp）のプライバシーポリシー。アクセス解析（Googleアナリティクス）とCookie、外部サービスの利用、お問い合わせ先について。",
+                     privacy_body(), [("/", "TakaTobi"), (None, "プライバシーポリシー")], footer_html, "privacy/", root="", extras=False))
+    return [rel]
+
 # ===== main =====================================================
 def write_sitemap(site, written):
     """サイトマップ（sitemap.xml）と robots.txt をサイトの一番上に書く。
@@ -1642,7 +1676,7 @@ def main():
     with open(os.path.join(site, "index.html"), encoding="utf-8") as f:
         m = re.search(r"<footer[\s\S]*?</footer>", f.read())
     footer_html = m.group(0)
-    written = build_pages(data, site, footer_html)
+    written = build_pages(data, site, footer_html) + build_privacy(site, footer_html)
     write_sitemap(site, written)
 
     print(f"県ページ: {sum(p['has_page'] for p in data['provinces'])} / 都県マスター: {len(data['provinces'])}")

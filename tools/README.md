@@ -85,7 +85,8 @@ python3 tools/build_guide.py  tools/master/takatobi_guide_master.xlsx   # Excel 
 ## 検索（SEO）の設定（2026-12-25）
 - タイトル・説明文・構造化データ（パンくず／スポット）は build_guide.py が Excel の内容から自動で作る（`prov_seo`・`spot_seo`・`spot_ld`・`crumbs_ld`）。「行き方」「服装」は、そのページに実際に書いてある時だけタイトルに入る
 - イベントの構造化データは付けない（Googleの規則で、1ページ1イベントの個別ページにしか付けられないため）
-- アクセス計測（GA4）：`GA_ID` に測定IDを入れて作り直すと、トップを含む全ページに入る。空の間は何も出ない
+- アクセス計測（GA4）：`GA_ID` の測定ID（GA4の「TakaTobi」アカウントの「TakaTobi HP」）が、トップを含む全ページに入る。広告用の機能は使わない設定（プライバシーポリシーに書いてあるので、変える時は両方直す）
+- プライバシーポリシー：`/privacy/`。文章は `build_guide.py` の `privacy_body()`。内容を変えたら `PRIVACY_DATE` も直す。リンクはトップページ（index.html）のフッターにあり、全ページに同じものが入る
 - 各ページ下の「TakaTobiのアプリと本」は `PROMO`。名前・説明はトップページと合わせる
 - トップページ（index.html）のタイトル・説明文・構造化データは手書き
 
