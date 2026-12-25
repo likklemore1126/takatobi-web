@@ -14,7 +14,7 @@ TakaTobi タイ観光ガイド ジェネレーター
   - 写真は「採用」かつライセンス確認済み・原典URLあり・画像ファイルありのものだけ公開
   - 原典ページURL（クレジット用）と画像ファイルURL（表示用）は別管理
 """
-import argparse, datetime, html, itertools, json, math, os, re, sys, urllib.parse
+import argparse, base64, datetime, html, itertools, json, math, os, re, sys, urllib.parse
 
 import openpyxl
 
@@ -185,7 +185,7 @@ def build_data(xlsx, site):
             # 任意の項目（書いてある時だけデータとページに出す）
             **{k: r[c] for k, c in (("access", "行き方"), ("duration", "所要時間の目安"), ("tips", "服装・注意点"), ("details", "くわしい見どころ"),
                                       ("visit", "訪問体験（Tak@）"), ("visit_when", "訪問体験の時期"),
-                                      ("blog_title", "ブログ記事名"), ("blog_url", "ブログ記事URL")) if r.get(c)},
+                                      ("blog_title", "ブログ記事名"), ("blog_url", "ブログ記事URL"), ("map_query", "地図検索語"), ("map_ftid", "GoogleマップID")) if r.get(c)},
         })
 
     # --- 県 ---
@@ -319,12 +319,18 @@ def spot_seo(x, p):
     head = f'タイ・{short_pref(p)}の{x["name_ja"]}。'
     return title, head + clip_sentences(x["facts"] + x["highlights"], 115 - len(head) - len(tail)) + tail
 
+def map_place_id(ftid):
+    """GoogleマップのURLに出る場所の番号（0x…:0x…）を、リンクで使う場所ID（ChIJ…）に直す"""
+    a, b = (int(v, 16).to_bytes(8, "little") for v in ftid.split(":"))
+    return base64.urlsafe_b64encode(b"\x0a\x12\x09" + a + b"\x11" + b).decode().rstrip("=")
+
 def map_link(x, p):
-    """Googleマップの検索リンク。タイ語名（無ければ英語名）＋県名で探すので、同じ名前の別の場所に行きにくい"""
+    """Googleマップの検索リンク。Excelの「地図検索語」があればそれで、無ければタイ語名（無ければ英語名）＋県名で探すので、同じ名前の別の場所に行きにくい。「GoogleマップID」があれば、その場所を直接開く"""
     parts = [re.sub(r"\s*[（(][^）)]*[）)]", "", t).strip() for t in x["name_official"].split(" / ")]
     th = next((t for t in parts if re.search(r"[\u0E00-\u0E7F]", t)), "")
-    q = f'{th} {p["name_th"]}' if th else f'{parts[0] or x["name_ja"]} {p["name_en"]} Thailand'
+    q = x.get("map_query") or (f'{th} {p["name_th"]}' if th else f'{parts[0] or x["name_ja"]} {p["name_en"]} Thailand')
     return ('<a class="g-btn" href="https://www.google.com/maps/search/?api=1&amp;query=' + urllib.parse.quote(q) +
+            ("&amp;query_place_id=" + map_place_id(x["map_ftid"]) if x.get("map_ftid") else "") +
             '" target="_blank" rel="noopener">Googleマップで探す ↗</a>')
 
 def operator_html():
@@ -1591,8 +1597,8 @@ def build_pages(data, site, footer_html):
 <section class="g-sec"><div class="g-infos">
 <div class="g-info"><h3>概要</h3><p>{nl(x["facts"])}</p></div>
 <div class="g-info"><h3>見どころ</h3><p>{nl(x["highlights"])}</p></div>
-<div class="g-info"><h3>所在地</h3><p>{E(x["area"])}</p></div>{more}
-</div>{fee}<div class="g-btns">{map_link(x, p)}{official}</div></section>{spot_details_html(x)}{spot_visit_html(x)}
+<div class="g-info"><h3>所在地</h3><p>{E(x["area"])}</p>{map_link(x, p)}</div>{more}
+</div>{fee}{official}</section>{spot_details_html(x)}{spot_visit_html(x)}
 <section class="g-sec"><h2 class="g-h2">{E(p["name_ja"])}のほかのスポット</h2><div class="g-minis">{others}</div>
 <p class="g-back"><a href="/{GUIDE_ROOT}/{p["slug"]}/">← {E(p["name_ja"])}の観光ガイドへ</a></p></section>
 <section class="g-sec g-srcs"><h2 class="g-h3">情報源</h2><ul class="g-list g-small">{src_list(x["source_ids"], S)}</ul></section>

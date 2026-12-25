@@ -396,8 +396,8 @@ a.g-pbtn:hover{border-color:#D9B26A;color:#D9B26A}
 .g-visit p:not([class]){margin:0 0 14px;font-size:15px;line-height:2;color:#EDE3D3}
 .g-visit-w{margin:-8px 0 16px}
 .g-visit-b{margin:10px 0 0;line-height:1.8}
-/* 地図・公式情報のボタンを並べる */
-.g-btns{display:flex;flex-wrap:wrap;gap:10px}
+/* 「所在地」「行き方」の欄の中のGoogleマップのボタン */
+.g-info .g-btn{margin-top:12px;padding:9px 18px}
 /* 各ページ下の運営者の紹介 */
 .g-op{display:flex;gap:14px;align-items:flex-start;margin-top:8px;margin-bottom:28px}
 .g-op img{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:#F5EBDD;object-fit:contain}
