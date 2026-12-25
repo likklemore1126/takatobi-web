@@ -380,3 +380,15 @@ a.g-pbtn:hover{border-color:#D9B26A;color:#D9B26A}
 .ev-ph figcaption{margin-top:4px;font-size:10px;line-height:1.5;color:#CFC6B8}
 .ev-ph figcaption a{color:#CFC6B8}
 @media (max-width:640px){.ev-ph{float:none;width:auto;margin:0 0 12px}}
+/* 各ページ下の「TakaTobiのアプリと本」の小さな案内 */
+.g-pr{margin-top:8px;margin-bottom:40px}
+.g-pr-h{margin:0 0 12px;font-size:13px;color:#CFC6B8}
+.g-pr-l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.g-pr-i{display:flex;align-items:center;gap:12px;padding:12px 14px;background:#151D33;border:1px solid rgba(217,178,106,.35);border-radius:12px;color:#F5EBDD;text-decoration:none}
+.g-pr-i:hover{border-color:#D9B26A;color:#F5EBDD}
+.g-pr-im{flex:0 0 44px;height:44px;border-radius:50%;background:#F5EBDD;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.g-pr-im img{width:32px;height:32px;object-fit:contain}
+.g-pr-t{min-width:0}
+.g-pr-t b{display:block;font-size:14px;line-height:1.5}
+.g-pr-t small{display:block;font-size:12px;line-height:1.6;color:#CFC6B8}
+@media (max-width:760px){.g-pr-l{grid-template-columns:1fr;gap:8px}}

@@ -24,6 +24,7 @@ IMAGE_BASE = "/images/spots/"
 FALLBACK_IMAGE = "/images/spots/noimage.svg"
 GUIDE_ROOT = "thailand"          # 公開URL: https://takatobi.jp/thailand/
 SITE_URL = "https://takatobi.jp"  # 共有用の表示（OGP）・正式なURL・サイトマップに使う
+GA_ID = ""                        # GA4の測定ID（G-で始まる）。入れて作り直すと、トップを含む全ページにアクセス計測が入る。空の間は何も出ない
 
 def _css_version():
     """guide.css の中身から短い版番号を作る。CSSを直すと番号が変わり、ブラウザが古いCSSを使い続けなくなる。"""
@@ -261,7 +262,82 @@ MENU = [("/", "トップ"), ("/thailand/", "タイ77都県 観光ガイド"), ("
         ("https://www.instagram.com/likklemore_taka/", "Instagram"),
         ("https://www.threads.com/@takatobi_thailand", "Threads")]
 
-def page(title, desc, body, crumbs, footer_html, path="", image=None):
+# ===== 検索（SEO）用：タイトル・説明文・構造化データ・計測・アプリの案内 =====
+def ga_tag():
+    if not GA_ID:
+        return ""
+    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+            f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA_ID}');</script>\n")
+
+def ld_json(obj):
+    """構造化データ（JSON-LD）。</script> で途切れないよう < を逃がす"""
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c") + "</script>\n"
+
+def ev_years(evs):
+    """これから開催のイベントの年（例：【2026-2027年】）"""
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).strftime("%Y-%m-%d")
+    ys = sorted({max(e["start"], today)[:4] for e in evs if e["start"] and (e["end"] or e["start"]) >= today})
+    return "" if not ys else f"【{ys[0]}年】" if len(ys) == 1 else f"【{ys[0]}-{ys[-1]}年】"
+
+def crumbs_ld(crumbs, url):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": t, "item": (SITE_URL + h) if h else url}
+        for i, (h, t) in enumerate(crumbs)]}
+
+def short_pref(p):
+    return "バンコク" if p["id"] == "TH-10" else p["name_ja"]
+
+def clip_sentences(text, limit):
+    """文の切れ目（。）で limit 文字までに収める。最初の1文は長くても残す"""
+    out = ""
+    for t in re.findall(r"[^。]*。|[^。]+$", re.sub(r"\s+", "", text or "")):
+        if out and len(out) + len(t) > limit:
+            break
+        out += t
+    return out
+
+def prov_seo(p, spots, has_access, has_stay):
+    """県ページのタイトルと説明文"""
+    n = short_pref(p)
+    title = f'{n}の観光ガイド｜観光スポット{len(spots)}選{"・アクセス" if has_access else ""}・気候｜TakaTobi'
+    names = "、".join(x["name_ja"] for x in sorted(spots, key=lambda x: x["id"])[:3])
+    also = (["アクセス"] if has_access else []) + (["泊まるエリア"] if has_stay else []) + ["月別の気候"]
+    return title, (f'{p["title"]}。{names}{"など、" if len(spots) > 3 else "の"}{n}の観光スポット{len(spots)}か所を紹介。{"・".join(also)}もまとめています。')
+
+def spot_seo(x, p):
+    """スポットページのタイトルと説明文。ページに実際に載っている項目だけを書く"""
+    items = (["行き方"] if x.get("access") else []) + ["見どころ"]
+    if re.search(r"服装|肩|ひざ|羽織", x.get("tips") or ""):
+        items.append("服装")
+    title = f'{x["name_ja"]}の{"・".join(items)}｜{short_pref(p)}の観光スポット｜TakaTobi'
+    also = [w for k, w in (("access", "行き方"), ("duration", "所要時間の目安"), ("tips", "訪問時の注意点")) if x.get(k)]
+    tail = f'{"・".join(also)}も紹介。' if also else ""
+    head = f'タイ・{short_pref(p)}の{x["name_ja"]}。'
+    return title, head + clip_sentences(x["facts"] + x["highlights"], 115 - len(head) - len(tail)) + tail
+
+def spot_ld(x, p, url, image):
+    d = {"@context": "https://schema.org", "@type": "TouristAttraction", "name": x["name_ja"],
+         "description": x["facts"], "url": url,
+         "address": {"@type": "PostalAddress", "addressRegion": p["name_en"], "addressCountry": "TH"}}
+    alt = [a.strip() for a in (x["name_official"] or "").split(" / ") if a.strip()]
+    if alt:
+        d["alternateName"] = alt
+    if image:
+        d["image"] = SITE_URL + image
+    return d
+
+# 各ページの一番下（フッターの上）に出す、小さな案内。名前と説明はトップページと同じ
+PROMO = [("https://yubisashi.takatobi.jp/lp.html", "/images/app-yubisashi.png", 400, 450, "指さしタイ", "画面を見せるだけで伝わる旅行会話帳"),
+         ("https://poca.takatobi.jp/lp.html", "/images/app-thai-pocket-cards.png", 400, 498, "Thai Pocket Cards", "単語・会話・文法をカードで覚える学習アプリ"),
+         ("https://www.amazon.co.jp/dp/B0HTY36RSB", "/images/book-junbicho.jpg", 400, 640, "初タイ旅行で困らないための準備帳", "出発前に読んでおきたいKindle本")]
+
+def promo_html():
+    li = "".join(f'<a class="g-pr-i" href="{h}"{" target=_blank rel=noopener" if "amazon" in h else ""}>'
+                 f'<span class="g-pr-im"><img src="{im}" alt="" width="{w}" height="{ht}" loading="lazy" decoding="async"></span>'
+                 f'<span class="g-pr-t"><b>{E(n)}</b><small>{E(t)}</small></span></a>' for h, im, w, ht, n, t in PROMO)
+    return f'<aside class="g-wrap g-pr" aria-label="TakaTobiのアプリと本"><p class="g-pr-h">タイ旅行に役立つ、TakaTobiのアプリと本</p><div class="g-pr-l">{li}</div></aside>'
+
+def page(title, desc, body, crumbs, footer_html, path="", image=None, ld=None):
     """path：/thailand/ から先のURL（例 "phichit/"）。image：共有時に出す写真（/images/... のパス）"""
     menu = "".join(f'<a href="{h}" class="menu-link">{t}</a>' for h, t in MENU)
     bc = " <span>›</span> ".join(f'<a href="{h}">{E(t)}</a>' if h else f'<span aria-current="page">{E(t)}</span>'
@@ -281,7 +357,7 @@ def page(title, desc, body, crumbs, footer_html, path="", image=None):
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
-{robots}{og}<meta name="theme-color" content="#0E1424">
+{robots}{og}{ld_json(crumbs_ld(crumbs, url))}{ld_json(ld) if ld else ""}{ga_tag()}<meta name="theme-color" content="#0E1424">
 <link rel="icon" href="/images/favicon-192.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 {FONTS}
@@ -300,6 +376,7 @@ def page(title, desc, body, crumbs, footer_html, path="", image=None):
 <main>
 {body}
 </main>
+{promo_html()}
 {footer_html}
 </div>
 <script>
@@ -1192,6 +1269,8 @@ def update_top_page(site, data):
         if not m:
             raise SystemExit("トップページ（index.html）に <section id=\"apps\"> が見つかりません")
         new = src[:m.start()] + "\n\n" + block + "\n" + src[m.start():]
+    new = re.sub(r"<!-- TAKATOBI-GA:START -->[\s\S]*?<!-- TAKATOBI-GA:END -->",
+                 lambda m: "<!-- TAKATOBI-GA:START -->\n" + ga_tag() + "<!-- TAKATOBI-GA:END -->", new)
     if new != src:
         with open(path, "w", encoding="utf-8") as f:
             f.write(new)
@@ -1267,7 +1346,8 @@ def build_pages(data, site, footer_html):
 </section>
 <div class="g-wrap g-top"><div class="g-map">{svg_top_map(M, PV, region_pages)}</div><div class="g-tregs">{"".join(regs)}</div></div>
 <div class="g-wrap">{pend_html}</div>'''
-    write("index.html", page("タイ77都県 観光ガイド｜TakaTobi", "タイ77都県の観光スポットを地域別に紹介するTakaTobiの旅行ガイド。",
+    write("index.html", page(f"タイ観光ガイド｜77都県の観光スポットを地図から探す｜TakaTobi",
+                             f"タイ全77都県の観光スポット{len(data['spots'])}か所を、地図と地域から探せる観光ガイド。県ごとに見どころ・アクセス・気候・泊まるエリアをまとめています。タイ在住のタイランド・スペシャリストが運営。",
                              body, [("/", "TakaTobi"), (None, "タイ観光ガイド")], footer_html, "", default_img))
 
     # --- 地域ページ（/thailand/<地域>/）：拡大地図＋県カード ---
@@ -1299,7 +1379,8 @@ def build_pages(data, site, footer_html):
 <div class="g-wrap"><div class="g-map g-map-reg">{map_svg}</div>{map_leg}
 <section class="g-sec"><h2 class="g-h2">{E(r)}の{ken(members)}</h2><div class="g-region-b">{"".join(lis)}</div></section>
 <p class="g-back"><a href="/{GUIDE_ROOT}/">‹ タイ観光ガイド（地図）へ戻る</a></p></div>'''
-        write(f"{slug}/index.html", page(f"{r}の観光ガイド（{len(members)}{ken(members)}）｜TakaTobi", f"タイ{r}の{len(members)}{ken(members)}を地図から選べる観光ガイド。",
+        write(f"{slug}/index.html", page(f"タイ{r}の観光ガイド｜{len(members)}{ken(members)}の見どころを地図から探す｜TakaTobi",
+                                         f"タイ{r}の{len(members)}{ken(members)}（{'・'.join(short_pref(m) for m in members[:6])}{'など' if len(members) > 6 else ''}）の観光ガイド。地図か一覧から県を選んで、観光スポット・アクセス・気候を調べられます。",
                                          body, [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), (None, r)], footer_html,
                                          f"{slug}/", next((pimg(m) for m in members if pimg(m)), default_img)))
 
@@ -1332,8 +1413,8 @@ def build_pages(data, site, footer_html):
 {AD_NOTE}
 {f'<section class="g-sec ev-trav"><h2 class="g-h3">タイ国内の移動の予約</h2><div class="g-bks">{book_buttons(trav)}</div></section>' if trav else ""}
 </div></div>'''
-        write("events/index.html", page("タイのイベントカレンダー（祭り・フェス）｜TakaTobi",
-                                        "タイ各地の祭り・フェス・アートイベントを開催の近い順に。地図と一覧で探して、県の観光ガイドや宿・ツアーの予約へ。",
+        write("events/index.html", page(f"タイのイベント・祭りカレンダー{ev_years(evs)}｜TakaTobi",
+                                        f"タイ各地の祭り・フェス・アートイベント{ev_years(evs)}を開催の近い順に一覧で紹介。日程・会場・出典つきで、地図からも探せます。県の観光ガイドや宿・ツアーの予約にも進めます。",
                                         body, [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), (None, "イベントカレンダー")], footer_html, "events/", default_img))
 
     def rcrumb(p):   # パンくずの地域（地域ページがある時だけ）
@@ -1427,7 +1508,7 @@ def build_pages(data, site, footer_html):
 <section class="g-sec g-srcs"><h2 class="g-h3">情報源</h2><ul class="g-list g-small">{src_list(p["source_ids"] + [i for a in p["access"] for i in a["source_ids"] if i not in p["source_ids"]], S)}</ul>
 {f'<p class="g-muted g-small">最終更新：{E(p["updated"])}</p>' if p["updated"] else ""}</section>
 </div>'''
-        write(f'{p["slug"]}/index.html', page(f'{p["name_ja"]}の観光ガイド｜TakaTobi', p["title"], body,
+        write(f'{p["slug"]}/index.html', page(*prov_seo(p, spots, acc_html, stay_html), body,
                                               [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), *rcrumb(p), (None, p["name_ja"])], footer_html,
                                               f'{p["slug"]}/', pimg(p) or default_img))
 
@@ -1462,9 +1543,10 @@ def build_pages(data, site, footer_html):
 <section class="g-sec g-srcs"><h2 class="g-h3">情報源</h2><ul class="g-list g-small">{src_list(x["source_ids"], S)}</ul></section>
 </div>'''
             write(f'{p["slug"]}/{x["id"].lower()}/index.html',
-                  page(f'{x["name_ja"]}（{p["name_ja"]}）｜TakaTobi', x["highlights"], body,
+                  page(*spot_seo(x, p), body,
                        [("/", "TakaTobi"), (f"/{GUIDE_ROOT}/", "タイ観光ガイド"), *rcrumb(p), (f"/{GUIDE_ROOT}/{p['slug']}/", p["name_ja"]), (None, x["name_ja"])],
-                       footer_html, f'{p["slug"]}/{x["id"].lower()}/', (main_photo(x) or {}).get("src") or pimg(p) or default_img))
+                       footer_html, f'{p["slug"]}/{x["id"].lower()}/', (main_photo(x) or {}).get("src") or pimg(p) or default_img,
+                       spot_ld(x, p, f'{SITE_URL}/{GUIDE_ROOT}/{p["slug"]}/{x["id"].lower()}/', (main_photo(x) or {}).get("src"))))
     return written
 
 # ===== main =====================================================

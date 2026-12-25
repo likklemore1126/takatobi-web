@@ -81,3 +81,10 @@ python3 tools/build_guide.py  tools/master/takatobi_guide_master.xlsx   # Excel 
 ## 写真の配信元を変える時
 `tools/build_guide.py` の `IMAGE_BASE` を変えるだけ（例：Cloudflare R2 のURL）。
 検索エンジンに載せる時は `NOINDEX = False` にして再生成。
+
+## 検索（SEO）の設定（2026-12-25）
+- タイトル・説明文・構造化データ（パンくず／スポット）は build_guide.py が Excel の内容から自動で作る（`prov_seo`・`spot_seo`・`spot_ld`・`crumbs_ld`）。「行き方」「服装」は、そのページに実際に書いてある時だけタイトルに入る
+- イベントの構造化データは付けない（Googleの規則で、1ページ1イベントの個別ページにしか付けられないため）
+- アクセス計測（GA4）：`GA_ID` に測定IDを入れて作り直すと、トップを含む全ページに入る。空の間は何も出ない
+- 各ページ下の「TakaTobiのアプリと本」は `PROMO`。名前・説明はトップページと合わせる
+- トップページ（index.html）のタイトル・説明文・構造化データは手書き
