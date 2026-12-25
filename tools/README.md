@@ -94,3 +94,8 @@ python3 tools/build_guide.py  tools/master/takatobi_guide_master.xlsx   # Excel 
   - くわしい見どころ：1行に1つ「見出し｜説明」（全角の縦棒で区切る）
   - 訪問体験（Tak@）：TAKAさんのブログや取材メモに書いてあることだけを書く（体験を作らない）。段落は改行で分ける
   - 訪問体験の時期・ブログ記事名・ブログ記事URL
+
+## 写真の軽い版・地図リンク・運営者の紹介（2026-12-25）
+- 写真を足した・差し替えた時は `python3 tools/make_small_photos.py` を走らせてから build_guide.py を走らせる（`images/small/` に軽いWebPができ、画面の大きさに合わせて使われる）。軽い版が無い写真は、元の写真がそのまま使われる
+- スポットの「Googleマップで探す」は、正式名称のタイ語名＋県名で検索するリンク（`map_link`）
+- 各ページ下の運営者の紹介は `operator_html`

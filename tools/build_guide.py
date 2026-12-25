@@ -14,9 +14,11 @@ TakaTobi タイ観光ガイド ジェネレーター
   - 写真は「採用」かつライセンス確認済み・原典URLあり・画像ファイルありのものだけ公開
   - 原典ページURL（クレジット用）と画像ファイルURL（表示用）は別管理
 """
-import argparse, datetime, html, itertools, json, math, os, re, sys
+import argparse, datetime, html, itertools, json, math, os, re, sys, urllib.parse
 
 import openpyxl
+
+SITE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # ===== 設定 =====================================================
 # 写真の配信元。将来CDN（Cloudflare R2など）へ移す時はここだけ変える。
@@ -317,6 +319,21 @@ def spot_seo(x, p):
     head = f'タイ・{short_pref(p)}の{x["name_ja"]}。'
     return title, head + clip_sentences(x["facts"] + x["highlights"], 115 - len(head) - len(tail)) + tail
 
+def map_link(x, p):
+    """Googleマップの検索リンク。タイ語名（無ければ英語名）＋県名で探すので、同じ名前の別の場所に行きにくい"""
+    parts = [re.sub(r"\s*[（(][^）)]*[）)]", "", t).strip() for t in x["name_official"].split(" / ")]
+    th = next((t for t in parts if re.search(r"[\u0E00-\u0E7F]", t)), "")
+    q = f'{th} {p["name_th"]}' if th else f'{parts[0] or x["name_ja"]} {p["name_en"]} Thailand'
+    return ('<a class="g-btn" href="https://www.google.com/maps/search/?api=1&amp;query=' + urllib.parse.quote(q) +
+            '" target="_blank" rel="noopener">Googleマップで探す ↗</a>')
+
+def operator_html():
+    """各ページの下に出す、運営者の短い紹介"""
+    return ('<aside class="g-wrap g-op" aria-label="このサイトの運営者"><img src="/images/small/brand-logo.webp" alt="" width="44" height="44" loading="lazy" decoding="async">'
+            '<div><p class="g-op-n">運営：Tak@（TakaTobi）</p>'
+            '<p class="g-op-t">タイ在住。タイ国政府観光庁認定 タイランド・スペシャリスト。出典を確認しながらまとめ、実際に訪れた場所には自分で撮った写真や体験も載せています。</p>'
+            '<a class="g-op-l" href="/#about">TakaTobiについて ›</a></div></aside>')
+
 def spot_details_html(x):
     """くわしい見どころ：Excelの1行に「見出し｜説明」"""
     rows = [r.split("｜", 1) for r in (x.get("details") or "").split("\n") if "｜" in r]
@@ -349,9 +366,9 @@ def spot_ld(x, p, url, image):
     return d
 
 # 各ページの一番下（フッターの上）に出す、小さな案内。名前と説明はトップページと同じ
-PROMO = [("https://yubisashi.takatobi.jp/lp.html", "/images/app-yubisashi.png", 400, 450, "指さしタイ", "画面を見せるだけで伝わる旅行会話帳"),
-         ("https://poca.takatobi.jp/lp.html", "/images/app-thai-pocket-cards.png", 400, 498, "Thai Pocket Cards", "単語・会話・文法をカードで覚える学習アプリ"),
-         ("https://www.amazon.co.jp/dp/B0HTY36RSB", "/images/book-junbicho.jpg", 400, 640, "初タイ旅行で困らないための準備帳", "出発前に読んでおきたいKindle本")]
+PROMO = [("https://yubisashi.takatobi.jp/lp.html", "/images/small/app-yubisashi.webp", 400, 450, "指さしタイ", "画面を見せるだけで伝わる旅行会話帳"),
+         ("https://poca.takatobi.jp/lp.html", "/images/small/app-thai-pocket-cards.webp", 400, 498, "Thai Pocket Cards", "単語・会話・文法をカードで覚える学習アプリ"),
+         ("https://www.amazon.co.jp/dp/B0HTY36RSB", "/images/small/book-junbicho.webp", 400, 640, "初タイ旅行で困らないための準備帳", "出発前に読んでおきたいKindle本")]
 
 def promo_html():
     li = "".join(f'<a class="g-pr-i" href="{h}"{" target=_blank rel=noopener" if "amazon" in h else ""}>'
@@ -388,7 +405,7 @@ def page(title, desc, body, crumbs, footer_html, path="", image=None, ld=None):
 <body>
 <div class="g-page">
 <header class="g-hdr">
-  <a href="/" class="g-logo"><span class="g-logo-c"><img src="/images/brand-logo.png" alt="TakaTobi"></span><span class="g-logo-t">TakaTobi</span></a>
+  <a href="/" class="g-logo"><span class="g-logo-c"><img src="/images/small/brand-logo.webp" alt="TakaTobi"></span><span class="g-logo-t">TakaTobi</span></a>
   <div class="g-menu">
     <button type="button" id="menuBtn" aria-label="メニュー" aria-expanded="false" aria-controls="siteMenu"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path id="menuIcon" d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
     <nav id="siteMenu" aria-label="メニュー" style="display:none">{menu}</nav>
@@ -398,6 +415,7 @@ def page(title, desc, body, crumbs, footer_html, path="", image=None, ld=None):
 <main>
 {body}
 </main>
+{operator_html()}
 {promo_html()}
 {footer_html}
 </div>
@@ -445,12 +463,27 @@ document.querySelectorAll('.g-pbtn[data-pid]').forEach(function(b){{
 </html>
 '''
 
-def img_tag(p, cls, alt, eager=False):
+SMALL_DIR = "/images/small/"   # 軽い版の写真（tools/make_small_photos.py が作る）
+# 画面での写真の大きさの目安。スマホは画面がきれいなので、必要以上に大きい写真を選ばないよう少し控えめに書く
+SIZES_CARD = "(max-width:760px) 40vw, 380px"
+SIZES_WIDE = "(max-width:760px) 80vw, 1152px"
+SIZES_SUB = "(max-width:760px) 80vw, 560px"
+SIZES_EVENT = "(max-width:640px) 80vw, 240px"
+SIZES_MINI = "(max-width:760px) 30vw, 200px"
+
+def small_src(p, width):
+    """軽い版があればそのURL、無ければ空（まだ作っていない写真は元の写真をそのまま使う）"""
+    rel = f'{SMALL_DIR}{os.path.splitext(os.path.basename(p["src"]))[0]}-{width}.webp'
+    return rel if os.path.exists(os.path.join(SITE_DIR, rel.strip("/"))) else ""
+
+def img_tag(p, cls, alt, eager=False, sizes=SIZES_CARD):
     if not p:
         return (f'<img src="{FALLBACK_IMAGE}" alt="写真準備中" class="{cls}" width="1200" height="800">')
     wh = f' width="{p["width"]}" height="{p["height"]}"' if p.get("width") else ""
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
-    return f'<img src="{E(p["src"])}" alt="{E(alt)}" class="{cls}"{wh} {load} decoding="async" data-fb>'
+    ss = [f"{u} {w}w" for w in (480, 960, 1280) for u in [small_src(p, w)] if u]
+    srcset = f' srcset="{", ".join(ss)}" sizes="{sizes}"' if ss else ""
+    return f'<img src="{E(p["src"])}"{srcset} alt="{E(alt)}" class="{cls}"{wh} {load} decoding="async" data-fb>'
 
 def credit(p, short=False):
     if not p:
@@ -1071,7 +1104,7 @@ def ev_photo(p, alt):
     if not p:
         return ""
     src = "" if p.get("own") else f' <a href="{E(p["source_page_url"])}" target="_blank" rel="noopener">原典</a>'
-    return (f'<figure class="ev-ph"><div class="g-ph g-ph-32">{img_tag(p, "g-img", alt)}</div>'
+    return (f'<figure class="ev-ph"><div class="g-ph g-ph-32">{img_tag(p, "g-img", alt, sizes=SIZES_EVENT)}</div>'
             f'<figcaption>{credit(p, short=True)}{src}</figcaption></figure>')
 
 def svg_event_map(M, PV, events):
@@ -1511,7 +1544,7 @@ def build_pages(data, site, footer_html):
         tours_html = (f'<div class="g-tours" id="tours"><h3 class="g-h3">{E(p["name_ja"])}のツアー・体験</h3>{bk_block(tours, "予約サイト", one=True)}</div>') if tours else ""
         rel = "".join(f'<li><a href="{E(c["url"])}" target="_blank" rel="noopener">{E(c["title"])}</a> <span class="g-muted">{E(c["media"])}</span></li>' for c in p["related"])
         rel_html = f'<section class="g-sec"><h2 class="g-h2">関連する記事・SNS</h2><ul class="g-list">{rel}</ul></section>' if rel else ""
-        hero_html = (f'<figure class="g-hero"><div class="g-ph g-ph-hero">{img_tag(hero, "g-img", hero_label, eager=True)}</div>'
+        hero_html = (f'<figure class="g-hero"><div class="g-ph g-ph-hero">{img_tag(hero, "g-img", hero_label, eager=True, sizes=SIZES_WIDE)}</div>'
                      f'<span class="g-pill">{E(hero_label)}　{credit(hero, short=True)}</span></figure>') if hero else ""
         body = f'''{hero_html}
 <section class="g-wrap g-intro g-intro-p">
@@ -1538,12 +1571,12 @@ def build_pages(data, site, footer_html):
             ph = [P[i] for i in x["photo_ids"]]
             if ph:
                 figs = "".join(f'<figure class="g-fig {"g-fig-main" if q["role"] == "main" else "g-fig-sub"}">'
-                               f'<div class="g-ph g-ph-fit">{img_tag(q, "g-img-fit", q["title"], eager=(q["role"] == "main"))}</div>{credit(q)}</figure>'
+                               f'<div class="g-ph g-ph-fit">{img_tag(q, "g-img-fit", q["title"], eager=(q["role"] == "main"), sizes=SIZES_WIDE if q["role"] == "main" else SIZES_SUB)}</div>{credit(q)}</figure>'
                                for q in ph)
                 gal = f'<div class="g-gal">{figs}</div>'
             else:
                 gal = f'<div class="g-gal"><figure class="g-fig g-fig-main"><div class="g-ph g-ph-fit is-fb">{img_tag(None, "g-img-fit", "")}</div></figure></div>'
-            others = "".join(f'<a class="g-mini" href="/{GUIDE_ROOT}/{p["slug"]}/{o["id"].lower()}/"><div class="g-ph g-ph-32">{img_tag(main_photo(o), "g-img", o["name_ja"])}</div><span>{E(o["name_ja"])}</span></a>'
+            others = "".join(f'<a class="g-mini" href="/{GUIDE_ROOT}/{p["slug"]}/{o["id"].lower()}/"><div class="g-ph g-ph-32">{img_tag(main_photo(o), "g-img", o["name_ja"], sizes=SIZES_MINI)}</div><span>{E(o["name_ja"])}</span></a>'
                              for o in spots if o["id"] != x["id"])
             fee = '<p class="g-note">料金・営業時間・開催日は変わることがあります。訪問前に公式情報で最新の内容をご確認ください。</p>'
             more = "".join(f'\n<div class="g-info"><h3>{h}</h3><p>{nl(x[k])}</p></div>'
@@ -1559,7 +1592,7 @@ def build_pages(data, site, footer_html):
 <div class="g-info"><h3>概要</h3><p>{nl(x["facts"])}</p></div>
 <div class="g-info"><h3>見どころ</h3><p>{nl(x["highlights"])}</p></div>
 <div class="g-info"><h3>所在地</h3><p>{E(x["area"])}</p></div>{more}
-</div>{fee}{official}</section>{spot_details_html(x)}{spot_visit_html(x)}
+</div>{fee}<div class="g-btns">{map_link(x, p)}{official}</div></section>{spot_details_html(x)}{spot_visit_html(x)}
 <section class="g-sec"><h2 class="g-h2">{E(p["name_ja"])}のほかのスポット</h2><div class="g-minis">{others}</div>
 <p class="g-back"><a href="/{GUIDE_ROOT}/{p["slug"]}/">← {E(p["name_ja"])}の観光ガイドへ</a></p></section>
 <section class="g-sec g-srcs"><h2 class="g-h3">情報源</h2><ul class="g-list g-small">{src_list(x["source_ids"], S)}</ul></section>
