@@ -261,7 +261,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
 
 MENU = [("/", "トップ"), ("/thailand/", "タイ77都県 観光ガイド"), ("/thailand/events/", "タイのイベントカレンダー"), ("/#apps", "アプリ"), ("/#books", "Kindle本"), ("/#photos", "タイの写真"), ("/#about", "TakaTobiとは"),
         ("https://kankoutaishi.hatenablog.com/", "旅ブログ「勝手に観光大使w」"),
-        ("https://www.instagram.com/likklemore_taka/", "Instagram"),
+        ("https://www.instagram.com/takatobi_thailand/", "Instagram"),
         ("https://www.threads.com/@takatobi_thailand", "Threads")]
 
 # ===== 検索（SEO）用：タイトル・説明文・構造化データ・計測・アプリの案内 =====
