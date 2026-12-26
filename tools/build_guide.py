@@ -185,7 +185,8 @@ def build_data(xlsx, site):
             # 任意の項目（書いてある時だけデータとページに出す）
             **{k: r[c] for k, c in (("access", "行き方"), ("duration", "所要時間の目安"), ("tips", "服装・注意点"), ("details", "くわしい見どころ"),
                                       ("visit", "訪問体験（Tak@）"), ("visit_when", "訪問体験の時期"),
-                                      ("blog_title", "ブログ記事名"), ("blog_url", "ブログ記事URL"), ("map_query", "地図検索語"), ("map_ftid", "GoogleマップID")) if r.get(c)},
+                                      ("blog_title", "ブログ記事名"), ("blog_url", "ブログ記事URL"), ("map_query", "地図検索語"), ("map_ftid", "GoogleマップID"),
+                                      ("price", "料金・時間の目安"), ("price_when", "料金・時間の確認時期"), ("ig_url", "インスタ投稿URL")) if r.get(c)},
         })
 
     # --- 県 ---
@@ -310,11 +311,11 @@ def prov_seo(p, spots, has_access, has_stay):
 
 def spot_seo(x, p):
     """スポットページのタイトルと説明文。ページに実際に載っている項目だけを書く"""
-    items = (["行き方"] if x.get("access") else []) + ["見どころ"]
+    items = (["行き方"] if x.get("access") else []) + (["料金"] if re.search(r"\d+バーツ|無料", x.get("price") or "") else []) + ["見どころ"]
     if re.search(r"服装|肩|ひざ|羽織", x.get("tips") or ""):
         items.append("服装")
     title = f'{x["name_ja"]}の{"・".join(items)}｜{short_pref(p)}の観光スポット｜TakaTobi'
-    also = [w for k, w in (("access", "行き方"), ("duration", "所要時間の目安"), ("tips", "訪問時の注意点")) if x.get(k)]
+    also = [w for k, w in (("access", "行き方"), ("price", "料金・時間"), ("duration", "所要時間の目安"), ("tips", "訪問時の注意点")) if x.get(k)]
     tail = f'{"・".join(also)}も紹介。' if also else ""
     head = f'タイ・{short_pref(p)}の{x["name_ja"]}。'
     return title, head + clip_sentences(x["facts"] + x["highlights"], 115 - len(head) - len(tail)) + tail
@@ -1586,7 +1587,9 @@ def build_pages(data, site, footer_html):
                              for o in spots if o["id"] != x["id"])
             fee = '<p class="g-note">料金・営業時間・開催日は変わることがあります。訪問前に公式情報で最新の内容をご確認ください。</p>'
             more = "".join(f'\n<div class="g-info"><h3>{h}</h3><p>{nl(x[k])}</p></div>'
-                           for k, h in (("access", "行き方"), ("duration", "所要時間の目安"), ("tips", "服装・注意点")) if x.get(k))
+                           for k, h in (("access", "行き方"), ("price", f'料金・時間の目安{"（" + E(x["price_when"]) + "調べ）" if x.get("price_when") else ""}'),
+                                        ("duration", "所要時間の目安"), ("tips", "服装・注意点")) if x.get(k))
+            ig = f' <a class="g-btn" href="{E(x["ig_url"])}" target="_blank" rel="noopener">インスタの写真カードで見る ↗</a>' if x.get("ig_url") else ""
             olabel = "公式観光情報（TAT）を見る" if "tourismthailand.org" in x["official_url"] else "公式情報を見る"
             official = f'<a class="g-btn" href="{E(x["official_url"])}" target="_blank" rel="noopener">{olabel} ↗</a>' if x["official_url"].startswith("http") else ""
             body = f'''<div class="g-wrap g-spot">
@@ -1598,7 +1601,7 @@ def build_pages(data, site, footer_html):
 <div class="g-info"><h3>概要</h3><p>{nl(x["facts"])}</p></div>
 <div class="g-info"><h3>見どころ</h3><p>{nl(x["highlights"])}</p></div>
 <div class="g-info"><h3>所在地</h3><p>{E(x["area"])}</p>{map_link(x, p)}</div>{more}
-</div>{fee}{official}</section>{spot_details_html(x)}{spot_visit_html(x)}
+</div>{fee}{official}{ig}</section>{spot_details_html(x)}{spot_visit_html(x)}
 <section class="g-sec"><h2 class="g-h2">{E(p["name_ja"])}のほかのスポット</h2><div class="g-minis">{others}</div>
 <p class="g-back"><a href="/{GUIDE_ROOT}/{p["slug"]}/">← {E(p["name_ja"])}の観光ガイドへ</a></p></section>
 <section class="g-sec g-srcs"><h2 class="g-h3">情報源</h2><ul class="g-list g-small">{src_list(x["source_ids"], S)}</ul></section>
